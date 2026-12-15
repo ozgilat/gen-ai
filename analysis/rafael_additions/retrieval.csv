@@ -1,0 +1,721 @@
+variant,qi,set,has_filter,hit4,hit_context,context_chars
+A base (20 candidates),0,hand,True,True,True,3860
+A base (20 candidates),1,hand,False,True,True,3767
+A base (20 candidates),2,hand,False,True,True,3788
+A base (20 candidates),3,hand,True,True,True,3566
+A base (20 candidates),4,hand,False,False,False,3158
+A base (20 candidates),5,hand,False,False,False,3759
+A base (20 candidates),6,hand,False,True,True,3815
+A base (20 candidates),7,hand,False,True,True,3750
+A base (20 candidates),8,hand,True,True,True,3807
+A base (20 candidates),9,hand,False,True,True,3737
+A base (20 candidates),10,hand,False,True,True,3885
+A base (20 candidates),11,hand,True,False,False,3676
+A base (20 candidates),12,hand,False,True,True,3782
+A base (20 candidates),13,hand,False,True,True,3756
+A base (20 candidates),14,hand,False,True,True,3731
+A base (20 candidates),15,hand,False,True,True,2984
+A base (20 candidates),16,hand,False,True,True,3755
+A base (20 candidates),17,hand,False,True,True,3696
+A base (20 candidates),18,hand,False,True,True,2323
+A base (20 candidates),19,hand,False,False,False,3957
+A base (20 candidates),20,generated,False,True,True,3782
+A base (20 candidates),21,generated,False,True,True,3890
+A base (20 candidates),22,generated,True,False,False,3110
+A base (20 candidates),23,generated,False,True,True,3516
+A base (20 candidates),24,generated,False,False,False,2953
+A base (20 candidates),25,generated,False,True,True,3745
+A base (20 candidates),26,generated,True,True,True,3765
+A base (20 candidates),27,generated,False,True,True,3756
+A base (20 candidates),28,generated,False,True,True,3574
+A base (20 candidates),29,generated,False,True,True,3458
+A base (20 candidates),30,generated,False,True,True,3728
+A base (20 candidates),31,generated,False,True,True,3858
+A base (20 candidates),32,generated,False,True,True,3862
+A base (20 candidates),33,generated,False,True,True,3770
+A base (20 candidates),34,generated,False,True,True,3163
+A base (20 candidates),35,generated,True,True,True,3848
+A base (20 candidates),36,generated,True,True,True,3444
+A base (20 candidates),37,generated,False,False,False,3763
+A base (20 candidates),38,generated,False,True,True,3383
+A base (20 candidates),39,generated,False,True,True,3613
+A base (20 candidates),40,generated,False,True,True,3552
+A base (20 candidates),41,generated,False,True,True,3789
+A base (20 candidates),42,generated,False,True,True,3859
+A base (20 candidates),43,generated,False,True,True,3934
+A base (20 candidates),44,generated,True,False,False,3183
+A base (20 candidates),45,generated,False,True,True,3856
+A base (20 candidates),46,generated,False,True,True,3459
+A base (20 candidates),47,generated,True,False,False,3818
+A base (20 candidates),48,generated,True,True,True,3747
+A base (20 candidates),49,generated,False,True,True,3468
+A base (20 candidates),50,generated,False,True,True,3645
+A base (20 candidates),51,generated,False,True,True,3784
+A base (20 candidates),52,generated,False,False,False,2881
+A base (20 candidates),53,generated,False,True,True,3890
+A base (20 candidates),54,generated,False,True,True,3910
+A base (20 candidates),55,generated,False,True,True,3948
+A base (20 candidates),56,generated,False,True,True,3800
+A base (20 candidates),57,generated,False,False,False,3788
+A base (20 candidates),58,generated,True,True,True,3770
+A base (20 candidates),59,generated,False,False,False,3673
+A base (20 candidates),60,generated,False,True,True,3822
+A base (20 candidates),61,generated,False,True,True,3850
+A base (20 candidates),62,generated,False,True,True,3756
+A base (20 candidates),63,generated,False,True,True,3883
+A base (20 candidates),64,generated,False,True,True,3876
+A base (20 candidates),65,generated,False,True,True,3515
+A base (20 candidates),66,generated,False,True,True,3727
+A base (20 candidates),67,generated,False,True,True,3914
+A base (20 candidates),68,generated,False,True,True,3906
+A base (20 candidates),69,generated,False,False,False,3910
+A base (20 candidates),70,generated,False,True,True,3765
+A base (20 candidates),71,generated,False,True,True,3842
+A base (20 candidates),72,generated,False,True,True,3861
+A base (20 candidates),73,generated,False,False,False,3880
+A base (20 candidates),74,generated,False,True,True,3868
+A base (20 candidates),75,generated,False,True,True,3698
+A base (20 candidates),76,generated,False,True,True,3837
+A base (20 candidates),77,generated,False,True,True,3851
+A base (20 candidates),78,generated,False,True,True,3600
+A base (20 candidates),79,generated,True,True,True,3855
+A base (20 candidates),80,generated,True,True,True,3080
+A base (20 candidates),81,generated,False,True,True,3798
+A base (20 candidates),82,generated,False,True,True,3138
+A base (20 candidates),83,generated,False,True,True,3700
+A base (20 candidates),84,generated,True,False,False,3614
+A base (20 candidates),85,generated,False,True,True,3756
+A base (20 candidates),86,generated,True,True,True,3759
+A base (20 candidates),87,generated,False,True,True,3829
+A base (20 candidates),88,generated,False,True,True,3812
+A base (20 candidates),89,generated,False,True,True,3922
+A base (20 candidates),90,generated,False,False,False,3853
+A base (20 candidates),91,generated,False,True,True,3920
+A base (20 candidates),92,generated,False,True,True,3732
+A base (20 candidates),93,generated,False,True,True,3720
+A base (20 candidates),94,generated,True,False,False,3567
+A base (20 candidates),95,generated,False,True,True,3863
+A base (20 candidates),96,generated,True,True,True,3547
+A base (20 candidates),97,generated,False,True,True,3589
+A base (20 candidates),98,generated,False,True,True,3472
+A base (20 candidates),99,generated,False,True,True,3306
+A base (20 candidates),100,generated,False,True,True,3207
+A base (20 candidates),101,generated,False,True,True,3888
+A base (20 candidates),102,generated,False,True,True,3839
+A base (20 candidates),103,generated,False,True,True,3855
+A base (20 candidates),104,generated,False,True,True,3721
+A base (20 candidates),105,generated,False,True,True,3858
+A base (20 candidates),106,generated,False,True,True,3526
+A base (20 candidates),107,generated,False,True,True,3803
+A base (20 candidates),108,generated,False,True,True,3876
+A base (20 candidates),109,generated,False,True,True,3859
+A base (20 candidates),110,generated,False,True,True,3877
+A base (20 candidates),111,generated,True,True,True,3786
+A base (20 candidates),112,generated,True,False,False,3307
+A base (20 candidates),113,generated,False,True,True,3824
+A base (20 candidates),114,generated,False,True,True,3440
+A base (20 candidates),115,generated,False,False,False,3918
+A base (20 candidates),116,generated,True,True,True,3762
+A base (20 candidates),117,generated,False,True,True,3803
+A base (20 candidates),118,generated,False,True,True,3215
+A base (20 candidates),119,generated,False,True,True,3815
+B 50 candidates,0,hand,True,True,True,3860
+B 50 candidates,1,hand,False,True,True,3767
+B 50 candidates,2,hand,False,True,True,3780
+B 50 candidates,3,hand,True,True,True,3566
+B 50 candidates,4,hand,False,False,False,3197
+B 50 candidates,5,hand,False,False,False,3702
+B 50 candidates,6,hand,False,True,True,3815
+B 50 candidates,7,hand,False,True,True,3750
+B 50 candidates,8,hand,True,True,True,3813
+B 50 candidates,9,hand,False,True,True,3737
+B 50 candidates,10,hand,False,True,True,3885
+B 50 candidates,11,hand,True,False,False,3676
+B 50 candidates,12,hand,False,True,True,3840
+B 50 candidates,13,hand,False,True,True,3779
+B 50 candidates,14,hand,False,True,True,3848
+B 50 candidates,15,hand,False,True,True,2984
+B 50 candidates,16,hand,False,True,True,3755
+B 50 candidates,17,hand,False,True,True,3717
+B 50 candidates,18,hand,False,True,True,2323
+B 50 candidates,19,hand,False,False,False,3957
+B 50 candidates,20,generated,False,True,True,3782
+B 50 candidates,21,generated,False,True,True,3890
+B 50 candidates,22,generated,True,False,False,3813
+B 50 candidates,23,generated,False,True,True,3516
+B 50 candidates,24,generated,False,False,False,2092
+B 50 candidates,25,generated,False,True,True,3457
+B 50 candidates,26,generated,True,True,True,3765
+B 50 candidates,27,generated,False,True,True,3756
+B 50 candidates,28,generated,False,True,True,3793
+B 50 candidates,29,generated,False,True,True,3849
+B 50 candidates,30,generated,False,True,True,3428
+B 50 candidates,31,generated,False,True,True,3858
+B 50 candidates,32,generated,False,True,True,3881
+B 50 candidates,33,generated,False,True,True,3770
+B 50 candidates,34,generated,False,True,True,3163
+B 50 candidates,35,generated,True,True,True,3834
+B 50 candidates,36,generated,True,True,True,3467
+B 50 candidates,37,generated,False,False,False,3763
+B 50 candidates,38,generated,False,True,True,3383
+B 50 candidates,39,generated,False,True,True,3613
+B 50 candidates,40,generated,False,True,True,2721
+B 50 candidates,41,generated,False,True,True,3789
+B 50 candidates,42,generated,False,True,True,3859
+B 50 candidates,43,generated,False,True,True,3934
+B 50 candidates,44,generated,True,False,False,3183
+B 50 candidates,45,generated,False,True,True,3856
+B 50 candidates,46,generated,False,True,True,3459
+B 50 candidates,47,generated,True,False,False,3716
+B 50 candidates,48,generated,True,True,True,3747
+B 50 candidates,49,generated,False,True,True,3468
+B 50 candidates,50,generated,False,True,True,3645
+B 50 candidates,51,generated,False,True,True,3804
+B 50 candidates,52,generated,False,False,False,2897
+B 50 candidates,53,generated,False,True,True,3891
+B 50 candidates,54,generated,False,True,True,3910
+B 50 candidates,55,generated,False,True,True,3948
+B 50 candidates,56,generated,False,True,True,3800
+B 50 candidates,57,generated,False,False,False,3788
+B 50 candidates,58,generated,True,True,True,3834
+B 50 candidates,59,generated,False,False,False,3673
+B 50 candidates,60,generated,False,True,True,3822
+B 50 candidates,61,generated,False,True,True,3867
+B 50 candidates,62,generated,False,True,True,3756
+B 50 candidates,63,generated,False,False,False,3745
+B 50 candidates,64,generated,False,True,True,3876
+B 50 candidates,65,generated,False,True,True,3466
+B 50 candidates,66,generated,False,True,True,3780
+B 50 candidates,67,generated,False,True,True,3890
+B 50 candidates,68,generated,False,True,True,3906
+B 50 candidates,69,generated,False,False,False,3910
+B 50 candidates,70,generated,False,True,True,3765
+B 50 candidates,71,generated,False,True,True,3842
+B 50 candidates,72,generated,False,True,True,3861
+B 50 candidates,73,generated,False,False,False,3799
+B 50 candidates,74,generated,False,True,True,3868
+B 50 candidates,75,generated,False,True,True,3698
+B 50 candidates,76,generated,False,True,True,3506
+B 50 candidates,77,generated,False,True,True,3851
+B 50 candidates,78,generated,False,True,True,3600
+B 50 candidates,79,generated,True,True,True,3483
+B 50 candidates,80,generated,True,True,True,3080
+B 50 candidates,81,generated,False,True,True,3756
+B 50 candidates,82,generated,False,True,True,3691
+B 50 candidates,83,generated,False,True,True,3700
+B 50 candidates,84,generated,True,False,False,3803
+B 50 candidates,85,generated,False,True,True,3754
+B 50 candidates,86,generated,True,True,True,3759
+B 50 candidates,87,generated,False,True,True,3771
+B 50 candidates,88,generated,False,True,True,3812
+B 50 candidates,89,generated,False,True,True,3922
+B 50 candidates,90,generated,False,False,False,3822
+B 50 candidates,91,generated,False,True,True,3920
+B 50 candidates,92,generated,False,True,True,3732
+B 50 candidates,93,generated,False,True,True,3720
+B 50 candidates,94,generated,True,False,False,3411
+B 50 candidates,95,generated,False,True,True,3863
+B 50 candidates,96,generated,True,True,True,3547
+B 50 candidates,97,generated,False,True,True,3600
+B 50 candidates,98,generated,False,True,True,3472
+B 50 candidates,99,generated,False,False,False,3251
+B 50 candidates,100,generated,False,True,True,3207
+B 50 candidates,101,generated,False,True,True,3910
+B 50 candidates,102,generated,False,True,True,3839
+B 50 candidates,103,generated,False,True,True,3855
+B 50 candidates,104,generated,False,True,True,3721
+B 50 candidates,105,generated,False,True,True,3858
+B 50 candidates,106,generated,False,True,True,3526
+B 50 candidates,107,generated,False,True,True,3803
+B 50 candidates,108,generated,False,True,True,3876
+B 50 candidates,109,generated,False,True,True,3859
+B 50 candidates,110,generated,False,True,True,3877
+B 50 candidates,111,generated,True,True,True,3786
+B 50 candidates,112,generated,True,True,True,3344
+B 50 candidates,113,generated,False,True,True,3834
+B 50 candidates,114,generated,False,True,True,3312
+B 50 candidates,115,generated,False,False,False,3918
+B 50 candidates,116,generated,True,True,True,3762
+B 50 candidates,117,generated,False,True,True,3803
+B 50 candidates,118,generated,False,True,True,3799
+B 50 candidates,119,generated,False,True,True,3815
+C report filter,0,hand,True,True,True,3860
+C report filter,1,hand,False,True,True,3767
+C report filter,2,hand,False,True,True,3788
+C report filter,3,hand,True,True,True,3566
+C report filter,4,hand,False,False,False,3158
+C report filter,5,hand,False,False,False,3759
+C report filter,6,hand,False,True,True,3815
+C report filter,7,hand,False,True,True,3750
+C report filter,8,hand,True,True,True,3782
+C report filter,9,hand,False,True,True,3737
+C report filter,10,hand,False,True,True,3885
+C report filter,11,hand,True,True,True,3859
+C report filter,12,hand,False,True,True,3782
+C report filter,13,hand,False,True,True,3756
+C report filter,14,hand,False,True,True,3731
+C report filter,15,hand,False,True,True,2984
+C report filter,16,hand,False,True,True,3755
+C report filter,17,hand,False,True,True,3696
+C report filter,18,hand,False,True,True,2323
+C report filter,19,hand,False,False,False,3957
+C report filter,20,generated,False,True,True,3782
+C report filter,21,generated,False,True,True,3890
+C report filter,22,generated,True,False,False,3110
+C report filter,23,generated,False,True,True,3516
+C report filter,24,generated,False,False,False,2953
+C report filter,25,generated,False,True,True,3745
+C report filter,26,generated,True,True,True,3765
+C report filter,27,generated,False,True,True,3756
+C report filter,28,generated,False,True,True,3574
+C report filter,29,generated,False,True,True,3458
+C report filter,30,generated,False,True,True,3728
+C report filter,31,generated,False,True,True,3858
+C report filter,32,generated,False,True,True,3862
+C report filter,33,generated,False,True,True,3770
+C report filter,34,generated,False,True,True,3163
+C report filter,35,generated,True,True,True,3903
+C report filter,36,generated,True,True,True,3414
+C report filter,37,generated,False,False,False,3763
+C report filter,38,generated,False,True,True,3383
+C report filter,39,generated,False,True,True,3613
+C report filter,40,generated,False,True,True,3552
+C report filter,41,generated,False,True,True,3789
+C report filter,42,generated,False,True,True,3859
+C report filter,43,generated,False,True,True,3934
+C report filter,44,generated,True,True,True,3836
+C report filter,45,generated,False,True,True,3856
+C report filter,46,generated,False,True,True,3459
+C report filter,47,generated,True,False,False,3716
+C report filter,48,generated,True,True,True,3825
+C report filter,49,generated,False,True,True,3468
+C report filter,50,generated,False,True,True,3645
+C report filter,51,generated,False,True,True,3784
+C report filter,52,generated,False,False,False,2881
+C report filter,53,generated,False,True,True,3890
+C report filter,54,generated,False,True,True,3910
+C report filter,55,generated,False,True,True,3948
+C report filter,56,generated,False,True,True,3800
+C report filter,57,generated,False,False,False,3788
+C report filter,58,generated,True,True,True,3834
+C report filter,59,generated,False,False,False,3673
+C report filter,60,generated,False,True,True,3822
+C report filter,61,generated,False,True,True,3850
+C report filter,62,generated,False,True,True,3756
+C report filter,63,generated,False,True,True,3883
+C report filter,64,generated,False,True,True,3876
+C report filter,65,generated,False,True,True,3515
+C report filter,66,generated,False,True,True,3727
+C report filter,67,generated,False,True,True,3914
+C report filter,68,generated,False,True,True,3906
+C report filter,69,generated,False,False,False,3910
+C report filter,70,generated,False,True,True,3765
+C report filter,71,generated,False,True,True,3842
+C report filter,72,generated,False,True,True,3861
+C report filter,73,generated,False,False,False,3880
+C report filter,74,generated,False,True,True,3868
+C report filter,75,generated,False,True,True,3698
+C report filter,76,generated,False,True,True,3837
+C report filter,77,generated,False,True,True,3851
+C report filter,78,generated,False,True,True,3600
+C report filter,79,generated,True,True,True,3855
+C report filter,80,generated,True,False,False,3696
+C report filter,81,generated,False,True,True,3798
+C report filter,82,generated,False,True,True,3138
+C report filter,83,generated,False,True,True,3700
+C report filter,84,generated,True,False,False,3609
+C report filter,85,generated,False,True,True,3756
+C report filter,86,generated,True,True,True,3852
+C report filter,87,generated,False,True,True,3829
+C report filter,88,generated,False,True,True,3812
+C report filter,89,generated,False,True,True,3922
+C report filter,90,generated,False,False,False,3853
+C report filter,91,generated,False,True,True,3920
+C report filter,92,generated,False,True,True,3732
+C report filter,93,generated,False,True,True,3720
+C report filter,94,generated,True,False,False,3631
+C report filter,95,generated,False,True,True,3863
+C report filter,96,generated,True,True,True,3556
+C report filter,97,generated,False,True,True,3589
+C report filter,98,generated,False,True,True,3472
+C report filter,99,generated,False,True,True,3306
+C report filter,100,generated,False,True,True,3207
+C report filter,101,generated,False,True,True,3888
+C report filter,102,generated,False,True,True,3839
+C report filter,103,generated,False,True,True,3855
+C report filter,104,generated,False,True,True,3721
+C report filter,105,generated,False,True,True,3858
+C report filter,106,generated,False,True,True,3526
+C report filter,107,generated,False,True,True,3803
+C report filter,108,generated,False,True,True,3876
+C report filter,109,generated,False,True,True,3859
+C report filter,110,generated,False,True,True,3877
+C report filter,111,generated,True,True,True,3819
+C report filter,112,generated,True,False,False,3265
+C report filter,113,generated,False,True,True,3824
+C report filter,114,generated,False,True,True,3440
+C report filter,115,generated,False,False,False,3918
+C report filter,116,generated,True,True,True,3757
+C report filter,117,generated,False,True,True,3803
+C report filter,118,generated,False,True,True,3215
+C report filter,119,generated,False,True,True,3815
+D 50 candidates + filter,0,hand,True,True,True,3860
+D 50 candidates + filter,1,hand,False,True,True,3767
+D 50 candidates + filter,2,hand,False,True,True,3780
+D 50 candidates + filter,3,hand,True,True,True,3566
+D 50 candidates + filter,4,hand,False,False,False,3197
+D 50 candidates + filter,5,hand,False,False,False,3702
+D 50 candidates + filter,6,hand,False,True,True,3815
+D 50 candidates + filter,7,hand,False,True,True,3750
+D 50 candidates + filter,8,hand,True,True,True,3782
+D 50 candidates + filter,9,hand,False,True,True,3737
+D 50 candidates + filter,10,hand,False,True,True,3885
+D 50 candidates + filter,11,hand,True,True,True,3859
+D 50 candidates + filter,12,hand,False,True,True,3840
+D 50 candidates + filter,13,hand,False,True,True,3779
+D 50 candidates + filter,14,hand,False,True,True,3848
+D 50 candidates + filter,15,hand,False,True,True,2984
+D 50 candidates + filter,16,hand,False,True,True,3755
+D 50 candidates + filter,17,hand,False,True,True,3717
+D 50 candidates + filter,18,hand,False,True,True,2323
+D 50 candidates + filter,19,hand,False,False,False,3957
+D 50 candidates + filter,20,generated,False,True,True,3782
+D 50 candidates + filter,21,generated,False,True,True,3890
+D 50 candidates + filter,22,generated,True,False,False,3803
+D 50 candidates + filter,23,generated,False,True,True,3516
+D 50 candidates + filter,24,generated,False,False,False,2092
+D 50 candidates + filter,25,generated,False,True,True,3457
+D 50 candidates + filter,26,generated,True,True,True,3765
+D 50 candidates + filter,27,generated,False,True,True,3756
+D 50 candidates + filter,28,generated,False,True,True,3793
+D 50 candidates + filter,29,generated,False,True,True,3849
+D 50 candidates + filter,30,generated,False,True,True,3428
+D 50 candidates + filter,31,generated,False,True,True,3858
+D 50 candidates + filter,32,generated,False,True,True,3881
+D 50 candidates + filter,33,generated,False,True,True,3770
+D 50 candidates + filter,34,generated,False,True,True,3163
+D 50 candidates + filter,35,generated,True,True,True,3903
+D 50 candidates + filter,36,generated,True,True,True,3439
+D 50 candidates + filter,37,generated,False,False,False,3763
+D 50 candidates + filter,38,generated,False,True,True,3383
+D 50 candidates + filter,39,generated,False,True,True,3613
+D 50 candidates + filter,40,generated,False,True,True,2721
+D 50 candidates + filter,41,generated,False,True,True,3789
+D 50 candidates + filter,42,generated,False,True,True,3859
+D 50 candidates + filter,43,generated,False,True,True,3934
+D 50 candidates + filter,44,generated,True,True,True,3836
+D 50 candidates + filter,45,generated,False,True,True,3856
+D 50 candidates + filter,46,generated,False,True,True,3459
+D 50 candidates + filter,47,generated,True,False,False,3716
+D 50 candidates + filter,48,generated,True,True,True,3839
+D 50 candidates + filter,49,generated,False,True,True,3468
+D 50 candidates + filter,50,generated,False,True,True,3645
+D 50 candidates + filter,51,generated,False,True,True,3804
+D 50 candidates + filter,52,generated,False,False,False,2897
+D 50 candidates + filter,53,generated,False,True,True,3891
+D 50 candidates + filter,54,generated,False,True,True,3910
+D 50 candidates + filter,55,generated,False,True,True,3948
+D 50 candidates + filter,56,generated,False,True,True,3800
+D 50 candidates + filter,57,generated,False,False,False,3788
+D 50 candidates + filter,58,generated,True,True,True,3834
+D 50 candidates + filter,59,generated,False,False,False,3673
+D 50 candidates + filter,60,generated,False,True,True,3822
+D 50 candidates + filter,61,generated,False,True,True,3867
+D 50 candidates + filter,62,generated,False,True,True,3756
+D 50 candidates + filter,63,generated,False,False,False,3745
+D 50 candidates + filter,64,generated,False,True,True,3876
+D 50 candidates + filter,65,generated,False,True,True,3466
+D 50 candidates + filter,66,generated,False,True,True,3780
+D 50 candidates + filter,67,generated,False,True,True,3890
+D 50 candidates + filter,68,generated,False,True,True,3906
+D 50 candidates + filter,69,generated,False,False,False,3910
+D 50 candidates + filter,70,generated,False,True,True,3765
+D 50 candidates + filter,71,generated,False,True,True,3842
+D 50 candidates + filter,72,generated,False,True,True,3861
+D 50 candidates + filter,73,generated,False,False,False,3799
+D 50 candidates + filter,74,generated,False,True,True,3868
+D 50 candidates + filter,75,generated,False,True,True,3698
+D 50 candidates + filter,76,generated,False,True,True,3506
+D 50 candidates + filter,77,generated,False,True,True,3851
+D 50 candidates + filter,78,generated,False,True,True,3600
+D 50 candidates + filter,79,generated,True,True,True,3483
+D 50 candidates + filter,80,generated,True,False,False,3486
+D 50 candidates + filter,81,generated,False,True,True,3756
+D 50 candidates + filter,82,generated,False,True,True,3691
+D 50 candidates + filter,83,generated,False,True,True,3700
+D 50 candidates + filter,84,generated,True,False,False,3597
+D 50 candidates + filter,85,generated,False,True,True,3754
+D 50 candidates + filter,86,generated,True,True,True,3852
+D 50 candidates + filter,87,generated,False,True,True,3771
+D 50 candidates + filter,88,generated,False,True,True,3812
+D 50 candidates + filter,89,generated,False,True,True,3922
+D 50 candidates + filter,90,generated,False,False,False,3822
+D 50 candidates + filter,91,generated,False,True,True,3920
+D 50 candidates + filter,92,generated,False,True,True,3732
+D 50 candidates + filter,93,generated,False,True,True,3720
+D 50 candidates + filter,94,generated,True,False,False,3631
+D 50 candidates + filter,95,generated,False,True,True,3863
+D 50 candidates + filter,96,generated,True,True,True,3512
+D 50 candidates + filter,97,generated,False,True,True,3600
+D 50 candidates + filter,98,generated,False,True,True,3472
+D 50 candidates + filter,99,generated,False,False,False,3251
+D 50 candidates + filter,100,generated,False,True,True,3207
+D 50 candidates + filter,101,generated,False,True,True,3910
+D 50 candidates + filter,102,generated,False,True,True,3839
+D 50 candidates + filter,103,generated,False,True,True,3855
+D 50 candidates + filter,104,generated,False,True,True,3721
+D 50 candidates + filter,105,generated,False,True,True,3858
+D 50 candidates + filter,106,generated,False,True,True,3526
+D 50 candidates + filter,107,generated,False,True,True,3803
+D 50 candidates + filter,108,generated,False,True,True,3876
+D 50 candidates + filter,109,generated,False,True,True,3859
+D 50 candidates + filter,110,generated,False,True,True,3877
+D 50 candidates + filter,111,generated,True,True,True,3819
+D 50 candidates + filter,112,generated,True,True,True,3344
+D 50 candidates + filter,113,generated,False,True,True,3834
+D 50 candidates + filter,114,generated,False,True,True,3312
+D 50 candidates + filter,115,generated,False,False,False,3918
+D 50 candidates + filter,116,generated,True,True,True,3726
+D 50 candidates + filter,117,generated,False,True,True,3803
+D 50 candidates + filter,118,generated,False,True,True,3799
+D 50 candidates + filter,119,generated,False,True,True,3815
+A + neighbours,0,hand,True,True,True,10746
+A + neighbours,1,hand,False,True,True,11279
+A + neighbours,2,hand,False,True,True,11336
+A + neighbours,3,hand,True,True,True,10260
+A + neighbours,4,hand,False,False,False,10728
+A + neighbours,5,hand,False,False,True,11407
+A + neighbours,6,hand,False,True,True,9953
+A + neighbours,7,hand,False,True,True,10600
+A + neighbours,8,hand,True,True,True,10769
+A + neighbours,9,hand,False,True,True,11284
+A + neighbours,10,hand,False,True,True,11460
+A + neighbours,11,hand,True,False,False,9070
+A + neighbours,12,hand,False,True,True,11163
+A + neighbours,13,hand,False,True,True,11071
+A + neighbours,14,hand,False,True,True,10744
+A + neighbours,15,hand,False,True,True,10030
+A + neighbours,16,hand,False,True,True,10783
+A + neighbours,17,hand,False,True,True,11305
+A + neighbours,18,hand,False,True,True,9065
+A + neighbours,19,hand,False,False,False,11242
+A + neighbours,20,generated,False,True,True,9585
+A + neighbours,21,generated,False,True,True,11423
+A + neighbours,22,generated,True,False,False,8922
+A + neighbours,23,generated,False,True,True,10615
+A + neighbours,24,generated,False,False,True,7923
+A + neighbours,25,generated,False,True,True,11054
+A + neighbours,26,generated,True,True,True,10935
+A + neighbours,27,generated,False,True,True,10782
+A + neighbours,28,generated,False,True,True,8785
+A + neighbours,29,generated,False,True,True,9277
+A + neighbours,30,generated,False,True,True,9582
+A + neighbours,31,generated,False,True,True,11176
+A + neighbours,32,generated,False,True,True,9618
+A + neighbours,33,generated,False,True,True,9346
+A + neighbours,34,generated,False,True,True,8899
+A + neighbours,35,generated,True,True,True,11178
+A + neighbours,36,generated,True,True,True,9334
+A + neighbours,37,generated,False,False,False,11311
+A + neighbours,38,generated,False,True,True,10745
+A + neighbours,39,generated,False,True,True,8651
+A + neighbours,40,generated,False,True,True,11212
+A + neighbours,41,generated,False,True,True,11076
+A + neighbours,42,generated,False,True,True,9583
+A + neighbours,43,generated,False,True,True,11189
+A + neighbours,44,generated,True,False,False,10549
+A + neighbours,45,generated,False,True,True,10861
+A + neighbours,46,generated,False,True,True,10577
+A + neighbours,47,generated,True,False,False,10742
+A + neighbours,48,generated,True,True,True,11338
+A + neighbours,49,generated,False,True,True,11281
+A + neighbours,50,generated,False,True,True,11081
+A + neighbours,51,generated,False,True,True,7573
+A + neighbours,52,generated,False,False,False,9935
+A + neighbours,53,generated,False,True,True,11096
+A + neighbours,54,generated,False,True,True,9191
+A + neighbours,55,generated,False,True,True,10754
+A + neighbours,56,generated,False,True,True,10567
+A + neighbours,57,generated,False,False,False,11507
+A + neighbours,58,generated,True,True,True,9303
+A + neighbours,59,generated,False,False,False,11151
+A + neighbours,60,generated,False,True,True,7050
+A + neighbours,61,generated,False,True,True,10870
+A + neighbours,62,generated,False,True,True,10782
+A + neighbours,63,generated,False,True,True,10947
+A + neighbours,64,generated,False,True,True,11056
+A + neighbours,65,generated,False,True,True,10325
+A + neighbours,66,generated,False,True,True,10208
+A + neighbours,67,generated,False,True,True,9650
+A + neighbours,68,generated,False,True,True,4636
+A + neighbours,69,generated,False,False,False,11501
+A + neighbours,70,generated,False,True,True,8812
+A + neighbours,71,generated,False,True,True,9019
+A + neighbours,72,generated,False,True,True,11362
+A + neighbours,73,generated,False,False,False,10750
+A + neighbours,74,generated,False,True,True,11428
+A + neighbours,75,generated,False,True,True,11152
+A + neighbours,76,generated,False,True,True,9529
+A + neighbours,77,generated,False,True,True,9454
+A + neighbours,78,generated,False,True,True,9240
+A + neighbours,79,generated,True,True,True,7515
+A + neighbours,80,generated,True,True,True,9871
+A + neighbours,81,generated,False,True,True,10774
+A + neighbours,82,generated,False,True,True,8845
+A + neighbours,83,generated,False,True,True,10871
+A + neighbours,84,generated,True,False,False,10418
+A + neighbours,85,generated,False,True,True,11570
+A + neighbours,86,generated,True,True,True,11022
+A + neighbours,87,generated,False,True,True,11476
+A + neighbours,88,generated,False,True,True,10750
+A + neighbours,89,generated,False,True,True,10397
+A + neighbours,90,generated,False,False,False,11561
+A + neighbours,91,generated,False,True,True,10300
+A + neighbours,92,generated,False,True,True,10918
+A + neighbours,93,generated,False,True,True,9153
+A + neighbours,94,generated,True,False,False,11057
+A + neighbours,95,generated,False,True,True,8930
+A + neighbours,96,generated,True,True,True,8440
+A + neighbours,97,generated,False,True,True,11350
+A + neighbours,98,generated,False,True,True,11064
+A + neighbours,99,generated,False,True,True,9730
+A + neighbours,100,generated,False,True,True,10172
+A + neighbours,101,generated,False,True,True,10763
+A + neighbours,102,generated,False,True,True,10654
+A + neighbours,103,generated,False,True,True,10948
+A + neighbours,104,generated,False,True,True,8402
+A + neighbours,105,generated,False,True,True,11523
+A + neighbours,106,generated,False,True,True,11153
+A + neighbours,107,generated,False,True,True,11513
+A + neighbours,108,generated,False,True,True,11248
+A + neighbours,109,generated,False,True,True,11329
+A + neighbours,110,generated,False,True,True,9653
+A + neighbours,111,generated,True,True,True,10432
+A + neighbours,112,generated,True,False,False,10287
+A + neighbours,113,generated,False,True,True,10594
+A + neighbours,114,generated,False,True,True,10555
+A + neighbours,115,generated,False,False,False,9150
+A + neighbours,116,generated,True,True,True,9392
+A + neighbours,117,generated,False,True,True,10412
+A + neighbours,118,generated,False,True,True,8523
+A + neighbours,119,generated,False,True,True,11565
+D + neighbours,0,hand,True,True,True,10746
+D + neighbours,1,hand,False,True,True,11279
+D + neighbours,2,hand,False,True,True,11312
+D + neighbours,3,hand,True,True,True,10260
+D + neighbours,4,hand,False,False,False,10193
+D + neighbours,5,hand,False,False,True,11215
+D + neighbours,6,hand,False,True,True,9953
+D + neighbours,7,hand,False,True,True,10600
+D + neighbours,8,hand,True,True,True,10549
+D + neighbours,9,hand,False,True,True,11284
+D + neighbours,10,hand,False,True,True,11460
+D + neighbours,11,hand,True,True,True,9703
+D + neighbours,12,hand,False,True,True,10701
+D + neighbours,13,hand,False,True,True,11228
+D + neighbours,14,hand,False,True,True,10978
+D + neighbours,15,hand,False,True,True,10030
+D + neighbours,16,hand,False,True,True,10783
+D + neighbours,17,hand,False,True,True,11364
+D + neighbours,18,hand,False,True,True,9065
+D + neighbours,19,hand,False,False,False,11242
+D + neighbours,20,generated,False,True,True,9585
+D + neighbours,21,generated,False,True,True,11423
+D + neighbours,22,generated,True,False,False,11435
+D + neighbours,23,generated,False,True,True,10615
+D + neighbours,24,generated,False,False,True,9945
+D + neighbours,25,generated,False,True,True,10696
+D + neighbours,26,generated,True,True,True,10935
+D + neighbours,27,generated,False,True,True,10782
+D + neighbours,28,generated,False,True,True,10777
+D + neighbours,29,generated,False,True,True,9697
+D + neighbours,30,generated,False,True,True,9242
+D + neighbours,31,generated,False,True,True,11176
+D + neighbours,32,generated,False,True,True,9629
+D + neighbours,33,generated,False,True,True,9346
+D + neighbours,34,generated,False,True,True,8899
+D + neighbours,35,generated,True,True,True,9378
+D + neighbours,36,generated,True,True,True,8313
+D + neighbours,37,generated,False,False,False,11311
+D + neighbours,38,generated,False,True,True,10745
+D + neighbours,39,generated,False,True,True,8651
+D + neighbours,40,generated,False,True,True,10371
+D + neighbours,41,generated,False,True,True,11076
+D + neighbours,42,generated,False,True,True,9583
+D + neighbours,43,generated,False,True,True,11189
+D + neighbours,44,generated,True,True,True,11284
+D + neighbours,45,generated,False,True,True,10861
+D + neighbours,46,generated,False,True,True,10577
+D + neighbours,47,generated,True,False,False,11204
+D + neighbours,48,generated,True,True,True,10738
+D + neighbours,49,generated,False,True,True,11281
+D + neighbours,50,generated,False,True,True,11081
+D + neighbours,51,generated,False,True,True,7553
+D + neighbours,52,generated,False,False,False,10431
+D + neighbours,53,generated,False,True,True,10765
+D + neighbours,54,generated,False,True,True,9191
+D + neighbours,55,generated,False,True,True,10754
+D + neighbours,56,generated,False,True,True,10567
+D + neighbours,57,generated,False,False,False,11507
+D + neighbours,58,generated,True,True,True,9244
+D + neighbours,59,generated,False,False,False,11151
+D + neighbours,60,generated,False,True,True,7050
+D + neighbours,61,generated,False,True,True,11588
+D + neighbours,62,generated,False,True,True,10782
+D + neighbours,63,generated,False,False,False,10806
+D + neighbours,64,generated,False,True,True,11056
+D + neighbours,65,generated,False,True,True,10526
+D + neighbours,66,generated,False,True,True,10969
+D + neighbours,67,generated,False,True,True,9724
+D + neighbours,68,generated,False,True,True,4636
+D + neighbours,69,generated,False,False,False,11501
+D + neighbours,70,generated,False,True,True,8812
+D + neighbours,71,generated,False,True,True,9019
+D + neighbours,72,generated,False,True,True,11362
+D + neighbours,73,generated,False,False,False,10763
+D + neighbours,74,generated,False,True,True,11428
+D + neighbours,75,generated,False,True,True,11152
+D + neighbours,76,generated,False,True,True,10033
+D + neighbours,77,generated,False,True,True,9454
+D + neighbours,78,generated,False,True,True,9240
+D + neighbours,79,generated,True,True,True,9138
+D + neighbours,80,generated,True,False,False,10583
+D + neighbours,81,generated,False,True,True,10782
+D + neighbours,82,generated,False,True,True,8694
+D + neighbours,83,generated,False,True,True,10871
+D + neighbours,84,generated,True,False,False,9880
+D + neighbours,85,generated,False,True,True,11514
+D + neighbours,86,generated,True,True,True,10728
+D + neighbours,87,generated,False,True,True,11483
+D + neighbours,88,generated,False,True,True,10750
+D + neighbours,89,generated,False,True,True,10397
+D + neighbours,90,generated,False,False,False,11479
+D + neighbours,91,generated,False,True,True,10300
+D + neighbours,92,generated,False,True,True,10918
+D + neighbours,93,generated,False,True,True,9153
+D + neighbours,94,generated,True,False,False,10694
+D + neighbours,95,generated,False,True,True,8930
+D + neighbours,96,generated,True,True,True,10898
+D + neighbours,97,generated,False,True,True,11363
+D + neighbours,98,generated,False,True,True,11064
+D + neighbours,99,generated,False,False,False,10395
+D + neighbours,100,generated,False,True,True,10172
+D + neighbours,101,generated,False,True,True,10712
+D + neighbours,102,generated,False,True,True,10654
+D + neighbours,103,generated,False,True,True,10948
+D + neighbours,104,generated,False,True,True,8402
+D + neighbours,105,generated,False,True,True,11523
+D + neighbours,106,generated,False,True,True,11153
+D + neighbours,107,generated,False,True,True,11513
+D + neighbours,108,generated,False,True,True,11248
+D + neighbours,109,generated,False,True,True,11329
+D + neighbours,110,generated,False,True,True,9653
+D + neighbours,111,generated,True,True,True,10330
+D + neighbours,112,generated,True,True,True,10255
+D + neighbours,113,generated,False,True,True,10561
+D + neighbours,114,generated,False,True,True,8314
+D + neighbours,115,generated,False,False,False,9150
+D + neighbours,116,generated,True,True,True,9439
+D + neighbours,117,generated,False,True,True,10412
+D + neighbours,118,generated,False,True,True,9216
+D + neighbours,119,generated,False,True,True,11565

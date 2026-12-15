@@ -101,6 +101,44 @@ What the larger set changes:
 
 R5 keeps the quality of R3 within noise at roughly half the retrieval time. An earlier retrieval-only sweep over BM25 weights (not included in the repository) showed the same: a higher BM25 weight helps the merge on its own, and the re-ranker then makes the exact weight matter little. We recommend R5 as the retriever to ship; the main notebook and the headline figures still use R3.
 
+## Chunk size: 1000 characters is about right
+
+Script: `chunking_sweep.py`; data in `analysis/chunking/`. For each size we rebuilt the dense index and BM25 and ran the lighter retriever (R5) with a fixed context budget: k = 4000 / chunk size passages, so the model always sees about 4,000 characters (8, 5, 4, 3 and 2 passages). Answers use the structured short prompt, 2 runs, on the 20 hand-written and 100 generated questions.
+
+| Chunk size (characters) | Passages sent | Right chunk retrieved, hand / generated | Exact answer, hand / generated |
+|---|---|---|---|
+| 500 | 8 | 80% / 84% | 60% / 58% |
+| 750 | 5 | 80% / 81% | 75% / 52% |
+| **1000 (current)** | 4 | **80% / 82%** | **75% / 57%** |
+| 1500 | 3 | 60% / 75% | 60% / 54% |
+| 2000 | 2 | 55% / 66% | 50% / 48% |
+
+- 500 to 1000 characters are equivalent within noise (one hand-written question is 5 points). 1000 is never worse, so we keep it.
+- 1500 and 2000 are clearly worse. MiniLM embeds only the first 256 tokens (about 1,000 characters) of a chunk, so for longer chunks the dense search never sees the rest. Fewer passages also means fewer chances to catch the answer.
+- Dense search alone does improve with smaller chunks: 49% (1000) to 64% (500) on the generated questions, and 45% to 75% on the hand-written ones. The hybrid is already near its ceiling, so smaller chunks add little to it. A dense-only system would gain from 500-character chunks.
+- Smaller chunks cost more retrieval time (500: about 1.0 s against 0.8 s) because BM25 and the index are twice as large.
+- Limits: overlap was scaled with size (15%), the context budget is in characters not tokens, and the exact-answer figures on 20 questions move by 5 points per question.
+
+## Rafael's three additions on our questions
+
+Script: `rafael_additions.py`; data in `analysis/rafael_additions/`. Rafael tuned these on 60 questions (and says so); we ran them on our 20 hand-written and 100 generated questions with our own implementation (his code was not available). Base is the assignment's hybrid search plus re-rank with 20 candidates.
+
+| Variant | Retrieved, hand / generated | Exact answer, hand / generated | Text sent, cost per 100 queries |
+|---|---|---|---|
+| Base | 80% / 85% | 78% / 55% | 3,600 characters, $0.025 |
+| 50 candidates | 80% / 84% | 73% / 54% | same |
+| Report filter | 85% / 85% | 80% / 53% | same |
+| 50 candidates + filter | 85% / 84% | 80% / 55% | same |
+| Neighbours (chunk before and after) | 85% / 86% | 70% / 57% | 10,000 characters, $0.052 |
+| 50 + filter + neighbours | 90% / 85% | 75% / 61% | 10,000 characters, $0.052 |
+
+(Retrieval for the neighbour rows counts the whole expanded context.)
+
+- **50 candidates:** no gain on either set. Rafael saw 85% to 90% on his generated questions; on ours it is 85% to 84%.
+- **Report filter:** applies to 20% of the hand-written and 17% of the generated questions, the ones that name a report. It rescues one hand-written question (interval 0 to +15 points) and changes nothing on the generated set. Cheap and harmless, weak evidence.
+- **Neighbours:** triples the text sent and doubles the cost. On the hand-written questions it lowers exact answers (78% to 70%). On the generated ones the full combination gains 5.5 points (interval +1 to +10.5), but on the numbers-only check the gain is 1.5 points, so most of it is wording.
+- Conclusion: none of the three is a reliable improvement on questions it was not tuned on. Re-test them on a fresh question set before adopting any.
+
 ## Where we stop
 
 - 16 of the 20 questions are retrieved by at least one of the five retrievers. The final retriever already finds all 16, so 80% is the ceiling for any change that only touches generation.
@@ -126,4 +164,6 @@ R5 keeps the quality of R3 within noise at roughly half the retrieval time. An e
 7. What did not help: `PROMPT_V2`, the equal-weight merge on its own.
 8. Robustness check on 100 generated questions.
 9. A cheaper retriever (BM25 weight 0.7, re-rank the top 8).
-10. Limits and next steps.
+10. Chunk size: 1000 characters is about right.
+11. Rafael's extras on held-out questions.
+12. Limits and next steps.

@@ -1,0 +1,55 @@
+chunk,mode,k,retriever,set,n,hit_rate,mrr,retrieval_ms,context_chars,answer_rate,answer_loose,tokens_in,cost_per_100,gen_ms
+500,equal budget,8,R0 dense,generated,100,0.64,0.447,30.57,3552.8,,,,,
+500,equal budget,8,R0 dense,hand,20,0.75,0.431,32.578,3544.35,,,,,
+500,equal budget,8,R1 BM25,generated,100,0.82,0.676,842.514,3645.38,,,,,
+500,equal budget,8,R1 BM25,hand,20,0.8,0.503,712.091,3612.1,,,,,
+500,equal budget,8,R5 lighter hybrid,generated,100,0.84,0.725,1033.472,3647.46,0.58,0.805,1365.81,0.026,1759.75
+500,equal budget,8,R5 lighter hybrid,hand,20,0.8,0.592,920.818,3627.75,0.6,0.725,1466.5,0.028,2251.011
+500,k=4,4,R0 dense,generated,100,0.55,0.432,30.57,1792.08,,,,,
+500,k=4,4,R0 dense,hand,20,0.7,0.421,32.578,1757.95,,,,,
+500,k=4,4,R1 BM25,generated,100,0.77,0.668,842.514,1839.35,,,,,
+500,k=4,4,R1 BM25,hand,20,0.7,0.483,712.091,1815.55,,,,,
+500,k=4,4,R5 lighter hybrid,generated,100,0.81,0.72,953.393,1832.3,,,,,
+500,k=4,4,R5 lighter hybrid,hand,20,0.75,0.608,827.472,1823.75,,,,,
+750,equal budget,5,R0 dense,generated,100,0.59,0.42,45.26,3321.73,,,,,
+750,equal budget,5,R0 dense,hand,20,0.55,0.325,24.239,3339.7,,,,,
+750,equal budget,5,R1 BM25,generated,100,0.81,0.697,841.332,3484.26,,,,,
+750,equal budget,5,R1 BM25,hand,20,0.7,0.403,522.849,3398.25,,,,,
+750,equal budget,5,R5 lighter hybrid,generated,100,0.81,0.712,1353.784,3488.68,0.52,0.735,1259.48,0.024,1775.41
+750,equal budget,5,R5 lighter hybrid,hand,20,0.8,0.592,1031.99,3428.4,0.75,0.8,1329.8,0.026,2031.722
+750,k=4,4,R0 dense,generated,100,0.56,0.414,45.26,2661.81,,,,,
+750,k=4,4,R0 dense,hand,20,0.55,0.325,24.239,2656.55,,,,,
+750,k=4,4,R1 BM25,generated,100,0.79,0.693,841.332,2791.69,,,,,
+750,k=4,4,R1 BM25,hand,20,0.6,0.383,522.849,2752.7,,,,,
+750,k=4,4,R5 lighter hybrid,generated,100,0.8,0.716,1223.328,2786.46,,,,,
+750,k=4,4,R5 lighter hybrid,hand,20,0.75,0.583,921.975,2737.65,,,,,
+1000,equal budget,4,R0 dense,generated,100,0.49,0.374,35.544,3536.95,,,,,
+1000,equal budget,4,R0 dense,hand,20,0.45,0.338,44.714,3612.05,,,,,
+1000,equal budget,4,R1 BM25,generated,100,0.8,0.728,595.946,3758.26,,,,,
+1000,equal budget,4,R1 BM25,hand,20,0.65,0.475,501.88,3716.35,,,,,
+1000,equal budget,4,R5 lighter hybrid,generated,100,0.82,0.741,773.383,3749.64,0.565,0.77,1295.91,0.025,1662.062
+1000,equal budget,4,R5 lighter hybrid,hand,20,0.8,0.646,697.576,3703.25,0.75,0.85,1371.05,0.026,2058.289
+1500,equal budget,3,R0 dense,generated,100,0.4,0.345,61.182,3798.21,,,,,
+1500,equal budget,3,R0 dense,hand,20,0.45,0.367,34.084,3979.55,,,,,
+1500,equal budget,3,R1 BM25,generated,100,0.79,0.693,529.36,4190.86,,,,,
+1500,equal budget,3,R1 BM25,hand,20,0.6,0.483,393.864,4248.0,,,,,
+1500,equal budget,3,R5 lighter hybrid,generated,100,0.75,0.675,918.598,4137.39,0.54,0.73,1382.34,0.026,1910.767
+1500,equal budget,3,R5 lighter hybrid,hand,20,0.6,0.575,805.962,4139.0,0.6,0.725,1445.15,0.028,2261.789
+1500,k=4,4,R0 dense,generated,100,0.42,0.35,61.182,5072.21,,,,,
+1500,k=4,4,R0 dense,hand,20,0.5,0.379,34.084,5384.0,,,,,
+1500,k=4,4,R1 BM25,generated,100,0.8,0.696,529.36,5617.23,,,,,
+1500,k=4,4,R1 BM25,hand,20,0.65,0.496,393.864,5674.9,,,,,
+1500,k=4,4,R5 lighter hybrid,generated,100,0.78,0.692,1003.024,5545.76,,,,,
+1500,k=4,4,R5 lighter hybrid,hand,20,0.65,0.562,866.185,5537.05,,,,,
+2000,equal budget,2,R0 dense,generated,100,0.29,0.285,41.075,3414.21,,,,,
+2000,equal budget,2,R0 dense,hand,20,0.5,0.375,37.456,3412.45,,,,,
+2000,equal budget,2,R1 BM25,generated,100,0.66,0.58,396.571,3776.07,,,,,
+2000,equal budget,2,R1 BM25,hand,20,0.55,0.45,308.288,3718.35,,,,,
+2000,equal budget,2,R5 lighter hybrid,generated,100,0.66,0.615,894.431,3697.65,0.475,0.615,1240.95,0.023,1559.731
+2000,equal budget,2,R5 lighter hybrid,hand,20,0.55,0.475,807.241,3632.05,0.5,0.6,1287.95,0.024,1773.836
+2000,k=4,4,R0 dense,generated,100,0.34,0.3,41.075,6780.68,,,,,
+2000,k=4,4,R0 dense,hand,20,0.5,0.375,37.456,6775.2,,,,,
+2000,k=4,4,R1 BM25,generated,100,0.78,0.619,396.571,7592.58,,,,,
+2000,k=4,4,R1 BM25,hand,20,0.6,0.462,308.288,7364.15,,,,,
+2000,k=4,4,R5 lighter hybrid,generated,100,0.77,0.668,1306.988,7465.17,,,,,
+2000,k=4,4,R5 lighter hybrid,hand,20,0.7,0.55,1250.436,7298.0,,,,,

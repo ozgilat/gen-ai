@@ -9,7 +9,7 @@ Use this prompt to build or rebuild the deck. It is self-contained. Run `prompts
 Build a PowerPoint deck (`presentation/RAG_Rafael_Oz.pptx`) that tells a two-person course team's story: what we changed in a RAG system over IPCC climate reports, why, and what each change was worth compared with the original pipeline.
 
 - **Audience:** the GenAI course lecturer and classmates. They know what RAG is. Explain BM25, reciprocal rank fusion, and cross-encoder in a short clause the first time they appear.
-- **Length:** 14 slides, for 15 to 20 minutes. Leave questions for the end.
+- **Length:** 16 slides, for 15 to 20 minutes. Leave questions for the end.
 - **Presenters:** Rafael presents retrieval, Oz presents answer generation. Put both names on the title slide and tag each section with its presenter.
 - **Tone:** direct and honest. Show what did not help as a finding, not as an apology.
 
@@ -60,6 +60,8 @@ One message per slide. Titles are short, sentence case, and end with no period.
 9b. **"Holds on 100 generated questions".** Same chart and delta list as slide 7, from `analysis/generated/path.csv`: retrieval 49% to 85%, exact answer 27% to 55%, whole change +28 points (+18 to +38). Flag the structured answer's interval touching 0 and `PROMPT_V2` as worse (-10). Footnote: questions are LLM-written from random passages, 2 runs each, and favour BM25.
 10. **"The price of the gain".** Baseline against final for retrieval time, generation time, input tokens, and cost per 100 queries, with the change. Note that the re-ranker runs on CPU here and that the cost uses assumed list prices.
 10b. **"Same quality in half the time" (Rafael).** The lighter retriever (BM25 weight 0.7, dense 0.3, re-rank only the top 8 instead of about 40) against the current final, on both question sets: retrieval hit, exact answer, retrieval time. Say the answers are equal within noise and that the headline figures in the deck use the earlier retriever.
+10c. **"Chunk size: 1000 is about right" (Rafael).** Clustered bar chart of the lighter retriever's retrieval hit by chunk size (500, 750, 1000, 1500, 2000) on both question sets, from `analysis/chunking/summary.csv`, with three notes (500 to 1000 equivalent, 1500 and up worse because MiniLM reads about 1,000 characters, dense alone gains from small chunks). State that the model always gets about 4,000 characters.
+10d. **"Rafael's extras on new questions" (Rafael).** Table of the six variants in `analysis/rafael_additions/summary.csv` (retrieved and exact answer on both sets, cost per 100 queries). Callout: none is a reliable gain on questions it was not tuned on; neighbours triple the text and double the cost.
 11. **"Limits and next steps" (dark).** Left: the limits from the honesty rules, in short lines (including that the generated questions favour BM25). Right: the ceiling (16 of 20 hand-written questions are findable; 4 are not found by any retriever, name them), and next steps (ship the lighter retriever, try other chunk sizes or query rewriting for the 4 misses, add more questions and hand-grade).
 
 Add speaker notes to every slide: two to four sentences, who speaks, and the one number to say aloud.
@@ -97,4 +99,4 @@ Checks before handing back:
 
 ## Definition of done
 
-The deck exists at `presentation/RAG_Rafael_Oz.pptx`, all 14 slides pass the checks above, and the reply to the user lists the slide titles, anything in the analysis you could not show honestly in the space available, and the one thing you would change with more time.
+The deck exists at `presentation/RAG_Rafael_Oz.pptx`, all 16 slides pass the checks above, and the reply to the user lists the slide titles, anything in the analysis you could not show honestly in the space available, and the one thing you would change with more time.

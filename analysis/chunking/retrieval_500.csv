@@ -1,0 +1,721 @@
+chunk,overlap,mode,k,retriever,qi,set,hit,rr,retrieval_ms,context_chars
+500,75,equal budget,8,R0 dense,0,hand,True,1.0,29.984100023284554,3461
+500,75,equal budget,8,R1 BM25,0,hand,True,1.0,799.6706999838352,3379
+500,75,equal budget,8,R5 lighter hybrid,0,hand,True,0.5,1148.0354000232182,3428
+500,75,equal budget,8,R0 dense,1,hand,True,0.5,28.878999990411103,3569
+500,75,equal budget,8,R1 BM25,1,hand,True,1.0,579.3198000174016,3657
+500,75,equal budget,8,R5 lighter hybrid,1,hand,True,1.0,788.8696999871172,3641
+500,75,equal budget,8,R0 dense,2,hand,False,0.0,33.77749997889623,3593
+500,75,equal budget,8,R1 BM25,2,hand,True,0.2,679.2310000164434,3676
+500,75,equal budget,8,R5 lighter hybrid,2,hand,True,0.5,902.1381000056863,3570
+500,75,equal budget,8,R0 dense,3,hand,True,0.25,36.2382999737747,3524
+500,75,equal budget,8,R1 BM25,3,hand,True,0.5,474.4057999923825,3532
+500,75,equal budget,8,R5 lighter hybrid,3,hand,True,0.5,662.9334999597631,3653
+500,75,equal budget,8,R0 dense,4,hand,False,0.0,43.91139996005222,3557
+500,75,equal budget,8,R1 BM25,4,hand,False,0.0,382.1098000044003,3719
+500,75,equal budget,8,R5 lighter hybrid,4,hand,False,0.0,570.6470999866724,3586
+500,75,equal budget,8,R0 dense,5,hand,False,0.0,31.560200033709407,3580
+500,75,equal budget,8,R1 BM25,5,hand,False,0.0,411.8195000337437,3677
+500,75,equal budget,8,R5 lighter hybrid,5,hand,False,0.0,598.3593000564724,3643
+500,75,equal budget,8,R0 dense,6,hand,True,0.5,38.59249997185543,3613
+500,75,equal budget,8,R1 BM25,6,hand,True,0.2,959.8845000145957,3540
+500,75,equal budget,8,R5 lighter hybrid,6,hand,True,1.0,1141.2030999781564,3550
+500,75,equal budget,8,R0 dense,7,hand,True,0.5,33.00709999166429,3472
+500,75,equal budget,8,R1 BM25,7,hand,True,1.0,932.2860999964178,3505
+500,75,equal budget,8,R5 lighter hybrid,7,hand,True,1.0,1163.6909999651834,3556
+500,75,equal budget,8,R0 dense,8,hand,True,1.0,31.405200017616153,3173
+500,75,equal budget,8,R1 BM25,8,hand,True,0.3333333333333333,895.2577000018209,3725
+500,75,equal budget,8,R5 lighter hybrid,8,hand,True,0.3333333333333333,1092.6745000178926,3679
+500,75,equal budget,8,R0 dense,9,hand,True,0.5,33.2726999768056,3483
+500,75,equal budget,8,R1 BM25,9,hand,True,1.0,952.6095999754034,3587
+500,75,equal budget,8,R5 lighter hybrid,9,hand,True,1.0,1143.5229000053369,3578
+500,75,equal budget,8,R0 dense,10,hand,True,1.0,30.775599996559322,3617
+500,75,equal budget,8,R1 BM25,10,hand,True,1.0,634.075700014364,3719
+500,75,equal budget,8,R5 lighter hybrid,10,hand,True,0.5,795.6874000374228,3714
+500,75,equal budget,8,R0 dense,11,hand,False,0.0,34.24300003098324,3635
+500,75,equal budget,8,R1 BM25,11,hand,False,0.0,897.1617999486625,3360
+500,75,equal budget,8,R5 lighter hybrid,11,hand,False,0.0,1097.221499949228,3396
+500,75,equal budget,8,R0 dense,12,hand,True,0.25,29.34169996296987,3688
+500,75,equal budget,8,R1 BM25,12,hand,True,1.0,928.0570999835618,3703
+500,75,equal budget,8,R5 lighter hybrid,12,hand,True,1.0,1132.4570999713615,3752
+500,75,equal budget,8,R0 dense,13,hand,True,0.3333333333333333,39.987900003325194,3555
+500,75,equal budget,8,R1 BM25,13,hand,True,1.0,826.2277999892831,3632
+500,75,equal budget,8,R5 lighter hybrid,13,hand,True,1.0,1015.6398999970406,3865
+500,75,equal budget,8,R0 dense,14,hand,True,0.25,30.216399987693876,3379
+500,75,equal budget,8,R1 BM25,14,hand,True,0.5,428.34769998444244,3673
+500,75,equal budget,8,R5 lighter hybrid,14,hand,True,1.0,645.0248999753967,3504
+500,75,equal budget,8,R0 dense,15,hand,True,0.2,28.287499968428165,3473
+500,75,equal budget,8,R1 BM25,15,hand,True,0.5,777.9145000386052,3703
+500,75,equal budget,8,R5 lighter hybrid,15,hand,True,1.0,959.6472000121139,3695
+500,75,equal budget,8,R0 dense,16,hand,True,1.0,26.701099995989352,3750
+500,75,equal budget,8,R1 BM25,16,hand,True,0.3333333333333333,606.5135999815539,3754
+500,75,equal budget,8,R5 lighter hybrid,16,hand,True,1.0,859.5965999411419,3733
+500,75,equal budget,8,R0 dense,17,hand,True,1.0,31.348899996373802,3615
+500,75,equal budget,8,R1 BM25,17,hand,True,0.25,424.0288999862969,3561
+500,75,equal budget,8,R5 lighter hybrid,17,hand,True,0.3333333333333333,619.1334999748506,3700
+500,75,equal budget,8,R0 dense,18,hand,True,0.3333333333333333,29.475799994543195,3404
+500,75,equal budget,8,R1 BM25,18,hand,True,0.25,751.2866000179201,3505
+500,75,equal budget,8,R5 lighter hybrid,18,hand,True,0.16666666666666666,971.0245999740437,3513
+500,75,equal budget,8,R0 dense,19,hand,False,0.0,30.558699974790215,3746
+500,75,equal budget,8,R1 BM25,19,hand,False,0.0,901.6157999867573,3635
+500,75,equal budget,8,R5 lighter hybrid,19,hand,False,0.0,1108.8522999780253,3799
+500,75,equal budget,8,R0 dense,20,generated,True,1.0,31.011000042781234,3715
+500,75,equal budget,8,R1 BM25,20,generated,True,0.5,958.4900999907404,3797
+500,75,equal budget,8,R5 lighter hybrid,20,generated,True,1.0,1173.3247000374831,3864
+500,75,equal budget,8,R0 dense,21,generated,False,0.0,29.593200015369803,3739
+500,75,equal budget,8,R1 BM25,21,generated,False,0.0,1264.8851000121795,3512
+500,75,equal budget,8,R5 lighter hybrid,21,generated,False,0.0,1455.856100015808,3734
+500,75,equal budget,8,R0 dense,22,generated,False,0.0,30.959299998357892,3614
+500,75,equal budget,8,R1 BM25,22,generated,False,0.0,713.5201999917626,3549
+500,75,equal budget,8,R5 lighter hybrid,22,generated,False,0.0,868.8113000243902,3494
+500,75,equal budget,8,R0 dense,23,generated,True,1.0,31.44419996533543,3295
+500,75,equal budget,8,R1 BM25,23,generated,True,1.0,1119.3767000222579,3409
+500,75,equal budget,8,R5 lighter hybrid,23,generated,True,1.0,1306.389199977275,3381
+500,75,equal budget,8,R0 dense,24,generated,True,0.125,31.272699998226017,3624
+500,75,equal budget,8,R1 BM25,24,generated,True,1.0,910.6718000257388,3698
+500,75,equal budget,8,R5 lighter hybrid,24,generated,True,1.0,1118.0339999846183,3593
+500,75,equal budget,8,R0 dense,25,generated,True,0.25,28.138900001067668,3435
+500,75,equal budget,8,R1 BM25,25,generated,True,1.0,791.2536000367254,3629
+500,75,equal budget,8,R5 lighter hybrid,25,generated,True,0.5,943.5436000349,3759
+500,75,equal budget,8,R0 dense,26,generated,True,1.0,31.618500011973083,3366
+500,75,equal budget,8,R1 BM25,26,generated,True,1.0,1125.9640000062063,3403
+500,75,equal budget,8,R5 lighter hybrid,26,generated,True,1.0,1321.7460000305437,3175
+500,75,equal budget,8,R0 dense,27,generated,True,0.25,27.307200012728572,3626
+500,75,equal budget,8,R1 BM25,27,generated,True,1.0,808.9112999732606,3560
+500,75,equal budget,8,R5 lighter hybrid,27,generated,True,1.0,1003.7133999867365,3647
+500,75,equal budget,8,R0 dense,28,generated,True,1.0,32.06900000805035,3555
+500,75,equal budget,8,R1 BM25,28,generated,True,1.0,661.374099960085,3708
+500,75,equal budget,8,R5 lighter hybrid,28,generated,True,1.0,808.2914999686182,3721
+500,75,equal budget,8,R0 dense,29,generated,True,1.0,31.037300010211766,3716
+500,75,equal budget,8,R1 BM25,29,generated,True,1.0,879.3371000210755,3617
+500,75,equal budget,8,R5 lighter hybrid,29,generated,True,1.0,1073.6971000442281,3795
+500,75,equal budget,8,R0 dense,30,generated,True,1.0,29.157199955079705,3660
+500,75,equal budget,8,R1 BM25,30,generated,True,1.0,910.550200031139,3456
+500,75,equal budget,8,R5 lighter hybrid,30,generated,True,1.0,1099.9131000135094,3519
+500,75,equal budget,8,R0 dense,31,generated,False,0.0,30.389899970032275,3611
+500,75,equal budget,8,R1 BM25,31,generated,True,1.0,814.7436000290327,3598
+500,75,equal budget,8,R5 lighter hybrid,31,generated,True,1.0,985.6125999940559,3737
+500,75,equal budget,8,R0 dense,32,generated,True,0.14285714285714285,27.844500029459596,3655
+500,75,equal budget,8,R1 BM25,32,generated,False,0.0,647.5962999975309,3664
+500,75,equal budget,8,R5 lighter hybrid,32,generated,False,0.0,806.2770999968052,3683
+500,75,equal budget,8,R0 dense,33,generated,True,0.25,28.883299964945763,3643
+500,75,equal budget,8,R1 BM25,33,generated,True,1.0,731.6650000284426,3670
+500,75,equal budget,8,R5 lighter hybrid,33,generated,True,0.25,891.4641999872401,3675
+500,75,equal budget,8,R0 dense,34,generated,False,0.0,33.87489996384829,3396
+500,75,equal budget,8,R1 BM25,34,generated,True,0.2,564.0997000155039,3564
+500,75,equal budget,8,R5 lighter hybrid,34,generated,True,0.5,741.6525000007823,3506
+500,75,equal budget,8,R0 dense,35,generated,False,0.0,30.020700010936707,3737
+500,75,equal budget,8,R1 BM25,35,generated,True,0.5,906.1033999896608,3788
+500,75,equal budget,8,R5 lighter hybrid,35,generated,True,0.5,1059.8621999961324,3812
+500,75,equal budget,8,R0 dense,36,generated,True,0.3333333333333333,27.659699961077422,3413
+500,75,equal budget,8,R1 BM25,36,generated,True,1.0,749.8219000408426,3666
+500,75,equal budget,8,R5 lighter hybrid,36,generated,True,1.0,916.3182000047527,3653
+500,75,equal budget,8,R0 dense,37,generated,False,0.0,26.801600004546344,3666
+500,75,equal budget,8,R1 BM25,37,generated,True,0.3333333333333333,809.9548000027426,3739
+500,75,equal budget,8,R5 lighter hybrid,37,generated,True,0.25,1008.8063000002876,3798
+500,75,equal budget,8,R0 dense,38,generated,False,0.0,29.5742999878712,3605
+500,75,equal budget,8,R1 BM25,38,generated,True,1.0,904.8055000021122,3705
+500,75,equal budget,8,R5 lighter hybrid,38,generated,True,1.0,1067.9436000064015,3493
+500,75,equal budget,8,R0 dense,39,generated,True,0.5,26.666500023566186,3575
+500,75,equal budget,8,R1 BM25,39,generated,True,1.0,432.05060000764206,3593
+500,75,equal budget,8,R5 lighter hybrid,39,generated,True,1.0,596.9081000075676,3641
+500,75,equal budget,8,R0 dense,40,generated,True,1.0,67.24000000394881,3407
+500,75,equal budget,8,R1 BM25,40,generated,True,1.0,974.7145000146702,3585
+500,75,equal budget,8,R5 lighter hybrid,40,generated,True,1.0,1193.7835999997333,3448
+500,75,equal budget,8,R0 dense,41,generated,True,1.0,29.783600009977818,3893
+500,75,equal budget,8,R1 BM25,41,generated,True,1.0,1033.0958000267856,3831
+500,75,equal budget,8,R5 lighter hybrid,41,generated,True,1.0,1204.2387000401504,3788
+500,75,equal budget,8,R0 dense,42,generated,True,0.5,28.477499959990382,3545
+500,75,equal budget,8,R1 BM25,42,generated,True,1.0,1012.1416000183672,3614
+500,75,equal budget,8,R5 lighter hybrid,42,generated,True,1.0,1204.0889999479987,3643
+500,75,equal budget,8,R0 dense,43,generated,True,1.0,28.390799998305738,3296
+500,75,equal budget,8,R1 BM25,43,generated,True,1.0,656.1370000126772,3082
+500,75,equal budget,8,R5 lighter hybrid,43,generated,True,1.0,862.4243999947794,3580
+500,75,equal budget,8,R0 dense,44,generated,False,0.0,33.67690002778545,3209
+500,75,equal budget,8,R1 BM25,44,generated,True,0.16666666666666666,1400.7924000034109,3611
+500,75,equal budget,8,R5 lighter hybrid,44,generated,False,0.0,1579.7159000649117,3246
+500,75,equal budget,8,R0 dense,45,generated,True,1.0,30.798499996308237,3488
+500,75,equal budget,8,R1 BM25,45,generated,True,1.0,869.3861000356264,3485
+500,75,equal budget,8,R5 lighter hybrid,45,generated,True,1.0,1048.1655000476167,3261
+500,75,equal budget,8,R0 dense,46,generated,True,1.0,35.973999998532236,3647
+500,75,equal budget,8,R1 BM25,46,generated,True,1.0,1415.8593000029214,3783
+500,75,equal budget,8,R5 lighter hybrid,46,generated,True,1.0,1641.2407999741845,3697
+500,75,equal budget,8,R0 dense,47,generated,False,0.0,32.24249999038875,3589
+500,75,equal budget,8,R1 BM25,47,generated,False,0.0,921.5087000047788,3738
+500,75,equal budget,8,R5 lighter hybrid,47,generated,False,0.0,1123.5447999788448,3777
+500,75,equal budget,8,R0 dense,48,generated,False,0.0,33.834500005468726,3627
+500,75,equal budget,8,R1 BM25,48,generated,False,0.0,912.958700035233,3526
+500,75,equal budget,8,R5 lighter hybrid,48,generated,False,0.0,1082.659500068985,3602
+500,75,equal budget,8,R0 dense,49,generated,True,1.0,34.00149999652058,3524
+500,75,equal budget,8,R1 BM25,49,generated,True,1.0,1081.4365000114776,3585
+500,75,equal budget,8,R5 lighter hybrid,49,generated,True,1.0,1262.5525000039488,3694
+500,75,equal budget,8,R0 dense,50,generated,True,0.16666666666666666,31.83839999837801,3134
+500,75,equal budget,8,R1 BM25,50,generated,True,0.5,623.5248000011779,3660
+500,75,equal budget,8,R5 lighter hybrid,50,generated,True,1.0,768.2615999947302,3665
+500,75,equal budget,8,R0 dense,51,generated,True,0.3333333333333333,29.99050001380965,3761
+500,75,equal budget,8,R1 BM25,51,generated,False,0.0,876.0309000499547,3487
+500,75,equal budget,8,R5 lighter hybrid,51,generated,False,0.0,1080.1487000426278,3610
+500,75,equal budget,8,R0 dense,52,generated,False,0.0,29.762200021650642,3350
+500,75,equal budget,8,R1 BM25,52,generated,False,0.0,887.4472000170499,3754
+500,75,equal budget,8,R5 lighter hybrid,52,generated,False,0.0,1139.7115000290796,3662
+500,75,equal budget,8,R0 dense,53,generated,True,1.0,26.954400003887713,3677
+500,75,equal budget,8,R1 BM25,53,generated,True,1.0,823.1534999795258,3812
+500,75,equal budget,8,R5 lighter hybrid,53,generated,True,1.0,979.1039999690838,3793
+500,75,equal budget,8,R0 dense,54,generated,True,1.0,30.311400012578815,3560
+500,75,equal budget,8,R1 BM25,54,generated,True,1.0,630.933600012213,3783
+500,75,equal budget,8,R5 lighter hybrid,54,generated,True,1.0,788.8414000044577,3804
+500,75,equal budget,8,R0 dense,55,generated,True,1.0,30.397099966648966,3810
+500,75,equal budget,8,R1 BM25,55,generated,True,1.0,819.6879000170156,3781
+500,75,equal budget,8,R5 lighter hybrid,55,generated,True,1.0,1020.4031999455765,3906
+500,75,equal budget,8,R0 dense,56,generated,True,0.2,32.73740003351122,3745
+500,75,equal budget,8,R1 BM25,56,generated,True,0.2,971.3966999552213,3840
+500,75,equal budget,8,R5 lighter hybrid,56,generated,True,0.5,1128.0521000153385,3826
+500,75,equal budget,8,R0 dense,57,generated,True,1.0,34.00250000413507,3710
+500,75,equal budget,8,R1 BM25,57,generated,True,1.0,1223.2393000158481,3724
+500,75,equal budget,8,R5 lighter hybrid,57,generated,True,1.0,1419.911900011357,3623
+500,75,equal budget,8,R0 dense,58,generated,True,1.0,33.4644999820739,3651
+500,75,equal budget,8,R1 BM25,58,generated,True,1.0,988.6046000174247,3607
+500,75,equal budget,8,R5 lighter hybrid,58,generated,True,1.0,1147.9405999998562,3606
+500,75,equal budget,8,R0 dense,59,generated,False,0.0,32.88910002447665,3505
+500,75,equal budget,8,R1 BM25,59,generated,True,1.0,968.7791999895126,3760
+500,75,equal budget,8,R5 lighter hybrid,59,generated,True,0.5,1159.3452999950387,3781
+500,75,equal budget,8,R0 dense,60,generated,False,0.0,26.423799979966134,3349
+500,75,equal budget,8,R1 BM25,60,generated,True,1.0,640.3407999896444,3796
+500,75,equal budget,8,R5 lighter hybrid,60,generated,True,1.0,788.3376999525353,3733
+500,75,equal budget,8,R0 dense,61,generated,False,0.0,30.440800008364022,3705
+500,75,equal budget,8,R1 BM25,61,generated,True,1.0,728.3188999863341,3639
+500,75,equal budget,8,R5 lighter hybrid,61,generated,True,1.0,939.8273000260815,3553
+500,75,equal budget,8,R0 dense,62,generated,True,1.0,33.16869999980554,3675
+500,75,equal budget,8,R1 BM25,62,generated,True,1.0,968.0909999879077,3589
+500,75,equal budget,8,R5 lighter hybrid,62,generated,True,1.0,1189.6095999400131,3581
+500,75,equal budget,8,R0 dense,63,generated,False,0.0,26.930299995001405,3602
+500,75,equal budget,8,R1 BM25,63,generated,True,1.0,885.3649000520818,3789
+500,75,equal budget,8,R5 lighter hybrid,63,generated,True,1.0,1083.9929000358097,3704
+500,75,equal budget,8,R0 dense,64,generated,False,0.0,29.352299985475838,3384
+500,75,equal budget,8,R1 BM25,64,generated,True,0.3333333333333333,672.4038000102155,3700
+500,75,equal budget,8,R5 lighter hybrid,64,generated,True,0.5,840.9240000182763,3440
+500,75,equal budget,8,R0 dense,65,generated,True,1.0,29.80840002419427,3688
+500,75,equal budget,8,R1 BM25,65,generated,True,1.0,897.6506000035442,3801
+500,75,equal budget,8,R5 lighter hybrid,65,generated,True,1.0,1090.49930004403,3716
+500,75,equal budget,8,R0 dense,66,generated,False,0.0,30.19069996662438,3719
+500,75,equal budget,8,R1 BM25,66,generated,True,1.0,594.6916000102647,3669
+500,75,equal budget,8,R5 lighter hybrid,66,generated,True,1.0,746.7123999958858,3613
+500,75,equal budget,8,R0 dense,67,generated,False,0.0,33.60290004638955,3657
+500,75,equal budget,8,R1 BM25,67,generated,True,1.0,1162.4836000264622,3719
+500,75,equal budget,8,R5 lighter hybrid,67,generated,True,1.0,1374.8778000590391,3676
+500,75,equal budget,8,R0 dense,68,generated,True,1.0,32.94760000426322,3878
+500,75,equal budget,8,R1 BM25,68,generated,True,1.0,1274.3094000034034,3741
+500,75,equal budget,8,R5 lighter hybrid,68,generated,True,1.0,1483.5284000146203,3744
+500,75,equal budget,8,R0 dense,69,generated,True,0.5,30.734699976164848,3734
+500,75,equal budget,8,R1 BM25,69,generated,False,0.0,629.918800026644,3596
+500,75,equal budget,8,R5 lighter hybrid,69,generated,True,1.0,847.0058999955654,3708
+500,75,equal budget,8,R0 dense,70,generated,True,1.0,33.06390001671389,3634
+500,75,equal budget,8,R1 BM25,70,generated,True,1.0,773.3920000027865,3674
+500,75,equal budget,8,R5 lighter hybrid,70,generated,True,1.0,959.5319000072777,3684
+500,75,equal budget,8,R0 dense,71,generated,True,0.3333333333333333,38.06349996011704,3689
+500,75,equal budget,8,R1 BM25,71,generated,True,1.0,1026.3197000022046,3724
+500,75,equal budget,8,R5 lighter hybrid,71,generated,True,1.0,1239.211099979002,3658
+500,75,equal budget,8,R0 dense,72,generated,False,0.0,31.496599956881255,3654
+500,75,equal budget,8,R1 BM25,72,generated,True,1.0,655.7781000155956,3831
+500,75,equal budget,8,R5 lighter hybrid,72,generated,True,1.0,952.6882999925874,3838
+500,75,equal budget,8,R0 dense,73,generated,False,0.0,29.30920000653714,3126
+500,75,equal budget,8,R1 BM25,73,generated,False,0.0,670.4803999746218,3791
+500,75,equal budget,8,R5 lighter hybrid,73,generated,False,0.0,844.2750999820419,3769
+500,75,equal budget,8,R0 dense,74,generated,False,0.0,30.290999973658472,2826
+500,75,equal budget,8,R1 BM25,74,generated,False,0.0,484.7791999927722,3504
+500,75,equal budget,8,R5 lighter hybrid,74,generated,True,0.5,682.4534999323077,3723
+500,75,equal budget,8,R0 dense,75,generated,False,0.0,28.858400008175522,3268
+500,75,equal budget,8,R1 BM25,75,generated,True,0.5,832.7277000062168,3606
+500,75,equal budget,8,R5 lighter hybrid,75,generated,True,0.5,989.91920001572,3540
+500,75,equal budget,8,R0 dense,76,generated,False,0.0,31.120400002691895,3734
+500,75,equal budget,8,R1 BM25,76,generated,True,0.3333333333333333,592.5509000080638,3754
+500,75,equal budget,8,R5 lighter hybrid,76,generated,True,1.0,748.3269000076689,3779
+500,75,equal budget,8,R0 dense,77,generated,True,0.3333333333333333,28.71949999826029,3776
+500,75,equal budget,8,R1 BM25,77,generated,True,1.0,1025.287099997513,3545
+500,75,equal budget,8,R5 lighter hybrid,77,generated,True,1.0,1215.2537999791093,3616
+500,75,equal budget,8,R0 dense,78,generated,True,1.0,32.582499959971756,3616
+500,75,equal budget,8,R1 BM25,78,generated,True,1.0,1138.4812000324018,3800
+500,75,equal budget,8,R5 lighter hybrid,78,generated,True,1.0,1346.1573999957182,3829
+500,75,equal budget,8,R0 dense,79,generated,True,0.5,29.9535000231117,3641
+500,75,equal budget,8,R1 BM25,79,generated,True,0.25,1008.1577000091784,3718
+500,75,equal budget,8,R5 lighter hybrid,79,generated,True,0.5,1183.6054000305012,3749
+500,75,equal budget,8,R0 dense,80,generated,False,0.0,27.20210002735257,2269
+500,75,equal budget,8,R1 BM25,80,generated,True,1.0,770.8689999999478,3390
+500,75,equal budget,8,R5 lighter hybrid,80,generated,True,1.0,1015.5324999941513,3451
+500,75,equal budget,8,R0 dense,81,generated,True,0.3333333333333333,28.723500028718263,3723
+500,75,equal budget,8,R1 BM25,81,generated,True,0.3333333333333333,1027.414600015618,3572
+500,75,equal budget,8,R5 lighter hybrid,81,generated,True,0.3333333333333333,1228.1298000598326,3607
+500,75,equal budget,8,R0 dense,82,generated,True,0.2,29.83519999543205,3792
+500,75,equal budget,8,R1 BM25,82,generated,True,0.3333333333333333,794.6290000109002,3653
+500,75,equal budget,8,R5 lighter hybrid,82,generated,True,0.5,997.1781000494957,3642
+500,75,equal budget,8,R0 dense,83,generated,True,1.0,28.53429998503998,3596
+500,75,equal budget,8,R1 BM25,83,generated,True,0.5,557.0454000262544,3594
+500,75,equal budget,8,R5 lighter hybrid,83,generated,True,1.0,717.2214000020176,3663
+500,75,equal budget,8,R0 dense,84,generated,False,0.0,29.679899977054447,3403
+500,75,equal budget,8,R1 BM25,84,generated,False,0.0,671.8757000053301,3475
+500,75,equal budget,8,R5 lighter hybrid,84,generated,False,0.0,866.086199937854,3510
+500,75,equal budget,8,R0 dense,85,generated,True,1.0,32.004999986384064,3521
+500,75,equal budget,8,R1 BM25,85,generated,True,1.0,890.2882999973372,3638
+500,75,equal budget,8,R5 lighter hybrid,85,generated,True,1.0,1065.651800017804,3594
+500,75,equal budget,8,R0 dense,86,generated,False,0.0,29.05000001192093,3552
+500,75,equal budget,8,R1 BM25,86,generated,True,0.3333333333333333,974.3731999769807,3535
+500,75,equal budget,8,R5 lighter hybrid,86,generated,True,0.3333333333333333,1158.3298999466933,3671
+500,75,equal budget,8,R0 dense,87,generated,True,0.3333333333333333,29.76389997638762,3224
+500,75,equal budget,8,R1 BM25,87,generated,True,1.0,460.14149999246,3757
+500,75,equal budget,8,R5 lighter hybrid,87,generated,True,1.0,653.3683000016026,3785
+500,75,equal budget,8,R0 dense,88,generated,True,1.0,34.36689998488873,3693
+500,75,equal budget,8,R1 BM25,88,generated,True,1.0,714.8320999694988,3713
+500,75,equal budget,8,R5 lighter hybrid,88,generated,True,1.0,900.4471999360248,3703
+500,75,equal budget,8,R0 dense,89,generated,False,0.0,27.709899994079024,3478
+500,75,equal budget,8,R1 BM25,89,generated,True,0.125,539.4269999815151,3550
+500,75,equal budget,8,R5 lighter hybrid,89,generated,True,0.14285714285714285,708.8986000162549,3541
+500,75,equal budget,8,R0 dense,90,generated,True,0.25,30.654900008812547,3851
+500,75,equal budget,8,R1 BM25,90,generated,False,0.0,848.5903999535367,3677
+500,75,equal budget,8,R5 lighter hybrid,90,generated,False,0.0,1017.7882999414578,3690
+500,75,equal budget,8,R0 dense,91,generated,True,1.0,27.584899973589927,3528
+500,75,equal budget,8,R1 BM25,91,generated,True,0.25,541.6803000262007,3643
+500,75,equal budget,8,R5 lighter hybrid,91,generated,True,1.0,783.3484999719076,3582
+500,75,equal budget,8,R0 dense,92,generated,False,0.0,30.593200004659593,3198
+500,75,equal budget,8,R1 BM25,92,generated,True,0.25,564.6839000401087,3232
+500,75,equal budget,8,R5 lighter hybrid,92,generated,True,0.25,725.753600068856,3631
+500,75,equal budget,8,R0 dense,93,generated,True,1.0,28.582300001289696,3600
+500,75,equal budget,8,R1 BM25,93,generated,True,1.0,581.4550000359304,3588
+500,75,equal budget,8,R5 lighter hybrid,93,generated,True,1.0,722.9470000020228,3634
+500,75,equal budget,8,R0 dense,94,generated,False,0.0,28.55960000306368,3441
+500,75,equal budget,8,R1 BM25,94,generated,False,0.0,729.10649998812,3547
+500,75,equal budget,8,R5 lighter hybrid,94,generated,False,0.0,890.4270000057295,3503
+500,75,equal budget,8,R0 dense,95,generated,True,0.3333333333333333,26.94730000803247,3702
+500,75,equal budget,8,R1 BM25,95,generated,True,1.0,978.5568999941461,3601
+500,75,equal budget,8,R5 lighter hybrid,95,generated,True,1.0,1180.7670000125654,3689
+500,75,equal budget,8,R0 dense,96,generated,True,0.14285714285714285,31.372400000691414,3599
+500,75,equal budget,8,R1 BM25,96,generated,False,0.0,761.9697999907658,3841
+500,75,equal budget,8,R5 lighter hybrid,96,generated,True,1.0,916.3894999655895,3635
+500,75,equal budget,8,R0 dense,97,generated,True,1.0,26.71770000597462,3826
+500,75,equal budget,8,R1 BM25,97,generated,True,1.0,810.4024000349455,3641
+500,75,equal budget,8,R5 lighter hybrid,97,generated,True,1.0,997.1414000610821,3723
+500,75,equal budget,8,R0 dense,98,generated,True,1.0,30.10340000037104,3550
+500,75,equal budget,8,R1 BM25,98,generated,True,1.0,907.1687000105157,3700
+500,75,equal budget,8,R5 lighter hybrid,98,generated,True,1.0,1100.1496000098996,3669
+500,75,equal budget,8,R0 dense,99,generated,True,0.3333333333333333,29.99519999139011,3671
+500,75,equal budget,8,R1 BM25,99,generated,True,1.0,1037.940800015349,3683
+500,75,equal budget,8,R5 lighter hybrid,99,generated,True,1.0,1215.468000038527,3708
+500,75,equal budget,8,R0 dense,100,generated,True,1.0,30.0159000325948,3698
+500,75,equal budget,8,R1 BM25,100,generated,True,1.0,1104.3452000012621,3660
+500,75,equal budget,8,R5 lighter hybrid,100,generated,True,1.0,1311.36749999132,3534
+500,75,equal budget,8,R0 dense,101,generated,True,0.2,27.047000010497868,3800
+500,75,equal budget,8,R1 BM25,101,generated,True,1.0,676.4719999628142,3699
+500,75,equal budget,8,R5 lighter hybrid,101,generated,True,1.0,853.0008000088856,3764
+500,75,equal budget,8,R0 dense,102,generated,False,0.0,28.539400023873895,3644
+500,75,equal budget,8,R1 BM25,102,generated,True,1.0,745.6916999653913,3720
+500,75,equal budget,8,R5 lighter hybrid,102,generated,False,0.0,897.1201000385918,3628
+500,75,equal budget,8,R0 dense,103,generated,True,1.0,32.121900003403425,3248
+500,75,equal budget,8,R1 BM25,103,generated,True,1.0,795.6382000120357,3643
+500,75,equal budget,8,R5 lighter hybrid,103,generated,True,1.0,970.5044000293128,3682
+500,75,equal budget,8,R0 dense,104,generated,False,0.0,27.971700008492917,3435
+500,75,equal budget,8,R1 BM25,104,generated,True,1.0,599.9925999785773,3507
+500,75,equal budget,8,R5 lighter hybrid,104,generated,True,0.5,856.4680999843404,3437
+500,75,equal budget,8,R0 dense,105,generated,True,0.5,27.277199958916754,3630
+500,75,equal budget,8,R1 BM25,105,generated,True,1.0,668.9909000415355,3632
+500,75,equal budget,8,R5 lighter hybrid,105,generated,True,1.0,844.7890999959782,3698
+500,75,equal budget,8,R0 dense,106,generated,True,1.0,33.26170000946149,3354
+500,75,equal budget,8,R1 BM25,106,generated,True,1.0,1152.5393000338227,3390
+500,75,equal budget,8,R5 lighter hybrid,106,generated,True,1.0,1346.6552000609227,3562
+500,75,equal budget,8,R0 dense,107,generated,True,1.0,30.188000004272908,3689
+500,75,equal budget,8,R1 BM25,107,generated,True,1.0,1027.7304999763146,3624
+500,75,equal budget,8,R5 lighter hybrid,107,generated,True,1.0,1230.7213999447413,3657
+500,75,equal budget,8,R0 dense,108,generated,True,0.5,29.78029998484999,3628
+500,75,equal budget,8,R1 BM25,108,generated,True,0.5,1135.4063000180759,3780
+500,75,equal budget,8,R5 lighter hybrid,108,generated,True,0.25,1325.476600031834,3583
+500,75,equal budget,8,R0 dense,109,generated,False,0.0,30.448799952864647,3731
+500,75,equal budget,8,R1 BM25,109,generated,False,0.0,772.0131000387482,3654
+500,75,equal budget,8,R5 lighter hybrid,109,generated,False,0.0,1033.2612000056542,3589
+500,75,equal budget,8,R0 dense,110,generated,True,0.2,28.53399998275563,3807
+500,75,equal budget,8,R1 BM25,110,generated,True,0.5,1043.512100004591,3771
+500,75,equal budget,8,R5 lighter hybrid,110,generated,True,1.0,1281.293399981223,3744
+500,75,equal budget,8,R0 dense,111,generated,True,0.125,27.980500017292798,3607
+500,75,equal budget,8,R1 BM25,111,generated,False,0.0,718.5900000040419,3740
+500,75,equal budget,8,R5 lighter hybrid,111,generated,False,0.0,976.6448000445962,3658
+500,75,equal budget,8,R0 dense,112,generated,False,0.0,28.46169995609671,3735
+500,75,equal budget,8,R1 BM25,112,generated,False,0.0,911.643500032369,3704
+500,75,equal budget,8,R5 lighter hybrid,112,generated,True,0.14285714285714285,1212.58150000358,3674
+500,75,equal budget,8,R0 dense,113,generated,False,0.0,29.40669999225065,3596
+500,75,equal budget,8,R1 BM25,113,generated,True,0.125,583.7986000115052,3692
+500,75,equal budget,8,R5 lighter hybrid,113,generated,True,1.0,764.2104999977164,3718
+500,75,equal budget,8,R0 dense,114,generated,False,0.0,29.896899999585003,2924
+500,75,equal budget,8,R1 BM25,114,generated,True,1.0,887.4537000083365,3663
+500,75,equal budget,8,R5 lighter hybrid,114,generated,True,1.0,1090.7877000281587,3728
+500,75,equal budget,8,R0 dense,115,generated,True,0.5,30.075299961026758,3680
+500,75,equal budget,8,R1 BM25,115,generated,False,0.0,1013.5046999785118,3855
+500,75,equal budget,8,R5 lighter hybrid,115,generated,False,0.0,1249.756199948024,3749
+500,75,equal budget,8,R0 dense,116,generated,True,1.0,33.69320003548637,3516
+500,75,equal budget,8,R1 BM25,116,generated,True,1.0,843.1166000082158,3696
+500,75,equal budget,8,R5 lighter hybrid,116,generated,True,1.0,1037.4949000542983,3640
+500,75,equal budget,8,R0 dense,117,generated,True,1.0,28.532400028780103,3614
+500,75,equal budget,8,R1 BM25,117,generated,True,1.0,865.1289999834262,3796
+500,75,equal budget,8,R5 lighter hybrid,117,generated,True,1.0,1094.3519999855198,3764
+500,75,equal budget,8,R0 dense,118,generated,True,1.0,29.8217999516055,3340
+500,75,equal budget,8,R1 BM25,118,generated,True,0.5,518.1632000021636,3416
+500,75,equal budget,8,R5 lighter hybrid,118,generated,True,1.0,682.5104999588802,3388
+500,75,equal budget,8,R0 dense,119,generated,False,0.0,26.793900004122406,3258
+500,75,equal budget,8,R1 BM25,119,generated,True,1.0,567.7160000195727,3507
+500,75,equal budget,8,R5 lighter hybrid,119,generated,True,1.0,798.1233000173233,3573
+500,75,k=4,4,R0 dense,0,hand,True,1.0,29.984100023284554,1826
+500,75,k=4,4,R1 BM25,0,hand,True,1.0,799.6706999838352,1790
+500,75,k=4,4,R5 lighter hybrid,0,hand,True,0.5,918.62690000562,1770
+500,75,k=4,4,R0 dense,1,hand,True,0.5,28.878999990411103,1809
+500,75,k=4,4,R1 BM25,1,hand,True,1.0,579.3198000174016,1770
+500,75,k=4,4,R5 lighter hybrid,1,hand,True,1.0,699.5433000265621,1770
+500,75,k=4,4,R0 dense,2,hand,False,0.0,33.77749997889623,1719
+500,75,k=4,4,R1 BM25,2,hand,False,0.0,679.2310000164434,1802
+500,75,k=4,4,R5 lighter hybrid,2,hand,True,0.5,808.2084999768995,1771
+500,75,k=4,4,R0 dense,3,hand,True,0.25,36.2382999737747,1893
+500,75,k=4,4,R1 BM25,3,hand,True,0.5,474.4057999923825,1753
+500,75,k=4,4,R5 lighter hybrid,3,hand,True,0.5,587.5975999515504,1863
+500,75,k=4,4,R0 dense,4,hand,False,0.0,43.91139996005222,1696
+500,75,k=4,4,R1 BM25,4,hand,False,0.0,382.1098000044003,1908
+500,75,k=4,4,R5 lighter hybrid,4,hand,False,0.0,495.46449998160824,1870
+500,75,k=4,4,R0 dense,5,hand,False,0.0,31.560200033709407,1731
+500,75,k=4,4,R1 BM25,5,hand,False,0.0,411.8195000337437,1915
+500,75,k=4,4,R5 lighter hybrid,5,hand,False,0.0,528.2842000597157,1759
+500,75,k=4,4,R0 dense,6,hand,True,0.5,38.59249997185543,1746
+500,75,k=4,4,R1 BM25,6,hand,False,0.0,959.8845000145957,1663
+500,75,k=4,4,R5 lighter hybrid,6,hand,True,1.0,1080.913399986457,1738
+500,75,k=4,4,R0 dense,7,hand,True,0.5,33.00709999166429,1563
+500,75,k=4,4,R1 BM25,7,hand,True,1.0,932.2860999964178,1801
+500,75,k=4,4,R5 lighter hybrid,7,hand,True,1.0,1045.481999986805,1810
+500,75,k=4,4,R0 dense,8,hand,True,1.0,31.405200017616153,1340
+500,75,k=4,4,R1 BM25,8,hand,True,0.3333333333333333,895.2577000018209,1901
+500,75,k=4,4,R5 lighter hybrid,8,hand,True,0.3333333333333333,1008.7624000152573,1879
+500,75,k=4,4,R0 dense,9,hand,True,0.5,33.2726999768056,1756
+500,75,k=4,4,R1 BM25,9,hand,True,1.0,952.6095999754034,1784
+500,75,k=4,4,R5 lighter hybrid,9,hand,True,1.0,1068.961999961175,1807
+500,75,k=4,4,R0 dense,10,hand,True,1.0,30.775599996559322,1821
+500,75,k=4,4,R1 BM25,10,hand,True,1.0,634.075700014364,1820
+500,75,k=4,4,R5 lighter hybrid,10,hand,True,1.0,735.934600001201,1837
+500,75,k=4,4,R0 dense,11,hand,False,0.0,34.24300003098324,1812
+500,75,k=4,4,R1 BM25,11,hand,False,0.0,897.1617999486625,1765
+500,75,k=4,4,R5 lighter hybrid,11,hand,False,0.0,1018.7693999614567,1694
+500,75,k=4,4,R0 dense,12,hand,True,0.25,29.34169996296987,1890
+500,75,k=4,4,R1 BM25,12,hand,True,1.0,928.0570999835618,1850
+500,75,k=4,4,R5 lighter hybrid,12,hand,True,1.0,1047.297599958256,1924
+500,75,k=4,4,R0 dense,13,hand,True,0.3333333333333333,39.987900003325194,1844
+500,75,k=4,4,R1 BM25,13,hand,True,1.0,826.2277999892831,1938
+500,75,k=4,4,R5 lighter hybrid,13,hand,True,1.0,948.8983000046574,1933
+500,75,k=4,4,R0 dense,14,hand,True,0.25,30.216399987693876,1671
+500,75,k=4,4,R1 BM25,14,hand,True,0.5,428.34769998444244,1757
+500,75,k=4,4,R5 lighter hybrid,14,hand,True,1.0,548.2911000144668,1772
+500,75,k=4,4,R0 dense,15,hand,False,0.0,28.287499968428165,1696
+500,75,k=4,4,R1 BM25,15,hand,True,0.5,777.9145000386052,1870
+500,75,k=4,4,R5 lighter hybrid,15,hand,True,1.0,882.5752999982797,1890
+500,75,k=4,4,R0 dense,16,hand,True,1.0,26.701099995989352,1908
+500,75,k=4,4,R1 BM25,16,hand,True,0.3333333333333333,606.5135999815539,1915
+500,75,k=4,4,R5 lighter hybrid,16,hand,True,1.0,695.9525999845937,1905
+500,75,k=4,4,R0 dense,17,hand,True,1.0,31.348899996373802,1820
+500,75,k=4,4,R1 BM25,17,hand,True,0.25,424.0288999862969,1691
+500,75,k=4,4,R5 lighter hybrid,17,hand,True,0.3333333333333333,539.5904999459162,1834
+500,75,k=4,4,R0 dense,18,hand,True,0.3333333333333333,29.475799994543195,1775
+500,75,k=4,4,R1 BM25,18,hand,True,0.25,751.2866000179201,1688
+500,75,k=4,4,R5 lighter hybrid,18,hand,False,0.0,877.7604000060819,1768
+500,75,k=4,4,R0 dense,19,hand,False,0.0,30.558699974790215,1843
+500,75,k=4,4,R1 BM25,19,hand,False,0.0,901.6157999867573,1930
+500,75,k=4,4,R5 lighter hybrid,19,hand,False,0.0,1012.5306000118144,1881
+500,75,k=4,4,R0 dense,20,generated,True,1.0,31.011000042781234,1909
+500,75,k=4,4,R1 BM25,20,generated,True,0.5,958.4900999907404,1911
+500,75,k=4,4,R5 lighter hybrid,20,generated,True,1.0,1078.815000015311,1897
+500,75,k=4,4,R0 dense,21,generated,False,0.0,29.593200015369803,1901
+500,75,k=4,4,R1 BM25,21,generated,False,0.0,1264.8851000121795,1870
+500,75,k=4,4,R5 lighter hybrid,21,generated,False,0.0,1366.0787000553682,1870
+500,75,k=4,4,R0 dense,22,generated,False,0.0,30.959299998357892,1763
+500,75,k=4,4,R1 BM25,22,generated,False,0.0,713.5201999917626,1743
+500,75,k=4,4,R5 lighter hybrid,22,generated,False,0.0,812.0018999907188,1822
+500,75,k=4,4,R0 dense,23,generated,True,1.0,31.44419996533543,1790
+500,75,k=4,4,R1 BM25,23,generated,True,1.0,1119.3767000222579,1823
+500,75,k=4,4,R5 lighter hybrid,23,generated,True,1.0,1226.3195000123233,1536
+500,75,k=4,4,R0 dense,24,generated,False,0.0,31.272699998226017,1717
+500,75,k=4,4,R1 BM25,24,generated,True,1.0,910.6718000257388,1886
+500,75,k=4,4,R5 lighter hybrid,24,generated,True,1.0,1028.5517000593245,1865
+500,75,k=4,4,R0 dense,25,generated,True,0.25,28.138900001067668,1864
+500,75,k=4,4,R1 BM25,25,generated,True,1.0,791.2536000367254,1938
+500,75,k=4,4,R5 lighter hybrid,25,generated,True,0.5,889.8073000600561,1944
+500,75,k=4,4,R0 dense,26,generated,True,1.0,31.618500011973083,1792
+500,75,k=4,4,R1 BM25,26,generated,True,1.0,1125.9640000062063,1591
+500,75,k=4,4,R5 lighter hybrid,26,generated,True,1.0,1233.63720002817,1492
+500,75,k=4,4,R0 dense,27,generated,True,0.25,27.307200012728572,1819
+500,75,k=4,4,R1 BM25,27,generated,True,1.0,808.9112999732606,1790
+500,75,k=4,4,R5 lighter hybrid,27,generated,True,1.0,926.6945999697782,1739
+500,75,k=4,4,R0 dense,28,generated,True,1.0,32.06900000805035,1665
+500,75,k=4,4,R1 BM25,28,generated,True,1.0,661.374099960085,1871
+500,75,k=4,4,R5 lighter hybrid,28,generated,True,1.0,751.0080999345519,1841
+500,75,k=4,4,R0 dense,29,generated,True,1.0,31.037300010211766,1874
+500,75,k=4,4,R1 BM25,29,generated,True,1.0,879.3371000210755,1854
+500,75,k=4,4,R5 lighter hybrid,29,generated,True,1.0,984.7056000726297,1892
+500,75,k=4,4,R0 dense,30,generated,True,1.0,29.157199955079705,1794
+500,75,k=4,4,R1 BM25,30,generated,True,1.0,910.550200031139,1720
+500,75,k=4,4,R5 lighter hybrid,30,generated,True,1.0,1019.0125999506563,1708
+500,75,k=4,4,R0 dense,31,generated,False,0.0,30.389899970032275,1763
+500,75,k=4,4,R1 BM25,31,generated,True,1.0,814.7436000290327,1895
+500,75,k=4,4,R5 lighter hybrid,31,generated,True,1.0,913.4271000511944,1895
+500,75,k=4,4,R0 dense,32,generated,False,0.0,27.844500029459596,1880
+500,75,k=4,4,R1 BM25,32,generated,False,0.0,647.5962999975309,1772
+500,75,k=4,4,R5 lighter hybrid,32,generated,False,0.0,745.3903000568971,1792
+500,75,k=4,4,R0 dense,33,generated,True,0.25,28.883299964945763,1879
+500,75,k=4,4,R1 BM25,33,generated,True,1.0,731.6650000284426,1918
+500,75,k=4,4,R5 lighter hybrid,33,generated,True,0.3333333333333333,833.5685000056401,1839
+500,75,k=4,4,R0 dense,34,generated,False,0.0,33.87489996384829,1575
+500,75,k=4,4,R1 BM25,34,generated,False,0.0,564.0997000155039,1765
+500,75,k=4,4,R5 lighter hybrid,34,generated,True,0.5,668.9680999843404,1651
+500,75,k=4,4,R0 dense,35,generated,False,0.0,30.020700010936707,1835
+500,75,k=4,4,R1 BM25,35,generated,True,0.5,906.1033999896608,1873
+500,75,k=4,4,R5 lighter hybrid,35,generated,True,0.5,1004.480000003241,1890
+500,75,k=4,4,R0 dense,36,generated,True,0.3333333333333333,27.659699961077422,1690
+500,75,k=4,4,R1 BM25,36,generated,True,1.0,749.8219000408426,1812
+500,75,k=4,4,R5 lighter hybrid,36,generated,True,1.0,845.6768000032753,1842
+500,75,k=4,4,R0 dense,37,generated,False,0.0,26.801600004546344,1806
+500,75,k=4,4,R1 BM25,37,generated,True,0.3333333333333333,809.9548000027426,1900
+500,75,k=4,4,R5 lighter hybrid,37,generated,True,0.3333333333333333,927.9355000471696,1882
+500,75,k=4,4,R0 dense,38,generated,False,0.0,29.5742999878712,1682
+500,75,k=4,4,R1 BM25,38,generated,True,1.0,904.8055000021122,1900
+500,75,k=4,4,R5 lighter hybrid,38,generated,True,1.0,1010.0916000083089,1867
+500,75,k=4,4,R0 dense,39,generated,True,0.5,26.666500023566186,1896
+500,75,k=4,4,R1 BM25,39,generated,True,1.0,432.05060000764206,1830
+500,75,k=4,4,R5 lighter hybrid,39,generated,True,1.0,529.4479000149295,1824
+500,75,k=4,4,R0 dense,40,generated,True,1.0,67.24000000394881,1560
+500,75,k=4,4,R1 BM25,40,generated,True,1.0,974.7145000146702,1842
+500,75,k=4,4,R5 lighter hybrid,40,generated,True,1.0,1115.2362000430003,1889
+500,75,k=4,4,R0 dense,41,generated,True,1.0,29.783600009977818,1925
+500,75,k=4,4,R1 BM25,41,generated,True,1.0,1033.0958000267856,1928
+500,75,k=4,4,R5 lighter hybrid,41,generated,True,1.0,1138.8624000828713,1920
+500,75,k=4,4,R0 dense,42,generated,True,0.5,28.477499959990382,1851
+500,75,k=4,4,R1 BM25,42,generated,True,1.0,1012.1416000183672,1838
+500,75,k=4,4,R5 lighter hybrid,42,generated,True,1.0,1125.912499963306,1845
+500,75,k=4,4,R0 dense,43,generated,True,1.0,28.390799998305738,1703
+500,75,k=4,4,R1 BM25,43,generated,True,1.0,656.1370000126772,1694
+500,75,k=4,4,R5 lighter hybrid,43,generated,True,1.0,767.6461000228301,1852
+500,75,k=4,4,R0 dense,44,generated,False,0.0,33.67690002778545,1360
+500,75,k=4,4,R1 BM25,44,generated,False,0.0,1400.7924000034109,1736
+500,75,k=4,4,R5 lighter hybrid,44,generated,False,0.0,1512.7406000392511,1775
+500,75,k=4,4,R0 dense,45,generated,True,1.0,30.798499996308237,1871
+500,75,k=4,4,R1 BM25,45,generated,True,1.0,869.3861000356264,1854
+500,75,k=4,4,R5 lighter hybrid,45,generated,True,1.0,985.084599989932,1812
+500,75,k=4,4,R0 dense,46,generated,True,1.0,35.973999998532236,1808
+500,75,k=4,4,R1 BM25,46,generated,True,1.0,1415.8593000029214,1857
+500,75,k=4,4,R5 lighter hybrid,46,generated,True,1.0,1550.0305999885313,1865
+500,75,k=4,4,R0 dense,47,generated,False,0.0,32.24249999038875,1851
+500,75,k=4,4,R1 BM25,47,generated,False,0.0,921.5087000047788,1889
+500,75,k=4,4,R5 lighter hybrid,47,generated,False,0.0,1037.3165999772027,1909
+500,75,k=4,4,R0 dense,48,generated,False,0.0,33.834500005468726,1828
+500,75,k=4,4,R1 BM25,48,generated,False,0.0,912.958700035233,1829
+500,75,k=4,4,R5 lighter hybrid,48,generated,False,0.0,1016.7343000648543,1807
+500,75,k=4,4,R0 dense,49,generated,True,1.0,34.00149999652058,1854
+500,75,k=4,4,R1 BM25,49,generated,True,1.0,1081.4365000114776,1836
+500,75,k=4,4,R5 lighter hybrid,49,generated,True,1.0,1200.931000057608,1864
+500,75,k=4,4,R0 dense,50,generated,False,0.0,31.83839999837801,1750
+500,75,k=4,4,R1 BM25,50,generated,True,0.5,623.5248000011779,1835
+500,75,k=4,4,R5 lighter hybrid,50,generated,True,1.0,734.1969999833964,1835
+500,75,k=4,4,R0 dense,51,generated,True,0.3333333333333333,29.99050001380965,1870
+500,75,k=4,4,R1 BM25,51,generated,False,0.0,876.0309000499547,1655
+500,75,k=4,4,R5 lighter hybrid,51,generated,False,0.0,993.7562000704929,1793
+500,75,k=4,4,R0 dense,52,generated,False,0.0,29.762200021650642,1685
+500,75,k=4,4,R1 BM25,52,generated,False,0.0,887.4472000170499,1896
+500,75,k=4,4,R5 lighter hybrid,52,generated,False,0.0,1043.3643000433221,1852
+500,75,k=4,4,R0 dense,53,generated,True,1.0,26.954400003887713,1757
+500,75,k=4,4,R1 BM25,53,generated,True,1.0,823.1534999795258,1905
+500,75,k=4,4,R5 lighter hybrid,53,generated,True,1.0,910.0052999565378,1898
+500,75,k=4,4,R0 dense,54,generated,True,1.0,30.311400012578815,1961
+500,75,k=4,4,R1 BM25,54,generated,True,1.0,630.933600012213,1880
+500,75,k=4,4,R5 lighter hybrid,54,generated,True,1.0,726.9461000105366,1885
+500,75,k=4,4,R0 dense,55,generated,True,1.0,30.397099966648966,1922
+500,75,k=4,4,R1 BM25,55,generated,True,1.0,819.6879000170156,1961
+500,75,k=4,4,R5 lighter hybrid,55,generated,True,1.0,945.1857999665663,1964
+500,75,k=4,4,R0 dense,56,generated,False,0.0,32.73740003351122,1954
+500,75,k=4,4,R1 BM25,56,generated,False,0.0,971.3966999552213,1978
+500,75,k=4,4,R5 lighter hybrid,56,generated,True,0.5,1072.7762000169605,1959
+500,75,k=4,4,R0 dense,57,generated,True,1.0,34.00250000413507,1894
+500,75,k=4,4,R1 BM25,57,generated,True,1.0,1223.2393000158481,1851
+500,75,k=4,4,R5 lighter hybrid,57,generated,True,1.0,1351.1747000156902,1838
+500,75,k=4,4,R0 dense,58,generated,True,1.0,33.4644999820739,1848
+500,75,k=4,4,R1 BM25,58,generated,True,1.0,988.6046000174247,1829
+500,75,k=4,4,R5 lighter hybrid,58,generated,True,1.0,1096.957299974747,1804
+500,75,k=4,4,R0 dense,59,generated,False,0.0,32.88910002447665,1854
+500,75,k=4,4,R1 BM25,59,generated,True,1.0,968.7791999895126,1855
+500,75,k=4,4,R5 lighter hybrid,59,generated,True,0.5,1085.2690000319853,1848
+500,75,k=4,4,R0 dense,60,generated,False,0.0,26.423799979966134,1624
+500,75,k=4,4,R1 BM25,60,generated,True,1.0,640.3407999896444,1894
+500,75,k=4,4,R5 lighter hybrid,60,generated,True,1.0,738.7015999411233,1881
+500,75,k=4,4,R0 dense,61,generated,False,0.0,30.440800008364022,1887
+500,75,k=4,4,R1 BM25,61,generated,True,1.0,728.3188999863341,1819
+500,75,k=4,4,R5 lighter hybrid,61,generated,True,1.0,851.3297000317834,1819
+500,75,k=4,4,R0 dense,62,generated,True,1.0,33.16869999980554,1826
+500,75,k=4,4,R1 BM25,62,generated,True,1.0,968.0909999879077,1764
+500,75,k=4,4,R5 lighter hybrid,62,generated,True,1.0,1104.0073999902233,1746
+500,75,k=4,4,R0 dense,63,generated,False,0.0,26.930299995001405,1732
+500,75,k=4,4,R1 BM25,63,generated,True,1.0,885.3649000520818,1842
+500,75,k=4,4,R5 lighter hybrid,63,generated,True,1.0,988.1371000083163,1895
+500,75,k=4,4,R0 dense,64,generated,False,0.0,29.352299985475838,1761
+500,75,k=4,4,R1 BM25,64,generated,True,0.3333333333333333,672.4038000102155,1819
+500,75,k=4,4,R5 lighter hybrid,64,generated,True,0.5,757.6524000032805,1695
+500,75,k=4,4,R0 dense,65,generated,True,1.0,29.80840002419427,1856
+500,75,k=4,4,R1 BM25,65,generated,True,1.0,897.6506000035442,1934
+500,75,k=4,4,R5 lighter hybrid,65,generated,True,1.0,1020.6108000129461,1896
+500,75,k=4,4,R0 dense,66,generated,False,0.0,30.19069996662438,1867
+500,75,k=4,4,R1 BM25,66,generated,True,1.0,594.6916000102647,1818
+500,75,k=4,4,R5 lighter hybrid,66,generated,True,1.0,707.2548000141978,1823
+500,75,k=4,4,R0 dense,67,generated,False,0.0,33.60290004638955,1818
+500,75,k=4,4,R1 BM25,67,generated,True,1.0,1162.4836000264622,1917
+500,75,k=4,4,R5 lighter hybrid,67,generated,True,1.0,1280.2428000723012,1795
+500,75,k=4,4,R0 dense,68,generated,True,1.0,32.94760000426322,1907
+500,75,k=4,4,R1 BM25,68,generated,True,1.0,1274.3094000034034,1922
+500,75,k=4,4,R5 lighter hybrid,68,generated,True,1.0,1384.5521999755874,1922
+500,75,k=4,4,R0 dense,69,generated,True,0.5,30.734699976164848,1866
+500,75,k=4,4,R1 BM25,69,generated,False,0.0,629.918800026644,1820
+500,75,k=4,4,R5 lighter hybrid,69,generated,True,1.0,747.9147999547422,1865
+500,75,k=4,4,R0 dense,70,generated,True,1.0,33.06390001671389,1807
+500,75,k=4,4,R1 BM25,70,generated,True,1.0,773.3920000027865,1910
+500,75,k=4,4,R5 lighter hybrid,70,generated,True,1.0,888.6254000244662,1870
+500,75,k=4,4,R0 dense,71,generated,True,0.3333333333333333,38.06349996011704,1793
+500,75,k=4,4,R1 BM25,71,generated,True,1.0,1026.3197000022046,1826
+500,75,k=4,4,R5 lighter hybrid,71,generated,True,1.0,1165.8534999587573,1818
+500,75,k=4,4,R0 dense,72,generated,False,0.0,31.496599956881255,1787
+500,75,k=4,4,R1 BM25,72,generated,True,1.0,655.7781000155956,1961
+500,75,k=4,4,R5 lighter hybrid,72,generated,True,1.0,753.2959000091068,1917
+500,75,k=4,4,R0 dense,73,generated,False,0.0,29.30920000653714,1685
+500,75,k=4,4,R1 BM25,73,generated,False,0.0,670.4803999746218,1919
+500,75,k=4,4,R5 lighter hybrid,73,generated,False,0.0,776.3537999708205,1862
+500,75,k=4,4,R0 dense,74,generated,False,0.0,30.290999973658472,1693
+500,75,k=4,4,R1 BM25,74,generated,False,0.0,484.7791999927722,1692
+500,75,k=4,4,R5 lighter hybrid,74,generated,False,0.0,595.2437999658287,1768
+500,75,k=4,4,R0 dense,75,generated,False,0.0,28.858400008175522,1607
+500,75,k=4,4,R1 BM25,75,generated,True,0.5,832.7277000062168,1771
+500,75,k=4,4,R5 lighter hybrid,75,generated,True,0.5,928.0554999713786,1822
+500,75,k=4,4,R0 dense,76,generated,False,0.0,31.120400002691895,1915
+500,75,k=4,4,R1 BM25,76,generated,True,0.3333333333333333,592.5509000080638,1866
+500,75,k=4,4,R5 lighter hybrid,76,generated,True,1.0,702.382400049828,1898
+500,75,k=4,4,R0 dense,77,generated,True,0.3333333333333333,28.71949999826029,1878
+500,75,k=4,4,R1 BM25,77,generated,True,1.0,1025.287099997513,1810
+500,75,k=4,4,R5 lighter hybrid,77,generated,True,1.0,1143.9255999866873,1889
+500,75,k=4,4,R0 dense,78,generated,True,1.0,32.582499959971756,1829
+500,75,k=4,4,R1 BM25,78,generated,True,1.0,1138.4812000324018,1939
+500,75,k=4,4,R5 lighter hybrid,78,generated,True,1.0,1275.7118999725208,1975
+500,75,k=4,4,R0 dense,79,generated,True,0.5,29.9535000231117,1875
+500,75,k=4,4,R1 BM25,79,generated,True,0.25,1008.1577000091784,1906
+500,75,k=4,4,R5 lighter hybrid,79,generated,True,0.5,1105.1125000230968,1908
+500,75,k=4,4,R0 dense,80,generated,False,0.0,27.20210002735257,879
+500,75,k=4,4,R1 BM25,80,generated,True,1.0,770.8689999999478,1856
+500,75,k=4,4,R5 lighter hybrid,80,generated,True,1.0,922.2586000105366,1581
+500,75,k=4,4,R0 dense,81,generated,True,0.3333333333333333,28.723500028718263,1856
+500,75,k=4,4,R1 BM25,81,generated,True,0.3333333333333333,1027.414600015618,1808
+500,75,k=4,4,R5 lighter hybrid,81,generated,True,0.3333333333333333,1155.3274000179954,1746
+500,75,k=4,4,R0 dense,82,generated,False,0.0,29.83519999543205,1861
+500,75,k=4,4,R1 BM25,82,generated,True,0.3333333333333333,794.6290000109002,1878
+500,75,k=4,4,R5 lighter hybrid,82,generated,True,0.5,925.8925000322051,1894
+500,75,k=4,4,R0 dense,83,generated,True,1.0,28.53429998503998,1847
+500,75,k=4,4,R1 BM25,83,generated,True,0.5,557.0454000262544,1840
+500,75,k=4,4,R5 lighter hybrid,83,generated,True,1.0,662.9176000133157,1806
+500,75,k=4,4,R0 dense,84,generated,False,0.0,29.679899977054447,1570
+500,75,k=4,4,R1 BM25,84,generated,False,0.0,671.8757000053301,1691
+500,75,k=4,4,R5 lighter hybrid,84,generated,False,0.0,781.6861000028439,1702
+500,75,k=4,4,R0 dense,85,generated,True,1.0,32.004999986384064,1768
+500,75,k=4,4,R1 BM25,85,generated,True,1.0,890.2882999973372,1795
+500,75,k=4,4,R5 lighter hybrid,85,generated,True,1.0,1007.8391999704763,1820
+500,75,k=4,4,R0 dense,86,generated,False,0.0,29.05000001192093,1804
+500,75,k=4,4,R1 BM25,86,generated,True,0.3333333333333333,974.3731999769807,1955
+500,75,k=4,4,R5 lighter hybrid,86,generated,True,0.5,1088.946100033354,1907
+500,75,k=4,4,R0 dense,87,generated,True,0.3333333333333333,29.76389997638762,1874
+500,75,k=4,4,R1 BM25,87,generated,True,1.0,460.14149999246,1850
+500,75,k=4,4,R5 lighter hybrid,87,generated,True,1.0,555.3939999663271,1850
+500,75,k=4,4,R0 dense,88,generated,True,1.0,34.36689998488873,1796
+500,75,k=4,4,R1 BM25,88,generated,True,1.0,714.8320999694988,1910
+500,75,k=4,4,R5 lighter hybrid,88,generated,True,1.0,837.5373999588192,1813
+500,75,k=4,4,R0 dense,89,generated,False,0.0,27.709899994079024,1784
+500,75,k=4,4,R1 BM25,89,generated,False,0.0,539.4269999815151,1777
+500,75,k=4,4,R5 lighter hybrid,89,generated,False,0.0,646.3935999781825,1826
+500,75,k=4,4,R0 dense,90,generated,True,0.25,30.654900008812547,1909
+500,75,k=4,4,R1 BM25,90,generated,False,0.0,848.5903999535367,1885
+500,75,k=4,4,R5 lighter hybrid,90,generated,False,0.0,955.6710999459028,1794
+500,75,k=4,4,R0 dense,91,generated,True,1.0,27.584899973589927,1799
+500,75,k=4,4,R1 BM25,91,generated,True,0.25,541.6803000262007,1869
+500,75,k=4,4,R5 lighter hybrid,91,generated,True,1.0,635.3855999768712,1814
+500,75,k=4,4,R0 dense,92,generated,False,0.0,30.593200004659593,1738
+500,75,k=4,4,R1 BM25,92,generated,True,0.25,564.6839000401087,1764
+500,75,k=4,4,R5 lighter hybrid,92,generated,True,0.25,659.3911000527442,1764
+500,75,k=4,4,R0 dense,93,generated,True,1.0,28.582300001289696,1720
+500,75,k=4,4,R1 BM25,93,generated,True,1.0,581.4550000359304,1800
+500,75,k=4,4,R5 lighter hybrid,93,generated,True,1.0,675.3359000431374,1759
+500,75,k=4,4,R0 dense,94,generated,False,0.0,28.55960000306368,1627
+500,75,k=4,4,R1 BM25,94,generated,False,0.0,729.10649998812,1641
+500,75,k=4,4,R5 lighter hybrid,94,generated,False,0.0,828.3330999547616,1824
+500,75,k=4,4,R0 dense,95,generated,True,0.3333333333333333,26.94730000803247,1867
+500,75,k=4,4,R1 BM25,95,generated,True,1.0,978.5568999941461,1849
+500,75,k=4,4,R5 lighter hybrid,95,generated,True,1.0,1100.083099969197,1835
+500,75,k=4,4,R0 dense,96,generated,False,0.0,31.372400000691414,1854
+500,75,k=4,4,R1 BM25,96,generated,False,0.0,761.9697999907658,1889
+500,75,k=4,4,R5 lighter hybrid,96,generated,True,1.0,861.707000003662,1752
+500,75,k=4,4,R0 dense,97,generated,True,1.0,26.71770000597462,1945
+500,75,k=4,4,R1 BM25,97,generated,True,1.0,810.4024000349455,1948
+500,75,k=4,4,R5 lighter hybrid,97,generated,True,1.0,923.7515000277199,1942
+500,75,k=4,4,R0 dense,98,generated,True,1.0,30.10340000037104,1793
+500,75,k=4,4,R1 BM25,98,generated,True,1.0,907.1687000105157,1798
+500,75,k=4,4,R5 lighter hybrid,98,generated,True,1.0,1032.9265000182204,1911
+500,75,k=4,4,R0 dense,99,generated,True,0.3333333333333333,29.99519999139011,1864
+500,75,k=4,4,R1 BM25,99,generated,True,1.0,1037.940800015349,1784
+500,75,k=4,4,R5 lighter hybrid,99,generated,True,1.0,1138.8824000023305,1790
+500,75,k=4,4,R0 dense,100,generated,True,1.0,30.0159000325948,1848
+500,75,k=4,4,R1 BM25,100,generated,True,1.0,1104.3452000012621,1766
+500,75,k=4,4,R5 lighter hybrid,100,generated,True,1.0,1221.4710000553168,1738
+500,75,k=4,4,R0 dense,101,generated,False,0.0,27.047000010497868,1904
+500,75,k=4,4,R1 BM25,101,generated,True,1.0,676.4719999628142,1920
+500,75,k=4,4,R5 lighter hybrid,101,generated,True,1.0,777.6940999901854,1903
+500,75,k=4,4,R0 dense,102,generated,False,0.0,28.539400023873895,1837
+500,75,k=4,4,R1 BM25,102,generated,True,1.0,745.6916999653913,1841
+500,75,k=4,4,R5 lighter hybrid,102,generated,False,0.0,848.8027999992482,1807
+500,75,k=4,4,R0 dense,103,generated,True,1.0,32.121900003403425,1861
+500,75,k=4,4,R1 BM25,103,generated,True,1.0,795.6382000120357,1806
+500,75,k=4,4,R5 lighter hybrid,103,generated,True,1.0,895.8564000204206,1805
+500,75,k=4,4,R0 dense,104,generated,False,0.0,27.971700008492917,1671
+500,75,k=4,4,R1 BM25,104,generated,True,1.0,599.9925999785773,1763
+500,75,k=4,4,R5 lighter hybrid,104,generated,True,0.5,705.9786999598145,1703
+500,75,k=4,4,R0 dense,105,generated,True,0.5,27.277199958916754,1747
+500,75,k=4,4,R1 BM25,105,generated,True,1.0,668.9909000415355,1828
+500,75,k=4,4,R5 lighter hybrid,105,generated,True,1.0,767.3928000149317,1780
+500,75,k=4,4,R0 dense,106,generated,True,1.0,33.26170000946149,1749
+500,75,k=4,4,R1 BM25,106,generated,True,1.0,1152.5393000338227,1690
+500,75,k=4,4,R5 lighter hybrid,106,generated,True,1.0,1275.02760005882,1690
+500,75,k=4,4,R0 dense,107,generated,True,1.0,30.188000004272908,1776
+500,75,k=4,4,R1 BM25,107,generated,True,1.0,1027.7304999763146,1759
+500,75,k=4,4,R5 lighter hybrid,107,generated,True,1.0,1129.1556999785826,1759
+500,75,k=4,4,R0 dense,108,generated,True,0.5,29.78029998484999,1911
+500,75,k=4,4,R1 BM25,108,generated,True,0.5,1135.4063000180759,1890
+500,75,k=4,4,R5 lighter hybrid,108,generated,True,0.25,1241.557199973613,1862
+500,75,k=4,4,R0 dense,109,generated,False,0.0,30.448799952864647,1911
+500,75,k=4,4,R1 BM25,109,generated,False,0.0,772.0131000387482,1798
+500,75,k=4,4,R5 lighter hybrid,109,generated,False,0.0,880.0553000182845,1907
+500,75,k=4,4,R0 dense,110,generated,False,0.0,28.53399998275563,1891
+500,75,k=4,4,R1 BM25,110,generated,True,0.5,1043.512100004591,1918
+500,75,k=4,4,R5 lighter hybrid,110,generated,True,1.0,1169.962599989958,1918
+500,75,k=4,4,R0 dense,111,generated,False,0.0,27.980500017292798,1849
+500,75,k=4,4,R1 BM25,111,generated,False,0.0,718.5900000040419,1808
+500,75,k=4,4,R5 lighter hybrid,111,generated,False,0.0,831.6258000559174,1805
+500,75,k=4,4,R0 dense,112,generated,False,0.0,28.46169995609671,1913
+500,75,k=4,4,R1 BM25,112,generated,False,0.0,911.643500032369,1754
+500,75,k=4,4,R5 lighter hybrid,112,generated,False,0.0,1076.6279000090435,1854
+500,75,k=4,4,R0 dense,113,generated,False,0.0,29.40669999225065,1810
+500,75,k=4,4,R1 BM25,113,generated,False,0.0,583.7986000115052,1881
+500,75,k=4,4,R5 lighter hybrid,113,generated,True,1.0,692.3296999884769,1856
+500,75,k=4,4,R0 dense,114,generated,False,0.0,29.896899999585003,1765
+500,75,k=4,4,R1 BM25,114,generated,True,1.0,887.4537000083365,1890
+500,75,k=4,4,R5 lighter hybrid,114,generated,True,1.0,987.9536000080407,1873
+500,75,k=4,4,R0 dense,115,generated,True,0.5,30.075299961026758,1841
+500,75,k=4,4,R1 BM25,115,generated,False,0.0,1013.5046999785118,1941
+500,75,k=4,4,R5 lighter hybrid,115,generated,False,0.0,1112.8837999422103,1890
+500,75,k=4,4,R0 dense,116,generated,True,1.0,33.69320003548637,1842
+500,75,k=4,4,R1 BM25,116,generated,True,1.0,843.1166000082158,1921
+500,75,k=4,4,R5 lighter hybrid,116,generated,True,1.0,951.5964000602253,1930
+500,75,k=4,4,R0 dense,117,generated,True,1.0,28.532400028780103,1865
+500,75,k=4,4,R1 BM25,117,generated,True,1.0,865.1289999834262,1914
+500,75,k=4,4,R5 lighter hybrid,117,generated,True,1.0,964.3367999815382,1974
+500,75,k=4,4,R0 dense,118,generated,True,1.0,29.8217999516055,1452
+500,75,k=4,4,R1 BM25,118,generated,True,0.5,518.1632000021636,1695
+500,75,k=4,4,R5 lighter hybrid,118,generated,True,1.0,617.1991999726743,1806
+500,75,k=4,4,R0 dense,119,generated,False,0.0,26.793900004122406,1597
+500,75,k=4,4,R1 BM25,119,generated,True,1.0,567.7160000195727,1806
+500,75,k=4,4,R5 lighter hybrid,119,generated,True,1.0,675.3745000460185,1874

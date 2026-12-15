@@ -1,0 +1,438 @@
+chunk,repeat,qi,set,answer,ok,gen_ms,tokens_in,cost_usd,ground_truth,ok_loose
+750,0,0,hand,"Global surface temperature was 1.09 [0.95 to 1.20] °C higher in 2011–2020 than 1850–1900.
+Sources: [2] IPCC_AR6_WGI_SPM.pdf p.5; [3] IPCC_AR6_WGI_Chapter_01.pdf p.3; [5] IPCC_AR6_SYR_SPM.pdf p.10",True,3204.4648000155576,1504,0.0002904,1.09 [0.95 to 1.20],True
+750,0,1,hand,"Global mean sea level rose by 0.20 [0.15 to 0.25] m between 1901 and 2018.
+Sources: [1] IPCC_AR6_WGI_TS.pdf p.45; [2] IPCC_AR6_SYR_LongerReport.pdf p.12; [3] IPCC_AR6_WGII_Chapter03.pdf p.15",True,3108.5407999926247,1469,0.00028575,0.20 [0.15 to 0.25] m,True
+750,0,2,hand,"The average rate of global mean sea-level rise between 2006 and 2018 was 3.7 [3.2 to 4.2] mm yr-1.
+Sources: [2] IPCC_AR6_WGI_TS.pdf p.45; [3] IPCC_AR6_WGI_Chapter_09.pdf p.147",True,3149.6806999784894,1330,0.0002643,3.7 [3.2 to 4.2] mm,True
+750,0,3,hand,"The AR6 likely range of equilibrium climate sensitivity is 2.5°C to 4°C.
+Sources: [1] IPCC_AR6_WGI_SPM.pdf p.11; [2] IPCC_AR6_WGI_Chapter_01.pdf p.203; [5] IPCC_AR6_WGI_TS.pdf p.62",True,2510.0270999828354,1278,0.0002331,2.5°C to 4°C,True
+750,0,4,hand,The provided excerpts do not contain the answer.,False,2386.2292999983765,1088,0.00019499999999999997,410 ppm,False
+750,0,5,hand,"1866 ppb
+Sources: [1] IPCC_AR6_WGI_Chapter_07.pdf p.35",True,2432.4555000057444,1401,0.00024494999999999996,1866 ppb,True
+750,0,6,hand,"500 GtCO2
+Sources: [1] IPCC_AR6_WGIII_Chapter03.pdf p.26; [5] IPCC_AR6_WGI_Chapter_05.pdf p.136",True,2814.765500021167,1226,0.0002445,500 GtCO2,True
+750,0,7,hand,"Each 1000 GtCO2 of cumulative CO2 emissions is assessed to likely cause a 0.27°C to 0.63°C increase in global surface temperature, with a best estimate of 0.45°C.
+Sources: [1] IPCC_AR6_WGI_SPM.pdf p.28",True,3322.705300000962,1396,0.000279,0.27°C to 0.63°C,True
+750,0,8,hand,"0.85 [0.65 to 1.06] °C
+Sources: [1] WGIIAR5-Chap21_FINAL.pdf p.4; [3] WG1AR5_TS_FINAL.pdf p.5; [4] IPCC_AR6_WGI_Chapter_01.pdf p.176",True,1757.5240000151098,1442,0.0002649,0.85 [0.65 to 1.06],True
+750,0,9,hand,"The best estimate of human-caused global surface temperature increase from 1850-1900 to 2010-2019 is 1.07°C.
+Sources: [1] IPCC_AR6_WGI_SPM.pdf p.5; [2] IPCC_AR6_WGI_TS.pdf p.28; [4] IPCC_AR6_SYR_LongerReport.pdf p.8; [5] IPCC_AR6_WGI_Chapter_03.pdf p.9",True,2064.080499985721,1398,0.0002727,1.07°C,True
+750,0,10,hand,"Late summer Arctic sea ice area is smaller than at any time in at least the past 1000 years (medium confidence) [1, 3].
+Sources: [1] IPCC_AR6_WGI_SPM.pdf p.8; [3] IPCC_AR6_WGI_TS.pdf p.44",False,1524.1778999916278,1245,0.00024074999999999997,since at least 1850,False
+750,0,11,hand,The provided excerpts do not contain the answer.,False,1237.8933999571018,1254,0.00021989999999999998,net zero around 2050,False
+750,0,12,hand,"Global net CO2 emissions must decline by about 45% from 2010 levels by 2030 in pathways limiting warming to 1.5°C (40–60% interquartile range).
+Sources: [2] SR15_Chapter_2_LR.pdf p.3; [3] IPCC_AR6_WGIII_Chapter01.pdf p.8; [5] SR15_Chapter_2_LR.pdf p.24",True,2014.0608999645337,1428,0.0002928,45% from 2010 levels,True
+750,0,13,hand,"Coral reefs are projected to decline by 70–90% at 1.5°C of global warming (high confidence).
+Sources: [2] IPCC_AR6_SYR_LongerReport.pdf p.37; [4] SR15_Chapter_3_LR.pdf p.80; [5] SR15_Chapter_3_LR.pdf p.5",True,1869.3758000154048,1265,0.00024974999999999997,70–90%,True
+750,0,14,hand,"59 ± 6.6 GtCO2-eq
+Sources: [2] IPCC_AR6_WGIII_SPM.pdf p.10; [3] IPCC_AR6_SYR_LongerReport.pdf p.10; [4] IPCC_AR6_WGIII_Chapter02.pdf p.3; [5] IPCC_AR6_WGIII_TechnicalSummary.pdf p.13",True,1840.630599996075,1500,0.0002808,59 ± 6.6,True
+750,0,15,hand,"Global GHG emissions need to peak between 2020 and at the latest before 2025 in pathways that limit warming to 1.5°C (>50%).
+Sources: [1] IPCC_AR6_SYR_SPM.pdf p.26; [2] IPCC_AR6_SYR_LongerReport.pdf p.58",True,1955.884099996183,1335,0.00026385,before 2025,True
+750,0,16,hand,"Approximately 3.3 to 3.6 billion people live in contexts that are highly vulnerable to climate change.
+Sources: [1] IPCC_AR6_SYR_LongerReport.pdf p.17; [2] IPCC_AR6_SYR_SPM.pdf p.11; [3] IPCC_AR6_SYR_LongerReport.pdf p.67; [4] IPCC_AR6_WGII_SummaryForPolicymakers.pdf p.12",True,1540.5651000328362,1104,0.000216,3.3 to 3.6 billion,True
+750,0,17,hand,"The current global retreat of glaciers is highly unusual, with almost all glaciers simultaneously receding, in the context of at least the last 2000 years.
+Sources: [1] IPCC_AR6_WGI_Chapter_02.pdf p.78; [2] IPCC_AR6_WGI_Chapter_12.pdf p.129",True,2260.117999976501,1284,0.00025739999999999997,at least the last 2000 years,True
+750,0,18,hand,"0.63-1.01 m under the very high GHG emissions scenario (SSP5-8.5) by 2100.
+Sources: [2] IPCC_AR6_WGI_Chapter_01.pdf p.4",False,2222.014200000558,1311,0.00026924999999999996,0.63–1.01 m,True
+750,0,19,hand,The provided excerpts do not contain the answer.,False,1411.9670999934897,1338,0.0002385,4.8 times,False
+750,0,20,generated,"33–145% compared with the current climate under RCP4.5 and RCP8.5 scenarios.
+Sources: [1] IPCC_AR6_WGII_Chapter05.pdf p.43",True,1743.4587000170723,1422,0.0002697,33–145%,True
+750,0,21,generated,"A long-term mean increase of 2°C to 3°C in autumn and spring air temperature produces an approximately 10- to 15-day delay in freeze-up and advance in break-up, respectively.
+Sources: [1] WGIIAR5-Chap28_FINAL.pdf p.29",True,1874.909000005573,1180,0.00023759999999999997,2°C to 3°C,True
+750,0,22,generated,The provided excerpts do not contain the answer.,False,1123.1044000014663,1122,0.0001953,80–50%,False
+750,0,23,generated,"Global warming is likely to reach 1.5°C between 2030 and 2052 if it continues to increase at the current rate.
+Sources: [1] IPCC_AR6_WGI_Chapter_01.pdf p.61; [2] IPCC_AR6_WGII_Chapter01.pdf p.10",True,2046.514100045897,1281,0.00027255,between 2030 and 2052,True
+750,0,24,generated,The provided excerpts do not contain the answer.,False,1246.7377000139095,1257,0.00022574999999999998,28°C to 52°C,False
+750,0,25,generated,"1.0 W m–2 below the 1500–1899 mean volcanic forcing.
+Sources: [2] WG1AR5_Chapter05_FINAL.pdf p.81",True,1829.5316000003368,1245,0.00024734999999999997,1.0 W m–2,True
+750,0,26,generated,"Approximately 30% to 50% of Earth's land, freshwater, and ocean areas needs to be conserved to maintain biodiversity and ecosystem services.
+Sources: [1] IPCC_AR6_WGII_TechnicalSummary.pdf p.75; [2] IPCC_AR6_WGII_Chapter02.pdf p.7; [3] IPCC_AR6_SYR_LongerReport.pdf p.72; [4] IPCC_AR6_SYR_SPM.pdf p.35; [5] IPCC_AR6_WGII_SummaryForPolicymakers.pdf p.32",True,1731.6467000055127,1016,0.00021299999999999997,approximately 30% to 50%,True
+750,0,27,generated,"The permafrost area is projected to decrease by approximately 37% compared to the 20th century area under RCP2.6.
+Sources: [1] WGIIAR5-Chap3_FINAL.pdf p.15; [4] WG1AR5_Chapter12_FINAL.pdf p.5",False,2074.6666999766603,1399,0.00028724999999999996,37% less,True
+750,0,28,generated,"41 billion USD2015 in 2019.
+Sources: [1] IPCC_AR6_WGIII_Chapter15.pdf p.30",True,1229.055400006473,1193,0.00020954999999999997,41 billion USD2015,True
+750,0,29,generated,"60% in 2100 under the RCP8.5 scenario.
+Sources: [1] WGIIAR5-Chap11_FINAL.pdf p.28",True,1611.2893000245094,1242,0.0002319,60% in 2100,True
+750,0,30,generated,The provided excerpts do not contain the answer.,False,1566.8116000015289,1318,0.00024569999999999995,40°N to 60°N,False
+750,0,31,generated,"36 GtC
+Sources: [1] IPCC_AR6_WGIII_Chapter07.pdf p.82",True,1695.20920002833,1216,0.0002298,36 GtC,True
+750,0,32,generated,The provided excerpts do not contain the answer.,False,1326.7295000259764,1323,0.00023445,27.6 billion South African Rand,False
+750,0,33,generated,"20 million tons of sulphur dioxide (SO2).
+Sources: [1] WG1AR5_Chapter11_FINAL.pdf p.56",False,1502.8139000060037,1250,0.0002235,about 20 million tons,True
+750,0,34,generated,The provided excerpts do not contain the answer.,False,1440.8111000084318,1284,0.00022559999999999998,38 ± 3.0 Gt,False
+750,0,35,generated,"up to 4°C in the mid-latitude warm season (high confidence)
+Sources: [3] SR15_Chapter_3_LR.pdf p.36",True,2109.0184000204317,1235,0.00023205,up to 4°C,True
+750,0,36,generated,"By 2050, solar capacity is estimated to increase by a factor of 15.
+Sources: [1] IPCC_AR6_WGIII_Chapter16.pdf p.18",True,1501.706600014586,1208,0.0002208,by a factor of 15,True
+750,0,37,generated,The provided excerpts do not contain the answer.,False,1100.5074999993667,1314,0.0002283,– 50 % (CO2),False
+750,0,38,generated,"5% from 2000 levels by 2020.
+Sources: [1] ipcc_wg3_ar5_chapter15.pdf p.26",False,1259.689900034573,1294,0.0002331,5 % from 2000 levels by 2020,True
+750,0,39,generated,"10.2 Mha yr−1
+Sources: [1] IPCC_AR6_WGII_CCP7.pdf p.6",True,2636.9763999828137,1339,0.00023685,10.2 Mha yr−1,True
+750,0,40,generated,"2000 km
+Sources: [1] WGIIAR5-Chap29_FINAL.pdf p.21",False,1612.7842999994755,1093,0.00020955,some 2000 km,True
+750,0,41,generated,"approximately 60% (58 ± 2.6%) of plants and vertebrate species will no longer have favorable climates in European protected areas by 2080.
+Sources: [1] WGIIAR5-Chap4_FINAL.pdf p.49",True,1569.6196999633685,1152,0.0002238,60% (58 ± 2.6%),True
+750,0,42,generated,"50.6–62.1 million people will be at risk of malaria by the 2030s under moderate greenhouse gas emissions scenarios.
+Sources: [2] IPCC_AR6_WGII_Chapter09.pdf p.88",True,2009.4017999945208,1283,0.00026024999999999996,50.6–62.1 million people,True
+750,0,43,generated,"25 GtCO2-eq in 2015.
+Sources: [1] IPCC_AR6_WGIII_Chapter08.pdf p.25",True,1421.659699990414,1289,0.00023114999999999998,25 GtCO2-eq,True
+750,0,44,generated,"up to 7 m
+Sources: [1] WG1AR5_SPM_FINAL.pdf p.27; [2] WGIIAR5-Chap1_FINAL.pdf p.23; [4] WG1AR5_TS_FINAL.pdf p.40; [5] WG1AR5_Chapter13_FINAL.pdf p.4",False,1775.5125999683514,1198,0.0002283,about 7 m,True
+750,0,45,generated,"There is a global tendency towards increases in heavy precipitation on land at 2°C compared with 1.5°C warming (high confidence).
+Sources: [1] SR15_Chapter_3_LR.pdf p.22; [2] IPCC_AR6_WGI_Chapter_08.pdf p.23",False,1748.121899960097,1223,0.00024104999999999998,stronger increases at 2°C global warming,True
+750,0,46,generated,"The title of the 2020 report is 'The Production Gap Report: 2020 Special Report'.
+Sources: [1] IPCC_AR6_WGIII_Chapter04.pdf p.89",False,1477.1315000252798,1291,0.00023325,Production Gap Report 2020,True
+750,0,47,generated,"The rate of global mean sea level rise during the 20th century was 1.7 [1.5 to 1.9] mm yr–1, with a total rise of 0.17 [0.12 to 0.22] m.
+Sources: [2] IPCC_AR6_WGI_Chapter_01.pdf p.177; [3] WGIIAR5-Chap30_FINAL.pdf p.14; [4] WG1AR5_Chapter13_FINAL.pdf p.3",False,2677.5194999645464,1382,0.0003123,between 1.3 and 1.7 mm yr–1,False
+750,0,48,generated,"USD384 billion annually.
+Sources: [2] IPCC_AR6_WGIII_Chapter08.pdf p.19; [3] IPCC_AR6_WGII_Chapter06.pdf p.84; [4] IPCC_AR6_WGIII_Chapter08.pdf p.55",False,9633.756499970332,1153,0.00021195,USD 384 billion yr-1,False
+750,0,49,generated,"The ensemble mean global surface temperature change of the CMIP6 historical simulations is within 0.2°C of the observations over most of the historical period.
+Sources: [1] IPCC_AR6_WGI_TS.pdf p.16; [2] IPCC_AR6_WGI_SPM.pdf p.12; [3] IPCC_AR6_WGI_Chapter_03.pdf p.1",True,1616.8392999679781,1161,0.00023655,within 0.2°C,True
+750,0,50,generated,"Over 420 million ha of forest were lost to deforestation from 1990 to 2020.
+Sources: [1] IPCC_AR6_WGII_CCP7.pdf p.3; [2] IPCC_AR6_WGII_CCP7.pdf p.6",True,1988.9413999626413,1311,0.00025245,420 million ha,True
+750,0,51,generated,"6.8 billion USD (2010 USD).
+Sources: [1] ipcc_wg3_ar5_chapter16.pdf p.10",False,1459.7782000200823,1373,0.00024915,about 6.8 billion USD in 2010,True
+750,0,52,generated,The provided excerpts do not contain the answer.,False,1379.0751000051387,1379,0.00024524999999999997,"10.0 (6.2, 15.2)",False
+750,0,53,generated,"20 million people at risk by 2050.
+Sources: [1] IPCC_AR6_WGII_Chapter14.pdf p.38",True,1379.0002999594435,1169,0.00020774999999999998,20 million people at risk by 2050,True
+750,0,54,generated,"Child underweight would be approximately 20% higher by 2050 without carbon enrichment effects, affecting about 25 million children.
+Sources: [1] WGIIAR5-Chap11_FINAL.pdf p.23",True,1734.7148000262678,1175,0.00023085,approximately 20% higher,True
+750,0,55,generated,"Sea temperatures under the RCP8.5 scenario are projected to increase by 0.93°C to 1.24°C over the period 2010–2039.
+Sources: [2] WGIIAR5-Chap30_FINAL.pdf p.32",True,3178.174999949988,1291,0.00028544999999999997,0.93°C to 1.24°C,True
+750,0,56,generated,"2 million direct jobs.
+Sources: [1] IPCC_AR6_WGIII_Chapter09.pdf p.53; [3] IPCC_AR6_WGIII_Chapter09.pdf p.47",False,1397.046700003557,1217,0.00021075,2 million new jobs,True
+750,0,57,generated,"The global population exposed to extreme-to-exceptional total water storage drought is projected to increase from 3% to 8% over the 21st century under RCP6.0 and SSP2.
+Sources: [1] IPCC_AR6_WGII_Chapter04.pdf p.60; [2] IPCC_AR6_WGII_Chapter04.pdf p.6",False,2943.2624999899417,1348,0.00027479999999999996,up to 7%,False
+750,0,58,generated,"The retreat rate of portions of the United States Gulf Coast is approaching 2.5 m yr–1.
+Sources: [1] IPCC_AR6_WGI_TS.pdf p.110; [2] IPCC_AR6_WGI_Chapter_12.pdf p.97",True,1864.3929000245407,1249,0.00023415,2.5 m yr–1,True
+750,0,59,generated,The provided excerpts do not contain the answer.,False,1778.158999979496,1224,0.000234,faster since 1900 than over any preceding century,False
+750,0,60,generated,"The literature does not demonstrate the existence of 1.5°C-compatible pathways achieving the ‘universal and indivisible’ agenda of the 17 SDGs.
+Sources: [1] SR15_Chapter_5_LR.pdf p.32; [2] SR15_Chapter_5_LR.pdf p.32",True,1807.3183999513276,1162,0.0002361,the existence of 1.5°C-compatible pathways,True
+750,0,61,generated,"9.1 GtCO2 yr–1 (median range 6.7–12.3 GtCO2 yr–1) from 2020–2050.
+Sources: [1] IPCC_AR6_WGIII_Chapter15.pdf p.27",True,1823.6273999791592,1424,0.00028379999999999996,9.1 GtCO2 yr–1,True
+750,0,62,generated,"37% (RCP2.6)
+Sources: [1] WG1AR5_TS_FINAL.pdf p.60",True,1726.7049999791197,1404,0.0002694,37% (RCP2.6),True
+750,0,63,generated,The provided excerpts do not contain the answer.,False,1635.4991999687627,1341,0.00025095,very likely to exceed that of reef growth by 2050,False
+750,0,64,generated,"47.9% of the world’s total population lived in rural areas as of 2013.
+Sources: [2] WGIIAR5-Chap9_FINAL.pdf p.6",True,1750.5369000136852,1226,0.0002415,47.9%,True
+750,0,65,generated,"Rice production in India can decrease from 10 to 30% due to temperature increases of 1°C to 4°C.
+Sources: [1] IPCC_AR6_WGII_Chapter10.pdf p.4",True,1656.1597000109032,1301,0.00024615,from 10 to 30%,True
+750,0,66,generated,"11 GtC/yr
+Sources: [1] ipcc_wg3_ar5_chapter12.pdf p.20",False,1315.547299978789,1296,0.0002238,11 GtC / yr,True
+750,0,67,generated,"0.5–1.5 GtCO2 y-1
+Sources: [1] SR15_Chapter_2_LR.pdf p.15",True,2130.1790000288747,1259,0.00023744999999999997,0.5–1.5 GtCO2 y-1,True
+750,0,68,generated,"The projected minimum temperature rise for the bulk of the world's population in large urban agglomerations by mid-21st century under the RCP8.5 scenario is 2.5°C.
+Sources: [3] WGIIAR5-Chap8_FINAL.pdf p.20",False,1990.3655999805778,1117,0.00023234999999999998,minimum 2°C,False
+750,0,69,generated,The provided excerpts do not contain the answer.,False,1429.08480000915,1348,0.00023759999999999997,8.5 GtCO2-eq,False
+750,0,70,generated,"a rapid recovery of the AMOC is expected within approximately 200 years after a perturbation.
+Sources: [1] WG1AR5_TS_FINAL.pdf p.38; [3] WG1AR5_Chapter05_FINAL.pdf p.5",True,1936.9068999658339,1129,0.00021915,approximately 200 years,True
+750,0,71,generated,"84% (2011 – 2040) under the SRES B1 scenario.
+Sources: [1] WGIIAR5-Chap10_FINAL.pdf p.24",True,1630.714699975215,1301,0.00023595,84% (2011 – 2040),True
+750,0,72,generated,"32.5 million people were internally displaced in 2010 due to floods and droughts (85% of 38.3 million).
+Sources: [1] WGIIAR5-Chap24_FINAL.pdf p.27",False,2059.9284000345506,1148,0.00024119999999999998,38.3 million people,True
+750,0,73,generated,The provided excerpts do not contain the answer.,False,1547.1299999626353,1305,0.00022994999999999998,6.9 Gt,False
+750,0,74,generated,"Global total GHG emissions in 2010 reached around 49–50 GtCO2eq, surpassing 50 Gt CO2-eq.
+Sources: [1] ipcc_wg3_ar5_chapter14.pdf p.11; [4] WGIIAR5-Chap1_FINAL.pdf p.23",False,2263.8393999659456,1471,0.00030524999999999997,49 – 50 GtCO2eq,True
+750,0,75,generated,"1°C to 4°C global mean temperature per century.
+Sources: [3] WGIIAR5-Chap23_FINAL.pdf p.4",True,2581.8279999657534,1194,0.00021749999999999997,1°C to 4°C,True
+750,0,76,generated,"USD 1,076 to 1,350 billion per year.
+Sources: [1] ipcc_wg3_ar5_chapter7.pdf p.42",True,1699.3426000117324,1265,0.00022995,"USD 1,076 to 1,350 billion per year",True
+750,0,77,generated,"–3% to 1.2%.
+Sources: [1] WGIIAR5-Chap10_FINAL.pdf p.14",True,1499.0095000248402,1202,0.00021569999999999998,–3% to 1.2%,True
+750,0,78,generated,"approximately 9% of projected global GDP in the 2070s
+Sources: [1] WGIIAR5-Chap5_FINAL.pdf p.23",True,1568.0085000349209,1303,0.00023925,approximately 9%,True
+750,0,79,generated,"The projected increase in the population of countries with very high vulnerability by 2050 is approximately 102%.
+Sources: [1] IPCC_AR6_WGII_Chapter08.pdf p.48",False,1646.6515999636613,1212,0.0002352,approximately by 102%,True
+750,0,80,generated,"The rate of pH decrease is approximately –0.0013 to –0.0024 pH units per year [1, 2].
+Sources: [1] WGIIAR5-Chap6_FINAL.pdf p.8; [2] WGIIAR5-Chap30_FINAL.pdf p.19",False,3495.2346999780275,1489,0.00036375,–0.0013 and 0.0024 pH units yr–1,True
+750,0,81,generated,"By the end of the 21st century, the near-surface permafrost area is projected to decrease by 81% under the RCP8.5 scenario.
+Sources: [1] WG1AR5_TS_FINAL.pdf p.60; [3] WG1AR5_Chapter12_FINAL.pdf p.5",False,2259.787399962079,1340,0.0002646,by between 37% (RCP2.6) and 81% (RCP8.5),False
+750,0,82,generated,"0.1 GtCO2eq/yr
+Sources: [1] ipcc_wg3_ar5_chapter11.pdf p.18",False,1602.313499955926,1426,0.0002631,0.1 GtCO2eq / yr,True
+750,0,83,generated,"The oceanic inventory of anthropogenic carbon in 2010 is estimated to be 155 PgC with an uncertainty of ±20%.
+Sources: [1] WG1AR5_Chapter03_FINAL.pdf p.5; [2] WG1AR5_Chapter03_FINAL.pdf p.38; [3] WG1AR5_Chapter03_FINAL.pdf p.46",True,1711.5729000070132,1290,0.0002445,155 PgC,True
+750,0,84,generated,The provided excerpts do not contain the answer.,False,1356.1690000351518,1393,0.00024074999999999997,–10 ± 160 years,False
+750,0,85,generated,"The estimated reduction in atmospheric CO2 concentration by 2100 is about 40 to 70 ppm.
+Sources: [1] WG1AR5_Chapter06_FINAL.pdf p.84",True,1474.9607000267133,1313,0.00024734999999999997,40 to 70 ppm,True
+750,0,86,generated,"It is very likely that the number of cold days and nights has decreased globally according to the IPCC AR6 report.
+Sources: [1] WG1AR5_SPM_FINAL.pdf p.3; [2] IPCC_AR6_WGI_Chapter_11.pdf p.61; [4] IPCC_AR6_WGII_TechnicalSummary.pdf p.7",False,1872.0020999899134,1240,0.0002364,very likely (90-100%),False
+750,0,87,generated,"over USD 3.54 trillion in 2018
+Sources: [1] IPCC_AR6_WGIII_Chapter07.pdf p.81",False,1332.332400023006,1245,0.00022035,over USD3.54 trillion in 2018,True
+750,0,88,generated,"Close to 1.7 billion people face multidimensional poverty according to the 2010 UNDP Multidimensional Poverty Index.
+Sources: [1] WGIIAR5-Chap13_FINAL.pdf p.9",True,1466.4695999817923,1180,0.0002208,1.7 billion,True
+750,0,89,generated,"Global mean surface temperature (GMST) increased by 0.99 [0.84 to 1.10] °C from 1850–1900 to 2001–2020.
+Sources: [3] IPCC_AR6_WGI_TS.pdf p.27",False,2097.812799969688,1411,0.00027824999999999996,0.99 [0.84-1.10] °C,True
+750,0,90,generated,The provided excerpts do not contain the answer.,False,1458.51650001714,1241,0.00022275,2.5ºC (range: 1.5°C to 5.0°C),False
+750,0,91,generated,"12 GtCO2-eq
+Sources: [1] IPCC_AR6_WGIII_Chapter09.pdf p.11",True,1400.9470999590121,1208,0.000216,12 GtCO2-eq,True
+750,0,92,generated,"between 10% and 40%
+Sources: [2] IPCC_AR6_WGIII_Chapter05.pdf p.29",True,1580.5184000055306,1186,0.00021089999999999998,between 10% and 40%,True
+750,0,93,generated,"USD 44 billion
+Sources: [1] IPCC_AR6_WGII_Chapter18.pdf p.65",True,1179.2675000033341,1206,0.00020669999999999998,USD 44 billion,True
+750,0,94,generated,The provided excerpts do not contain the answer.,False,1352.4753999663517,1269,0.00022695,as soon as 2020,False
+750,0,95,generated,"72 to 187 million people would be displaced due to land loss by 2100 under GMSLRs of 0.5 to 2.0 m.
+Sources: [1] WGIIAR5-Chap5_FINAL.pdf p.22; [2] WGIIAR5-Chap12_FINAL.pdf p.16",True,1962.4115999904461,1258,0.00025889999999999995,72 to 187 million people,True
+750,0,96,generated,The provided excerpts do not contain the answer.,False,2097.8729000198655,1131,0.00020385,>2 million,False
+750,0,97,generated,"Approximately 470 Gt of CO2 emissions.
+Sources: [1] ipcc_wg3_ar5_chapter12.pdf p.29; [2] ipcc_wg3_ar5_chapter12.pdf p.5",True,1614.8797000059858,1306,0.0002439,approximately 470 Gt of CO2 emissions,True
+750,0,98,generated,"2.3 trillion USD2015 yr–1 over 2023–2052 for pathways limiting temperature to 1.5°C (>50%) with no or limited overshoot.
+Sources: [1] IPCC_AR6_WGIII_TechnicalSummary.pdf p.39; [2] IPCC_AR6_WGIII_Chapter03.pdf p.6",False,2133.5364000406116,1313,0.00026415,2.3 trillion USD2015 yr –1,True
+750,0,99,generated,"USD474 billion yr–1 by 2030.
+Sources: [1] IPCC_AR6_WGIII_Chapter14.pdf p.21",True,1706.5952999982983,1144,0.00021779999999999998,USD474 billion yr–1,True
+750,0,100,generated,"–10 to +90 mm
+Sources: [1] WG1AR5_Chapter13_FINAL.pdf p.43",True,1892.4956999835558,1368,0.0002472,–10 to +90 mm,True
+750,0,101,generated,"The range of recent estimates for the global cost of adaptation by 2030 is about USD 80 to 300 billion per year.
+Sources: [1] IPCC_AR6_WGII_Chapter17.pdf p.79",False,1514.2245999886654,1158,0.0002241,about USD 80 and 300 billion per year,True
+750,0,102,generated,"+2°C or 1.5°C above preindustrial levels.
+Sources: [1] WGIIAR5-Chap20_FINAL.pdf p.7; [2] ipcc_wg3_ar5_chapter13.pdf p.48",True,1598.3718000352383,1160,0.0002172,+2°C or 1.5°C,True
+750,0,103,generated,"~24% of species assessed in biodiversity hotspots are at very high extinction risk due to climate change.
+Sources: [1] IPCC_AR6_WGII_CCP1.pdf p.3; [2] IPCC_AR6_WGII_CCP1.pdf p.10",True,1786.7122000316158,1214,0.00024629999999999997,~24%,True
+750,0,104,generated,"The estimated warming due to SLCFs in 2100 relative to 2019 is 0.4°C–0.9°C for SSP3-7.0 and SSP5-8.5, 0.2°C–0.5°C for SSP2-4.5, and 0.0°C–0.3°C for SSP1-1.9 and SSP1-2.6.
+Sources: [1] IPCC_AR6_WGI_Chapter_06.pdf p.15; [2] IPCC_AR6_WGI_TS.pdf p.71; [4] IPCC_AR6_WGI_Chapter_06.pdf p.15",True,3558.8214000454172,1371,0.00035025,0.4°C–0.9°C,True
+750,0,105,generated,"The productivity of coral reef fisheries in Pacific Island countries is projected to decrease by at least 20% by 2050.
+Sources: [1] WGIIAR5-Chap30_FINAL.pdf p.49; [5] WGIIAR5-Chap5_FINAL.pdf p.24",True,1566.2424999754876,1180,0.0002262,20% by 2050,True
+750,0,106,generated,"8 (2–15) years
+Sources: [1] IPCC_AR6_WGIII_Chapter02.pdf p.60; [2] IPCC_AR6_WGIII_Chapter02.pdf p.17",True,1381.1812999774702,1297,0.00023835,8 (2–15),True
+750,0,107,generated,"The estimated implementation gap in 2030 is around 4 GtCO2-eq for unconditional NDCs and 7 GtCO2-eq for conditional NDCs.
+Sources: [2] IPCC_AR6_WGIII_Chapter04.pdf p.17; [3] IPCC_AR6_WGIII_TechnicalSummary.pdf p.24; [4] IPCC_AR6_WGIII_Chapter04.pdf p.14",False,2116.5461000055075,1254,0.00026849999999999997,around 4 and 7 GtCO2-eq,True
+750,0,108,generated,The provided excerpts do not contain the answer.,False,1795.2145999879576,1169,0.00023234999999999998,about 1.5 times to twice,False
+750,0,109,generated,"USD140 to 300 billion yr–1.
+Sources: [1] IPCC_AR6_WGIII_Chapter15.pdf p.9",False,1479.6378000173718,1262,0.0002385,USD140 and 300 billion yr–1,True
+750,0,110,generated,"67% for RCP8.5 in February during 2081–2100 compared to 1986–2005.
+Sources: [2] WG1AR5_Chapter12_FINAL.pdf p.64; [3] WG1AR5_TS_FINAL.pdf p.60; [4] WG1AR5_Chapter12_FINAL.pdf p.4",True,1840.8840999472886,1344,0.00025739999999999997,67% for RCP8.5,True
+750,0,111,generated,The provided excerpts do not contain the answer.,False,1358.543100010138,1169,0.00020355,USD0.7 billion yr –1,False
+750,0,112,generated,The provided excerpts do not contain the answer.,False,1744.567800022196,1244,0.000237,–0.9 W m–2,False
+750,0,113,generated,"up to 25%
+Sources: [1] IPCC_AR6_WGII_Chapter16.pdf p.37",False,1121.156900015194,1322,0.0002265,by up to 25%,True
+750,0,114,generated,"50%
+Sources: [1] ipcc_wg3_ar5_chapter13.pdf p.49",False,1283.6923000286333,1241,0.00021855,50 % in 2050,False
+750,0,115,generated,The provided excerpts do not contain the answer.,False,1519.679700024426,1242,0.0002223,2ºC to 6ºC,False
+750,0,116,generated,"Consumption subsidies represent approximately 70% of the total fossil fuel subsidies.
+Sources: [1] IPCC_AR6_WGIII_Chapter13.pdf p.33",True,1068.4444999787956,1152,0.000201,approximately 70%,True
+750,0,117,generated,"It is very likely that sea level will rise in more than about 95% of the ocean area by the end of the 21st century.
+Sources: [1] WGIIAR5-Chap21_FINAL.pdf p.5; [2] WG1AR5_Chapter13_FINAL.pdf p.4; [3] WG1AR5_Chapter13_FINAL.pdf p.4",True,2042.3291999613866,1172,0.0002382,more than about 95%,True
+750,0,118,generated,"The estimated increase in energy inventory from 1971 to 2010 is 274 [196 to 351] ZJ.
+Sources: [1] WG1AR5_Chapter03_FINAL.pdf p.11; [2] WG1AR5_TS_FINAL.pdf p.7",False,1816.3872000295669,1288,0.0002466,274 [196 to 351] × 1021 J,False
+750,0,119,generated,"Atmospheric O2 levels have been observed to decrease steadily over the last 20 years.
+Sources: [1] WG1AR5_Chapter06_FINAL.pdf p.16",True,1466.7756999842823,1245,0.00022695,decrease steadily over the last 20 years,True
+750,1,0,hand,"Global surface temperature was 1.09 [0.95 to 1.20] °C higher in 2011–2020 than 1850–1900.
+Sources: [2] IPCC_AR6_WGI_SPM.pdf p.5; [3] IPCC_AR6_WGI_Chapter_01.pdf p.3; [5] IPCC_AR6_SYR_SPM.pdf p.10",True,1986.014400026761,1504,0.0002892,1.09 [0.95 to 1.20],True
+750,1,1,hand,"Global mean sea level rose by 0.20 [0.15 to 0.25] m between 1901 and 2018.
+Sources: [1] IPCC_AR6_WGI_TS.pdf p.45; [2] IPCC_AR6_SYR_LongerReport.pdf p.12; [3] IPCC_AR6_WGII_Chapter03.pdf p.15",True,2230.560800002422,1469,0.00028575,0.20 [0.15 to 0.25] m,True
+750,1,2,hand,"The average rate of global mean sea-level rise between 2006 and 2018 was 3.7 [3.2 to 4.2] mm yr-1.
+Sources: [2] IPCC_AR6_WGI_TS.pdf p.45; [3] IPCC_AR6_WGI_Chapter_09.pdf p.147",True,2036.4003999857232,1330,0.0002643,3.7 [3.2 to 4.2] mm,True
+750,1,3,hand,"The AR6 likely range of equilibrium climate sensitivity is 2.5°C to 4°C.
+Sources: [1] IPCC_AR6_WGI_SPM.pdf p.11; [2] IPCC_AR6_WGI_Chapter_01.pdf p.203; [5] IPCC_AR6_WGI_TS.pdf p.62",True,1667.1682000160217,1278,0.0002331,2.5°C to 4°C,True
+750,1,4,hand,The provided excerpts do not contain the answer.,False,1348.6493999953382,1088,0.00019559999999999998,410 ppm,False
+750,1,5,hand,"1866 ppb
+Sources: [1] IPCC_AR6_WGI_Chapter_07.pdf p.35",True,1197.8223999612965,1401,0.00024494999999999996,1866 ppb,True
+750,1,6,hand,"500 GtCO2
+Sources: [1] IPCC_AR6_WGIII_Chapter03.pdf p.26; [2] IPCC_AR6_WGIII_SPM.pdf p.10",True,1674.0129999816418,1226,0.0002361,500 GtCO2,True
+750,1,7,hand,"Each 1000 GtCO2 of cumulative CO2 emissions is assessed to likely cause a 0.27°C to 0.63°C increase in global surface temperature, with a best estimate of 0.45°C.
+Sources: [1] IPCC_AR6_WGI_SPM.pdf p.28",True,2036.1919999704696,1396,0.000279,0.27°C to 0.63°C,True
+750,1,8,hand,"0.85 [0.65 to 1.06] °C
+Sources: [1] WGIIAR5-Chap21_FINAL.pdf p.4; [3] WG1AR5_TS_FINAL.pdf p.5; [4] IPCC_AR6_WGI_Chapter_01.pdf p.176",True,1666.019199998118,1442,0.0002649,0.85 [0.65 to 1.06],True
+750,1,9,hand,"The best estimate of human-caused global surface temperature increase from 1850-1900 to 2010-2019 is 1.07°C.
+Sources: [1] IPCC_AR6_WGI_SPM.pdf p.5; [2] IPCC_AR6_WGI_TS.pdf p.28; [4] IPCC_AR6_SYR_LongerReport.pdf p.8; [5] IPCC_AR6_WGI_Chapter_03.pdf p.9",True,2098.4279999975115,1398,0.0002727,1.07°C,True
+750,1,10,hand,"Late summer Arctic sea ice area is smaller than at any time in at least the past 1000 years (medium confidence) [1, 3].
+Sources: [1] IPCC_AR6_WGI_SPM.pdf p.8; [3] IPCC_AR6_WGI_TS.pdf p.44",False,2043.3772999676876,1245,0.00024074999999999997,since at least 1850,False
+750,1,11,hand,The provided excerpts do not contain the answer.,False,1482.0876000449061,1254,0.00023129999999999998,net zero around 2050,False
+750,1,12,hand,"Global net CO2 emissions must decline by about 45% from 2010 levels by 2030 (40–60% interquartile range).
+Sources: [2] SR15_Chapter_2_LR.pdf p.3; [3] IPCC_AR6_WGIII_Chapter01.pdf p.8; [5] SR15_Chapter_2_LR.pdf p.24",True,1774.5704000117257,1428,0.00028680000000000003,45% from 2010 levels,True
+750,1,13,hand,"Coral reefs are projected to decline by 70–90% at 1.5°C of global warming (high confidence).
+Sources: [2] IPCC_AR6_SYR_LongerReport.pdf p.37; [4] SR15_Chapter_3_LR.pdf p.80; [5] SR15_Chapter_3_LR.pdf p.5",True,1658.1943000201136,1265,0.00024974999999999997,70–90%,True
+750,1,14,hand,"59 ± 6.6 GtCO2-eq in 2019.
+Sources: [2] IPCC_AR6_WGIII_SPM.pdf p.10; [3] IPCC_AR6_SYR_LongerReport.pdf p.10; [4] IPCC_AR6_WGIII_Chapter02.pdf p.3; [5] IPCC_AR6_WGIII_TechnicalSummary.pdf p.13",True,1832.0580999716185,1500,0.0002832,59 ± 6.6,True
+750,1,15,hand,"Global GHG emissions need to peak between 2020 and at the latest before 2025 in pathways that limit warming to 1.5°C (>50%).
+Sources: [1] IPCC_AR6_SYR_SPM.pdf p.26; [2] IPCC_AR6_SYR_LongerReport.pdf p.58",True,1978.4177000401542,1335,0.00026385,before 2025,True
+750,1,16,hand,"Approximately 3.3 to 3.6 billion people live in contexts that are highly vulnerable to climate change.
+Sources: [1] IPCC_AR6_SYR_LongerReport.pdf p.17; [2] IPCC_AR6_SYR_SPM.pdf p.11; [3] IPCC_AR6_SYR_LongerReport.pdf p.67; [4] IPCC_AR6_WGII_SummaryForPolicymakers.pdf p.12",True,1633.043700014241,1104,0.000216,3.3 to 3.6 billion,True
+750,1,17,hand,"The current global glacier mass loss is highly unusual, with almost all glaciers simultaneously receding, a phenomenon not seen in at least the last 2000 years [1, 2].
+Sources: [1] IPCC_AR6_WGI_Chapter_02.pdf p.78; [2] IPCC_AR6_WGI_Chapter_12.pdf p.129",True,2404.831300023943,1284,0.0002628,at least the last 2000 years,True
+750,1,18,hand,"The likely range of global mean sea-level rise by 2100 under SSP5-8.5 is 0.63-1.01 m.
+Sources: [2] IPCC_AR6_WGI_Chapter_01.pdf p.4",False,2168.7302000354975,1311,0.00026865,0.63–1.01 m,True
+750,1,19,hand,The provided excerpts do not contain the answer.,False,1725.149599951692,1338,0.0002427,4.8 times,False
+750,1,20,generated,"33–145% compared with the current climate under RCP4.5 and RCP8.5 scenarios.
+Sources: [1] IPCC_AR6_WGII_Chapter05.pdf p.43",True,1603.3689999603666,1422,0.0002697,33–145%,True
+750,1,21,generated,"A projected increase of 2°C to 3°C in autumn and spring air temperature leads to an approximately 10- to 15-day delay in freeze-up and advance in break-up, respectively.
+Sources: [1] WGIIAR5-Chap28_FINAL.pdf p.29",True,1928.3410999923944,1180,0.000237,2°C to 3°C,True
+750,1,22,generated,The provided excerpts do not contain the answer.,False,1288.8677000300959,1122,0.0001953,80–50%,False
+750,1,23,generated,"Global warming is likely to reach 1.5°C between 2030 and 2052 if it continues to increase at the current rate.
+Sources: [1] IPCC_AR6_WGI_Chapter_01.pdf p.61; [2] IPCC_AR6_WGII_Chapter01.pdf p.10",True,2287.5523999682628,1281,0.00027075,between 2030 and 2052,True
+750,1,24,generated,The provided excerpts do not contain the answer.,False,1180.383900005836,1257,0.00021975,28°C to 52°C,False
+750,1,25,generated,"The volcanic forcing value exceeds 1.0 W m–2 below the 1500–1899 mean during the years 1400–1999.
+Sources: [2] WG1AR5_Chapter05_FINAL.pdf p.81",True,2055.0690999953076,1245,0.00025394999999999997,1.0 W m–2,True
+750,1,26,generated,"Approximately 30% to 50% of Earth's land, freshwater, and ocean areas needs to be conserved to maintain biodiversity and ecosystem services.
+Sources: [1] IPCC_AR6_WGII_TechnicalSummary.pdf p.75; [2] IPCC_AR6_WGII_Chapter02.pdf p.7; [3] IPCC_AR6_SYR_LongerReport.pdf p.72; [4] IPCC_AR6_SYR_SPM.pdf p.35; [5] IPCC_AR6_WGII_SummaryForPolicymakers.pdf p.32",True,1841.7583999689668,1016,0.00021299999999999997,approximately 30% to 50%,True
+750,1,27,generated,"The permafrost area is projected to decrease by approximately 37% compared to the 20th century area under RCP2.6.
+Sources: [1] WGIIAR5-Chap3_FINAL.pdf p.15; [4] WG1AR5_Chapter12_FINAL.pdf p.5",False,1977.5310000404716,1399,0.00028724999999999996,37% less,True
+750,1,28,generated,"41 billion USD2015 in 2019.
+Sources: [1] IPCC_AR6_WGIII_Chapter15.pdf p.30",True,1182.8136999974959,1193,0.00020954999999999997,41 billion USD2015,True
+750,1,29,generated,"60% in 2100 under the RCP8.5 scenario.
+Sources: [1] WGIIAR5-Chap11_FINAL.pdf p.28",True,2316.2517999880947,1242,0.0002319,60% in 2100,True
+750,1,30,generated,The provided excerpts do not contain the answer.,False,1791.5593999787234,1318,0.00024569999999999995,40°N to 60°N,False
+750,1,31,generated,"36 GtC
+Sources: [1] IPCC_AR6_WGIII_Chapter07.pdf p.82",True,1140.4871999984607,1216,0.0002148,36 GtC,True
+750,1,32,generated,The provided excerpts do not contain the answer.,False,1273.019599961117,1323,0.00023445,27.6 billion South African Rand,False
+750,1,33,generated,"20 million tons of sulphur dioxide (SO2).
+Sources: [1] WG1AR5_Chapter11_FINAL.pdf p.56",False,1538.5832999600098,1250,0.0002235,about 20 million tons,True
+750,1,34,generated,The provided excerpts do not contain the answer.,False,1232.918600027915,1284,0.00022559999999999998,38 ± 3.0 Gt,False
+750,1,35,generated,"up to 4°C in the mid-latitude warm season (high confidence)
+Sources: [3] SR15_Chapter_3_LR.pdf p.36",True,1565.8839999814518,1235,0.00023205,up to 4°C,True
+750,1,36,generated,"By 2050, solar capacity is estimated to increase by a factor of 15.
+Sources: [1] IPCC_AR6_WGIII_Chapter16.pdf p.18",True,1319.1278000012971,1208,0.0002208,by a factor of 15,True
+750,1,37,generated,The provided excerpts do not contain the answer.,False,1334.2024000012316,1314,0.00023009999999999998,– 50 % (CO2),False
+750,1,38,generated,"5% from 2000 levels by 2020.
+Sources: [1] ipcc_wg3_ar5_chapter15.pdf p.26",False,1445.675500028301,1294,0.0002331,5 % from 2000 levels by 2020,True
+750,1,39,generated,"The tropical deforestation rate from 2015 to 2020 was estimated at 10.2 Mha yr−1.
+Sources: [1] IPCC_AR6_WGII_CCP7.pdf p.6",True,2069.7712000110187,1339,0.00024705,10.2 Mha yr−1,True
+750,1,40,generated,"2000 km
+Sources: [1] WGIIAR5-Chap29_FINAL.pdf p.21",False,1454.5563000137918,1093,0.00020955,some 2000 km,True
+750,1,41,generated,"approximately 60% (58 ± 2.6%) of plants and vertebrate species will no longer have favorable climates in European protected areas by 2080.
+Sources: [1] WGIIAR5-Chap4_FINAL.pdf p.49",True,1919.6904999553226,1152,0.0002238,60% (58 ± 2.6%),True
+750,1,42,generated,"50.6–62.1 million people will be at risk of malaria by the 2030s under moderate greenhouse gas emissions scenarios.
+Sources: [2] IPCC_AR6_WGII_Chapter09.pdf p.88",True,2092.3305000178516,1283,0.00026565,50.6–62.1 million people,True
+750,1,43,generated,"Total urban CO2-eq emissions in 2015 were estimated to be 25 GtCO2-eq.
+Sources: [1] IPCC_AR6_WGIII_Chapter08.pdf p.25",True,1690.5721999937668,1289,0.00023834999999999997,25 GtCO2-eq,True
+750,1,44,generated,"approximately 7 m
+Sources: [1] WG1AR5_SPM_FINAL.pdf p.27; [2] WGIIAR5-Chap1_FINAL.pdf p.23; [4] WG1AR5_TS_FINAL.pdf p.40; [5] WG1AR5_Chapter13_FINAL.pdf p.4",False,1532.0393999572843,1198,0.0002265,about 7 m,True
+750,1,45,generated,"There is a global tendency towards increases in heavy precipitation on land at 2°C compared with 1.5°C warming (high confidence).
+Sources: [1] SR15_Chapter_3_LR.pdf p.22; [2] IPCC_AR6_WGI_Chapter_08.pdf p.23",False,1902.684600034263,1223,0.00024104999999999998,stronger increases at 2°C global warming,True
+750,1,46,generated,"The title of the 2020 report is 'The Production Gap Report: 2020 Special Report.'
+Sources: [2] IPCC_AR6_WGIII_Chapter04.pdf p.17",False,1959.564099961426,1291,0.00024465,Production Gap Report 2020,True
+750,1,47,generated,"The rate of global mean sea level rise during the 20th century was 1.7 [1.5 to 1.9] mm yr–1, with a total rise estimated at 0.17 [0.12 to 0.22] m.
+Sources: [3] WGIIAR5-Chap30_FINAL.pdf p.14; [4] WG1AR5_Chapter13_FINAL.pdf p.3",False,2999.774699972477,1382,0.0003207,between 1.3 and 1.7 mm yr–1,False
+750,1,48,generated,"About USD 384 billion of climate finance has been invested in urban areas annually in recent years.
+Sources: [2] IPCC_AR6_WGIII_Chapter08.pdf p.19; [3] IPCC_AR6_WGII_Chapter06.pdf p.84; [4] IPCC_AR6_WGIII_Chapter08.pdf p.55",False,1349.4692000094801,1153,0.00021855,USD 384 billion yr-1,False
+750,1,49,generated,"The ensemble mean global surface temperature change of the CMIP6 historical simulations is within 0.2°C of the observations over most of the historical period.
+Sources: [1] IPCC_AR6_WGI_TS.pdf p.16; [2] IPCC_AR6_WGI_SPM.pdf p.12; [3] IPCC_AR6_WGI_Chapter_03.pdf p.1",True,1690.7350000110455,1161,0.00022935000000000002,within 0.2°C,True
+750,1,50,generated,"Over 420 million ha of forest were lost to deforestation from 1990 to 2020.
+Sources: [1] IPCC_AR6_WGII_CCP7.pdf p.3; [2] IPCC_AR6_WGII_CCP7.pdf p.6",True,1607.0188999874517,1311,0.00025245,420 million ha,True
+750,1,51,generated,"6.8 billion USD (2010 USD).
+Sources: [1] ipcc_wg3_ar5_chapter16.pdf p.10",False,1405.9484000317752,1373,0.00024915,about 6.8 billion USD in 2010,True
+750,1,52,generated,The provided excerpts do not contain the answer.,False,1435.8024999964982,1379,0.00024524999999999997,"10.0 (6.2, 15.2)",False
+750,1,53,generated,"20 million people at risk by 2050.
+Sources: [1] IPCC_AR6_WGII_Chapter14.pdf p.38",True,1271.4054000098258,1169,0.00021255,20 million people at risk by 2050,True
+750,1,54,generated,"Child underweight would be approximately 20% higher by 2050 without carbon enrichment effects.
+Sources: [1] WGIIAR5-Chap11_FINAL.pdf p.23",True,1947.8779000346549,1175,0.00022725,approximately 20% higher,True
+750,1,55,generated,"0.93°C to 1.24°C
+Sources: [2] WGIIAR5-Chap30_FINAL.pdf p.32",True,1418.5011999798007,1291,0.00023505,0.93°C to 1.24°C,True
+750,1,56,generated,"2 million direct jobs will be created by transforming fuel-based lighting to solar-LED systems for 112 million households lacking electricity access.
+Sources: [1] IPCC_AR6_WGIII_Chapter09.pdf p.53; [3] IPCC_AR6_WGIII_Chapter09.pdf p.47",False,1478.0437999870628,1217,0.00022275,2 million new jobs,True
+750,1,57,generated,"The global population exposed to extreme-to-exceptional total water storage drought is projected to increase from 3% to 8% over the 21st century under RCP6.0 and SSP2.
+Sources: [1] IPCC_AR6_WGII_Chapter04.pdf p.60; [2] IPCC_AR6_WGII_Chapter04.pdf p.6",False,2150.0978999538347,1348,0.00027479999999999996,up to 7%,False
+750,1,58,generated,"The retreat rate of portions of the United States Gulf Coast is approaching 2.5 m yr–1.
+Sources: [1] IPCC_AR6_WGI_TS.pdf p.110; [2] IPCC_AR6_WGI_Chapter_12.pdf p.97",True,1430.495799984783,1249,0.00023415,2.5 m yr–1,True
+750,1,59,generated,"The rate of global mean sea level rise since 1900 is faster than over any preceding century in at least the last 3000 years (high confidence).
+Sources: [4] IPCC_AR6_WGI_Chapter_01.pdf p.4",False,1963.2767000002787,1224,0.00024419999999999997,faster since 1900 than over any preceding century,True
+750,1,60,generated,"The literature does not demonstrate the existence of 1.5°C-compatible pathways achieving the ‘universal and indivisible’ agenda of the 17 SDGs.
+Sources: [1] SR15_Chapter_5_LR.pdf p.32; [2] SR15_Chapter_5_LR.pdf p.32",True,1993.537100031972,1162,0.0002361,the existence of 1.5°C-compatible pathways,True
+750,1,61,generated,"9.1 GtCO2 yr–1 (median range 6.7–12.3 GtCO2 yr–1) from 2020–2050.
+Sources: [1] IPCC_AR6_WGIII_Chapter15.pdf p.27",True,2062.0201000128873,1424,0.0002844,9.1 GtCO2 yr–1,True
+750,1,62,generated,"37% (RCP2.6)
+Sources: [1] WG1AR5_TS_FINAL.pdf p.60; [3] WG1AR5_Chapter12_FINAL.pdf p.5",True,1960.2902999613434,1404,0.0002688,37% (RCP2.6),True
+750,1,63,generated,The provided excerpts do not contain the answer.,False,1533.3635000279173,1341,0.00025035,very likely to exceed that of reef growth by 2050,False
+750,1,64,generated,"47.9%
+Sources: [2] WGIIAR5-Chap9_FINAL.pdf p.6",True,1259.058700001333,1226,0.0002235,47.9%,True
+750,1,65,generated,"Rice production in India can decrease from 10 to 30% due to temperature increases of 1°C to 4°C.
+Sources: [1] IPCC_AR6_WGII_Chapter10.pdf p.4",True,1879.1743000037968,1301,0.00024615,from 10 to 30%,True
+750,1,66,generated,"11 GtC/yr
+Sources: [1] ipcc_wg3_ar5_chapter12.pdf p.20",False,1135.8177000074647,1296,0.0002238,11 GtC / yr,True
+750,1,67,generated,"0.5–1.5 GtCO2 y-1
+Sources: [1] SR15_Chapter_2_LR.pdf p.15",True,1629.496100009419,1259,0.00023744999999999997,0.5–1.5 GtCO2 y-1,True
+750,1,68,generated,"The projected minimum temperature rise for the bulk of the world's population in large urban agglomerations by mid-21st century under the RCP8.5 scenario is 2.5°C.
+Sources: [3] WGIIAR5-Chap8_FINAL.pdf p.20",False,1742.4534000456333,1117,0.00023234999999999998,minimum 2°C,False
+750,1,69,generated,The provided excerpts do not contain the answer.,False,1267.748499987647,1348,0.00023759999999999997,8.5 GtCO2-eq,False
+750,1,70,generated,"within approximately 200 years after the perturbation.
+Sources: [1] WG1AR5_TS_FINAL.pdf p.38; [3] WG1AR5_Chapter05_FINAL.pdf p.5",True,1493.04430000484,1129,0.00020895,approximately 200 years,True
+750,1,71,generated,"84% (2011 – 2040) under the SRES B1 scenario.
+Sources: [1] WGIIAR5-Chap10_FINAL.pdf p.24",True,1721.3367000222206,1301,0.00023595,84% (2011 – 2040),True
+750,1,72,generated,"32.5 million people were internally displaced in 2010 due to floods and droughts (38.3 million * 0.85).
+Sources: [1] WGIIAR5-Chap24_FINAL.pdf p.27",False,2188.8003000058234,1148,0.00024179999999999997,38.3 million people,True
+750,1,73,generated,The provided excerpts do not contain the answer.,False,1483.582100016065,1305,0.00022994999999999998,6.9 Gt,False
+750,1,74,generated,"Global total GHG emissions in 2010 reached around 49–50 GtCO2eq, surpassing 50 Gt CO2-eq according to different sources.
+Sources: [1] ipcc_wg3_ar5_chapter14.pdf p.11; [4] WGIIAR5-Chap1_FINAL.pdf p.23",False,2126.1324000079185,1471,0.00030765,49 – 50 GtCO2eq,True
+750,1,75,generated,"1°C to 4°C global mean temperature per century.
+Sources: [3] WGIIAR5-Chap23_FINAL.pdf p.4",True,2488.121600006707,1194,0.00021749999999999997,1°C to 4°C,True
+750,1,76,generated,"USD 1,076 to 1,350 billion per year.
+Sources: [1] ipcc_wg3_ar5_chapter7.pdf p.42",True,1689.8691999958828,1265,0.00022995,"USD 1,076 to 1,350 billion per year",True
+750,1,77,generated,"The change in GDP due to temperature-induced changes in energy demand ranges from –3% to 1.2%.
+Sources: [1] WGIIAR5-Chap10_FINAL.pdf p.14",True,1807.7978999936022,1202,0.0002241,–3% to 1.2%,True
+750,1,78,generated,"approximately 9% of projected global GDP in the 2070s
+Sources: [1] WGIIAR5-Chap5_FINAL.pdf p.23",True,1745.8507000119425,1303,0.00023925,approximately 9%,True
+750,1,79,generated,"The total population of all countries with very high vulnerability is projected to increase by approximately 102% by 2050.
+Sources: [1] IPCC_AR6_WGII_Chapter08.pdf p.48",False,1577.4559000274166,1212,0.00023579999999999999,approximately by 102%,True
+750,1,80,generated,"The rate of pH decrease is between –0.0013 and –0.0024 pHT units per year according to the WGI AR5 report.
+Sources: [1] WGIIAR5-Chap6_FINAL.pdf p.8; [2] WGIIAR5-Chap30_FINAL.pdf p.19",False,2062.597799987998,1489,0.00030015,–0.0013 and 0.0024 pH units yr–1,True
+750,1,81,generated,"By the end of the 21st century, the near-surface permafrost area is projected to decrease by 81% (RCP8.5).
+Sources: [1] WG1AR5_TS_FINAL.pdf p.60; [3] WG1AR5_Chapter12_FINAL.pdf p.5",False,2209.6954999724403,1340,0.0002556,by between 37% (RCP2.6) and 81% (RCP8.5),False
+750,1,82,generated,"0.1 GtCO2eq/yr
+Sources: [1] ipcc_wg3_ar5_chapter11.pdf p.18",False,1952.026799961459,1426,0.0002631,0.1 GtCO2eq / yr,True
+750,1,83,generated,"The oceanic inventory of anthropogenic carbon in 2010 is estimated to be 155 PgC with an uncertainty of ±20%.
+Sources: [1] WG1AR5_Chapter03_FINAL.pdf p.5; [2] WG1AR5_Chapter03_FINAL.pdf p.38; [3] WG1AR5_Chapter03_FINAL.pdf p.46",True,1762.9874999984168,1290,0.0002445,155 PgC,True
+750,1,84,generated,The provided excerpts do not contain the answer.,False,1364.0323999570683,1393,0.00024074999999999997,–10 ± 160 years,False
+750,1,85,generated,"about 40 to 70 ppm
+Sources: [1] WG1AR5_Chapter06_FINAL.pdf p.84",True,1596.4237000443973,1313,0.00023955,40 to 70 ppm,True
+750,1,86,generated,"It is very likely that the number of cold days and nights has decreased globally according to the IPCC AR6 report.
+Sources: [1] WG1AR5_SPM_FINAL.pdf p.3; [2] IPCC_AR6_WGI_Chapter_11.pdf p.61; [4] IPCC_AR6_WGII_TechnicalSummary.pdf p.7",False,1789.7451000171714,1240,0.0002364,very likely (90-100%),False
+750,1,87,generated,"over USD 3.54 trillion in 2018
+Sources: [1] IPCC_AR6_WGIII_Chapter07.pdf p.81",False,1408.9803000097163,1245,0.00022035,over USD3.54 trillion in 2018,True
+750,1,88,generated,"Close to 1.7 billion people face multidimensional poverty according to the 2010 UNDP Multidimensional Poverty Index.
+Sources: [1] WGIIAR5-Chap13_FINAL.pdf p.9",True,1571.4466000208631,1180,0.0002208,1.7 billion,True
+750,1,89,generated,"Global mean surface temperature (GMST) increased by 0.99 [0.84 to 1.10] °C from 1850–1900 to 2001–2020.
+Sources: [3] IPCC_AR6_WGI_TS.pdf p.27",False,2292.940399958752,1411,0.00027525,0.99 [0.84-1.10] °C,True
+750,1,90,generated,The provided excerpts do not contain the answer.,False,2626.77839997923,1241,0.00022275,2.5ºC (range: 1.5°C to 5.0°C),False
+750,1,91,generated,"12 GtCO2-eq
+Sources: [1] IPCC_AR6_WGIII_Chapter09.pdf p.11",True,1195.9288999787532,1208,0.000216,12 GtCO2-eq,True
+750,1,92,generated,"Socio-cultural factors can contribute between 10% and 40% to aviation GHG emissions reduction by 2050.
+Sources: [2] IPCC_AR6_WGIII_Chapter05.pdf p.29",True,1572.5572999799624,1186,0.0002205,between 10% and 40%,True
+750,1,93,generated,"USD 44 billion
+Sources: [1] IPCC_AR6_WGII_Chapter18.pdf p.65",True,1184.779500006698,1206,0.00020729999999999997,USD 44 billion,True
+750,1,94,generated,The provided excerpts do not contain the answer.,False,1523.7712999805808,1269,0.00022334999999999998,as soon as 2020,False
+750,1,95,generated,"72 to 187 million people would be displaced due to land loss by 2100 under GMSLRs of 0.5 to 2.0 m.
+Sources: [1] WGIIAR5-Chap5_FINAL.pdf p.22; [2] WGIIAR5-Chap12_FINAL.pdf p.16",True,2107.6880000182427,1258,0.0002607,72 to 187 million people,True
+750,1,96,generated,The provided excerpts do not contain the answer.,False,1378.3066000323743,1131,0.00020385,>2 million,False
+750,1,97,generated,"Approximately 470 Gt of CO2 emissions.
+Sources: [1] ipcc_wg3_ar5_chapter12.pdf p.29; [2] ipcc_wg3_ar5_chapter12.pdf p.5",True,1589.535299979616,1306,0.0002409,approximately 470 Gt of CO2 emissions,True
+750,1,98,generated,"2.3 trillion USD2015 yr–1 over 2023–2052 for pathways limiting temperature to 1.5°C (>50%) with no or limited overshoot.
+Sources: [1] IPCC_AR6_WGIII_TechnicalSummary.pdf p.39; [2] IPCC_AR6_WGIII_Chapter03.pdf p.6",False,1978.1865000259131,1313,0.00026475,2.3 trillion USD2015 yr –1,True
+750,1,99,generated,"USD474 billion yr–1 by 2030.
+Sources: [1] IPCC_AR6_WGIII_Chapter14.pdf p.21",True,1531.7756999866106,1144,0.00021779999999999998,USD474 billion yr–1,True
+750,1,100,generated,"–10 to +90 mm
+Sources: [1] WG1AR5_Chapter13_FINAL.pdf p.43",True,1635.0315000163391,1368,0.0002472,–10 to +90 mm,True
+750,1,101,generated,"The range of recent estimates for the global cost of adaptation by 2030 is between about USD 80 and 300 billion per year.
+Sources: [1] IPCC_AR6_WGII_Chapter17.pdf p.79",True,2688.248599995859,1158,0.0002601,about USD 80 and 300 billion per year,True
+750,1,102,generated,"+2°C or 1.5°C above preindustrial levels.
+Sources: [1] WGIIAR5-Chap20_FINAL.pdf p.7; [2] ipcc_wg3_ar5_chapter13.pdf p.48",True,1491.5699000121094,1160,0.0002172,+2°C or 1.5°C,True
+750,1,103,generated,"~24% of species assessed in biodiversity hotspots are at very high extinction risk due to climate change.
+Sources: [1] IPCC_AR6_WGII_CCP1.pdf p.3; [2] IPCC_AR6_WGII_CCP1.pdf p.10",True,1976.2607999728061,1214,0.0002469,~24%,True
+750,1,104,generated,"The estimated warming due to SLCFs in 2100 relative to 2019 is 0.4°C–0.9°C for SSP3-7.0 and SSP5-8.5, 0.2°C–0.5°C for SSP2-4.5, and 0.0°C–0.3°C for SSP1-1.9 and SSP1-2.6.
+Sources: [1] IPCC_AR6_WGI_Chapter_06.pdf p.15; [2] IPCC_AR6_WGI_TS.pdf p.71; [4] IPCC_AR6_WGI_Chapter_06.pdf p.15",True,3431.726199982222,1371,0.00035025,0.4°C–0.9°C,True
+750,1,105,generated,"The productivity of coral reef fisheries in Pacific Island countries is projected to decrease by at least 20% by 2050.
+Sources: [1] WGIIAR5-Chap30_FINAL.pdf p.49; [5] WGIIAR5-Chap5_FINAL.pdf p.24",True,1504.127399995923,1180,0.0002262,20% by 2050,True
+750,1,106,generated,"8 (2–15) years
+Sources: [1] IPCC_AR6_WGIII_Chapter02.pdf p.60; [2] IPCC_AR6_WGIII_Chapter02.pdf p.17",True,1646.9038000213914,1297,0.00023534999999999997,8 (2–15),True
+750,1,107,generated,"The estimated implementation gap in 2030 is around 4 GtCO2-eq for unconditional NDCs and 7 GtCO2-eq for conditional NDCs.
+Sources: [2] IPCC_AR6_WGIII_Chapter04.pdf p.17; [3] IPCC_AR6_WGIII_TechnicalSummary.pdf p.24; [4] IPCC_AR6_WGIII_Chapter04.pdf p.14",False,2520.314200024586,1254,0.00026849999999999997,around 4 and 7 GtCO2-eq,True
+750,1,108,generated,The provided excerpts do not contain the answer.,False,2093.34509994369,1169,0.00023294999999999997,about 1.5 times to twice,False
+750,1,109,generated,"USD140 to 300 billion yr–1.
+Sources: [1] IPCC_AR6_WGIII_Chapter15.pdf p.9",False,1660.9686000156216,1262,0.0002385,USD140 and 300 billion yr–1,True
+750,1,110,generated,"67% for RCP8.5 in February during the period 2081–2100 compared to 1986–2005.
+Sources: [2] WG1AR5_Chapter12_FINAL.pdf p.64; [3] WG1AR5_TS_FINAL.pdf p.60; [4] WG1AR5_Chapter12_FINAL.pdf p.4",True,1784.6838000114076,1344,0.00026639999999999997,67% for RCP8.5,True
+750,1,111,generated,The provided excerpts do not contain the answer.,False,1296.3577999616973,1169,0.00020414999999999997,USD0.7 billion yr –1,False
+750,1,112,generated,The provided excerpts do not contain the answer.,False,2027.8066999744624,1244,0.0002532,–0.9 W m–2,False
+750,1,113,generated,"reductions of farmers’ incomes by up to 25% under RCP8.5.
+Sources: [1] IPCC_AR6_WGII_Chapter16.pdf p.37",True,1304.1685000061989,1322,0.0002343,by up to 25%,True
+750,1,114,generated,"50%
+Sources: [1] ipcc_wg3_ar5_chapter13.pdf p.49",False,1162.5465999823064,1241,0.00021855,50 % in 2050,False
+750,1,115,generated,The provided excerpts do not contain the answer.,False,1198.7869999720715,1242,0.0002229,2ºC to 6ºC,False
+750,1,116,generated,"Consumption subsidies represent approximately 70% of the total fossil fuel subsidies.
+Sources: [1] IPCC_AR6_WGIII_Chapter13.pdf p.33",True,1120.1830000500195,1152,0.000201,approximately 70%,True
+750,1,117,generated,"It is very likely that sea level will rise in more than about 95% of the ocean area by the end of the 21st century.
+Sources: [1] WGIIAR5-Chap21_FINAL.pdf p.5; [2] WG1AR5_Chapter13_FINAL.pdf p.4; [3] WG1AR5_Chapter13_FINAL.pdf p.4",True,2526.7505000228994,1172,0.0002316,more than about 95%,True
+750,1,118,generated,"The estimated increase in energy inventory from 1971 to 2010 is 274 [196 to 351] ZJ.
+Sources: [1] WG1AR5_Chapter03_FINAL.pdf p.11; [2] WG1AR5_TS_FINAL.pdf p.7",False,1610.212900035549,1288,0.0002466,274 [196 to 351] × 1021 J,False
+750,1,119,generated,"Atmospheric O2 levels have been observed to decrease steadily over the last 20 years.
+Sources: [1] WG1AR5_Chapter06_FINAL.pdf p.16",True,1741.714800009504,1245,0.00022874999999999998,decrease steadily over the last 20 years,True
