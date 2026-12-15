@@ -1,0 +1,13 @@
+set,step,retrieval_hit,answer_rate,d_answer,lo,hi
+hand,Baseline,0.45,0.4,,,
+hand,+ hybrid,0.6,0.5,0.1,0.0,0.25
+hand,+ re-rank (final retriever),0.8,0.575,0.075,-0.1,0.25
+hand,+ structured answer,0.8,0.75,0.175,0.0,0.375
+hand,+ PROMPT_V2 instead,0.8,0.725,-0.025,-0.175,0.15
+hand,TOTAL baseline -> final (short prompt),0.8,0.75,0.35,0.175,0.55
+generated,Baseline,0.49,0.27,,,
+generated,+ hybrid,0.77,0.4,0.13,0.055,0.21
+generated,+ re-rank (final retriever),0.85,0.47,0.07,0.01,0.135
+generated,+ structured answer,0.85,0.55,0.08,-0.015,0.175
+generated,+ PROMPT_V2 instead,0.85,0.455,-0.095,-0.17,-0.02
+generated,TOTAL baseline -> final (short prompt),0.85,0.55,0.28,0.18,0.38

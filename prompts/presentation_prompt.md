@@ -9,7 +9,7 @@ Use this prompt to build or rebuild the deck. It is self-contained. Run `prompts
 Build a PowerPoint deck (`presentation/RAG_Rafael_Oz.pptx`) that tells a two-person course team's story: what we changed in a RAG system over IPCC climate reports, why, and what each change was worth compared with the original pipeline.
 
 - **Audience:** the GenAI course lecturer and classmates. They know what RAG is. Explain BM25, reciprocal rank fusion, and cross-encoder in a short clause the first time they appear.
-- **Length:** 12 slides, for 15 to 20 minutes. Leave questions for the end.
+- **Length:** 14 slides, for 15 to 20 minutes. Leave questions for the end.
 - **Presenters:** Rafael presents retrieval, Oz presents answer generation. Put both names on the title slide and tag each section with its presenter.
 - **Tone:** direct and honest. Show what did not help as a finding, not as an apology.
 
@@ -22,6 +22,7 @@ Read every number from these files. Never type a number from memory, and never r
 - `analysis/ablation_summary.csv`: all 15 retriever and prompt combinations, cost and speed.
 - `analysis/strict_vs_loose.csv`: the strict against loose metric table.
 - `analysis/flips.csv`: which questions each step fixed or broke.
+- `analysis/generated/path.csv` and `summary.csv`: the rerun on 100 generated questions, including the lighter retriever (R5). `analysis/generated_questions.csv` holds the questions.
 - `analysis/chart_*.png`: reference renderings of the charts (rebuild charts natively, see below).
 
 If `findings.md` and the CSVs disagree, the CSVs win; report the disagreement to the user.
@@ -55,9 +56,11 @@ One message per slide. Titles are short, sentence case, and end with no period.
 6. **"Oz: make the answer checkable".** Four cards for the `CitedAnswer` fields (`reasoning`, `found`, `answer`, `citations`) with one line each. A before and after example for "By how much did global mean sea level rise between 1901 and 2018?", using the real strings from `ablation_raw.csv`: free text "…increased by 0.20 meters (20 centimeters)… range of 0.15 to 0.25 meters" (counted wrong by the exact check); structured "…rose by 0.20 [0.15 to 0.25] m…" with its sources (counted right). Note: the field descriptions are sent to the model as the schema.
 7. **"Answers rose from 40% to 73%".** Native clustered bar chart over the five path steps, two series (right chunk retrieved, exact answer), data labels. Side list of the exact-answer change per step with its owner: hybrid +10 and re-rank +3 (Rafael), structured answer +18 and `PROMPT_V2` +2 (Oz). Mark the steps whose interval includes 0.
 8. **"Better retrieval unlocks better prompts".** The 5 × 3 table of exact answer rate, cells shaded by value, final row marked. Takeaway: the structured answer adds +18 on the final retriever, +15 on BM25, +12 on dense + re-rank, and about 0 to +2 on the weak retrievers.
-9. **"What did not help".** Three cards, each a finding: BM25 alone 65% against the merge 60%; `PROMPT_V2` +2 points with an interval spanning 0 and about 16% more cost; the structured answer on a numbers-only check 73% against 75%, so most of its gain is wording and sourcing.
+9. **"What did not help".** Three cards, each a finding: BM25 alone 65% against the merge 60%; `PROMPT_V2` +2 points with an interval spanning 0, about 16% more cost, and 10 points lower on the 100 generated questions; the structured answer on a numbers-only check 73% against 75%, so most of its gain is wording and sourcing.
+9b. **"Holds on 100 generated questions".** Same chart and delta list as slide 7, from `analysis/generated/path.csv`: retrieval 49% to 85%, exact answer 27% to 55%, whole change +28 points (+18 to +38). Flag the structured answer's interval touching 0 and `PROMPT_V2` as worse (-10). Footnote: questions are LLM-written from random passages, 2 runs each, and favour BM25.
 10. **"The price of the gain".** Baseline against final for retrieval time, generation time, input tokens, and cost per 100 queries, with the change. Note that the re-ranker runs on CPU here and that the cost uses assumed list prices.
-11. **"Limits and next steps" (dark).** Left: the limits from the honesty rules, in short lines. Right: the ceiling (16 of 20 questions are findable; 4 are not found by any retriever, name them), and next steps (weight BM25 higher in the merge, try other chunk sizes or query rewriting for the 4 misses, add more questions and hand-grade).
+10b. **"Same quality in half the time" (Rafael).** The lighter retriever (BM25 weight 0.7, dense 0.3, re-rank only the top 8 instead of about 40) against the current final, on both question sets: retrieval hit, exact answer, retrieval time. Say the answers are equal within noise and that the headline figures in the deck use the earlier retriever.
+11. **"Limits and next steps" (dark).** Left: the limits from the honesty rules, in short lines (including that the generated questions favour BM25). Right: the ceiling (16 of 20 hand-written questions are findable; 4 are not found by any retriever, name them), and next steps (ship the lighter retriever, try other chunk sizes or query rewriting for the 4 misses, add more questions and hand-grade).
 
 Add speaker notes to every slide: two to four sentences, who speaks, and the one number to say aloud.
 
@@ -94,4 +97,4 @@ Checks before handing back:
 
 ## Definition of done
 
-The deck exists at `presentation/RAG_Rafael_Oz.pptx`, all 12 slides pass the checks above, and the reply to the user lists the slide titles, anything in the analysis you could not show honestly in the space available, and the one thing you would change with more time.
+The deck exists at `presentation/RAG_Rafael_Oz.pptx`, all 14 slides pass the checks above, and the reply to the user lists the slide titles, anything in the analysis you could not show honestly in the space available, and the one thing you would change with more time.

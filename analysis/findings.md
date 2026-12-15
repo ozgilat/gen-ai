@@ -1,6 +1,8 @@
 # What each change bought us: findings
 
-Source: `Analysis_Ablation.ipynb`. All numbers come from that run (20 questions, `gpt-4o-mini` at temperature 0, 3 runs per combination, 900 generation calls). Raw data: `ablation_raw.csv`. Per-combination table: `ablation_summary.csv`.
+Source: `Analysis_Ablation.ipynb`. All numbers below come from that run (20 hand-written questions, `gpt-4o-mini` at temperature 0, 3 runs per combination, 900 generation calls) unless a section says otherwise. Raw data: `ablation_raw.csv`. Per-combination table: `ablation_summary.csv`.
+
+A second run on 100 LLM-generated questions checks whether the conclusions hold; see "Robustness check" below. Its data is in `analysis/generated/`, made by `generate_questions.py` and `ablation_generated.py`.
 
 ## Setup
 
@@ -57,6 +59,47 @@ The intervals come from resampling the 20 questions. Only the baseline-to-final 
 - It is worse than the short prompt on all four other retrievers (R0, R1, R2, R4). Under the looser metric it is the best on the final retriever (80%).
 - It costs more: 2.1 s per generation against 1.7 s, and about 16% more cost per query.
 - Our read: the schema's field descriptions already carry most of the instructions, so writing them again in the prompt adds little.
+- On the 100 generated questions it was worse, not just equal: 9 points below the short prompt, with an interval that excludes zero (see below). We would not ship it.
+
+## Robustness check: 100 generated questions
+
+Twenty questions are few, so we generated 100 more (`generate_questions.py`). For each, the LLM saw one chunk from a randomly chosen report, wrote a question and copied a short numeric answer phrase from the chunk. We kept a question only if the phrase is verbatim in the chunk, contains a digit, is not generic (in at most 12 chunks of the corpus) and a second LLM call confirmed the chunk supports it. We did not read all 100 by hand; in a sample of 18, a few phrases were weak ("80–50%", "decrease steadily over the last 20 years").
+
+Rerun with the same pipeline (`ablation_generated.py`, 2 repeats instead of 3, so the hand-written numbers differ by a few points from the table above).
+
+| Step | Right chunk retrieved | Exact answer | Change in exact answer (95% interval) |
+|---|---|---|---|
+| Baseline | 49% | 27% | |
+| + BM25 hybrid search | 77% | 40% | +13 points (+6 to +21) |
+| + cross-encoder re-rank | 85% | 47% | +7 points (+1 to +14) |
+| + structured answer | 85% | 55% | +8 points (-2 to +18) |
+| + `PROMPT_V2` instead of the short prompt | 85% | 46% | **-10 points (-17 to -2)** |
+| **Baseline to final** | | | **+28 points (+18 to +38)** |
+
+On the 20 hand-written questions the same rerun gives 45% to 80% retrieved and 40% to 75% exact.
+
+What holds:
+- The ordering and the size of the total gain. The interval for the gain is narrower and clearly above zero on both sets.
+- Re-ranking needs the BM25 candidates: dense candidates alone reach 68% retrieved, the hybrid pool 85%.
+- BM25 alone (80%) still matches or beats the equal-weight merge (77%).
+- The structured answer's gain is positive but its interval still touches zero.
+
+What the larger set changes:
+- Hybrid search and re-ranking each show a clear gain, which 20 questions could not show.
+- `PROMPT_V2` is worse than the short prompt (46% against 55%).
+- The wording caveat is stronger. On the generated set the loose check (all numbers present) gives the final retriever 83% with free text, 78% with the structured short prompt and 74% with `PROMPT_V2`. The strict check says 47%, 55% and 46%. The structured answer wins on quoting the source's exact format, not on getting the number right.
+- The generated questions favour keyword search, because the question is written from one chunk and reuses its words. BM25 alone rises from 65% to 80% retrieved. Treat the generated set as a robustness check, not as a replacement.
+
+**A cheaper final retriever (R5).** Merge BM25 and dense candidates with BM25 weighted 0.7 and dense 0.3 (reciprocal rank fusion), then re-rank only the top 8 instead of about 40:
+
+| | Right chunk retrieved | Exact answer (structured) | Retrieval time (CPU) |
+|---|---|---|---|
+| Hand-written: R3 (current final) | 80% | 75% | 1,403 ms |
+| Hand-written: R5 | 80% | 73% | 567 ms |
+| Generated: R3 (current final) | 85% | 55% | 1,783 ms |
+| Generated: R5 | 82% | 56% | 868 ms |
+
+R5 keeps the quality of R3 within noise at roughly half the retrieval time. An earlier retrieval-only sweep over BM25 weights (not included in the repository) showed the same: a higher BM25 weight helps the merge on its own, and the re-ranker then makes the exact weight matter little. We recommend R5 as the retriever to ship; the main notebook and the headline figures still use R3.
 
 ## Where we stop
 
@@ -66,7 +109,7 @@ The intervals come from resampling the 20 questions. Only the baseline-to-final 
 
 ## Limits to state on the slides
 
-- 20 questions: one question is 5 points. Intervals are wide.
+- 20 hand-written questions: one question is 5 points, and intervals are wide. The 100 generated questions narrow them but favour BM25 and have some weak ground-truth phrases.
 - The ground truth is a verbatim phrase, so the metric rewards quoting over paraphrasing. We did not hand-grade answers.
 - The loose check can credit an answer that contains the right numbers in the wrong context. It scores 53% for the baseline free-text answer even though only 45% of baseline questions retrieve the right chunk.
 - Temperature 0 was used here. The earlier runs in the main notebook used 0.2, so their numbers (55% to 75%) differ slightly.
@@ -81,4 +124,6 @@ The intervals come from resampling the 20 questions. Only the baseline-to-final 
 5. Interaction between the two changes: `chart_heatmap.png` (structured answers help most when retrieval is good).
 6. The cost: time and money per query.
 7. What did not help: `PROMPT_V2`, the equal-weight merge on its own.
-8. Limits and next steps.
+8. Robustness check on 100 generated questions.
+9. A cheaper retriever (BM25 weight 0.7, re-rank the top 8).
+10. Limits and next steps.

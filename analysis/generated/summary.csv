@@ -1,0 +1,27 @@
+set,n,retriever,prompt,hit_rate,mrr,retrieval_ms,answer_rate,answer_loose,cost_per_100,gen_ms
+hand,20,R0 dense top-4 (baseline),G0 free text,0.45,0.338,22.114,0.4,0.525,0.021,1570.41
+hand,20,R0 dense top-4 (baseline),"G1 structured, short prompt",0.45,0.338,22.114,0.45,0.5,0.026,1747.238
+hand,20,R1 BM25 only,G0 free text,0.65,0.475,350.435,0.55,0.7,0.02,1210.177
+hand,20,R1 BM25 only,"G1 structured, short prompt",0.65,0.475,350.435,0.7,0.75,0.026,1991.265
+hand,20,R2 hybrid (BM25+dense),G0 free text,0.6,0.471,397.724,0.5,0.65,0.02,1267.901
+hand,20,R2 hybrid (BM25+dense),"G1 structured, short prompt",0.6,0.471,397.724,0.5,0.55,0.026,1817.876
+hand,20,R3 hybrid + cross-encoder (final),G0 free text,0.8,0.6,1403.498,0.575,0.75,0.02,1241.093
+hand,20,R3 hybrid + cross-encoder (final),"G1 structured, short prompt",0.8,0.6,1403.498,0.75,0.775,0.026,1917.082
+hand,20,R4 dense-20 + cross-encoder,G0 free text,0.65,0.538,590.674,0.55,0.75,0.021,1304.22
+hand,20,R4 dense-20 + cross-encoder,"G1 structured, short prompt",0.65,0.538,590.674,0.675,0.775,0.026,1762.889
+hand,20,"R5 BM25-weighted 0.7, re-rank top 8",G0 free text,0.8,0.646,566.666,0.525,0.8,0.021,1252.935
+hand,20,"R5 BM25-weighted 0.7, re-rank top 8","G1 structured, short prompt",0.8,0.646,566.666,0.725,0.825,0.026,1736.808
+hand,20,R3 hybrid + cross-encoder (final),"G2 structured, PROMPT_V2",0.8,0.6,1403.498,0.725,0.8,0.031,2504.342
+generated,100,R0 dense top-4 (baseline),G0 free text,0.49,0.374,21.618,0.27,0.5,0.019,1374.814
+generated,100,R0 dense top-4 (baseline),"G1 structured, short prompt",0.49,0.374,21.618,0.335,0.5,0.024,1780.374
+generated,100,R1 BM25 only,G0 free text,0.8,0.728,446.077,0.435,0.755,0.019,1262.433
+generated,100,R1 BM25 only,"G1 structured, short prompt",0.8,0.728,446.077,0.515,0.73,0.024,1737.171
+generated,100,R2 hybrid (BM25+dense),G0 free text,0.77,0.66,493.766,0.4,0.745,0.019,1267.464
+generated,100,R2 hybrid (BM25+dense),"G1 structured, short prompt",0.77,0.66,493.766,0.465,0.695,0.024,1868.514
+generated,100,R3 hybrid + cross-encoder (final),G0 free text,0.85,0.739,1782.975,0.47,0.83,0.02,1252.513
+generated,100,R3 hybrid + cross-encoder (final),"G1 structured, short prompt",0.85,0.739,1782.975,0.55,0.775,0.025,1780.51
+generated,100,R4 dense-20 + cross-encoder,G0 free text,0.68,0.597,596.629,0.37,0.7,0.019,1224.562
+generated,100,R4 dense-20 + cross-encoder,"G1 structured, short prompt",0.68,0.597,596.629,0.425,0.625,0.025,1635.584
+generated,100,"R5 BM25-weighted 0.7, re-rank top 8",G0 free text,0.82,0.741,868.31,0.435,0.76,0.019,1210.26
+generated,100,"R5 BM25-weighted 0.7, re-rank top 8","G1 structured, short prompt",0.82,0.741,868.31,0.56,0.76,0.024,1670.876
+generated,100,R3 hybrid + cross-encoder (final),"G2 structured, PROMPT_V2",0.85,0.739,1782.975,0.455,0.74,0.028,2199.694

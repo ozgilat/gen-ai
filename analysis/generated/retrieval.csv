@@ -1,0 +1,721 @@
+set,retriever,qi,hit,rank,rr,retrieval_ms
+hand,R0 dense top-4 (baseline),0,True,1.0,1.0,21.565600007306784
+hand,R0 dense top-4 (baseline),1,False,,0.0,20.955000014510006
+hand,R0 dense top-4 (baseline),2,False,,0.0,23.480200034100562
+hand,R0 dense top-4 (baseline),3,True,2.0,0.5,21.13790001021698
+hand,R0 dense top-4 (baseline),4,False,,0.0,22.453999961726367
+hand,R0 dense top-4 (baseline),5,False,,0.0,20.636400033254176
+hand,R0 dense top-4 (baseline),6,True,1.0,1.0,23.414600000251085
+hand,R0 dense top-4 (baseline),7,False,,0.0,22.123800008557737
+hand,R0 dense top-4 (baseline),8,True,1.0,1.0,22.830700036138296
+hand,R0 dense top-4 (baseline),9,True,1.0,1.0,21.77659998415038
+hand,R0 dense top-4 (baseline),10,False,,0.0,22.66539999982342
+hand,R0 dense top-4 (baseline),11,False,,0.0,23.285300005227327
+hand,R0 dense top-4 (baseline),12,True,4.0,0.25,22.04609999898821
+hand,R0 dense top-4 (baseline),13,True,2.0,0.5,22.331200016196817
+hand,R0 dense top-4 (baseline),14,True,1.0,1.0,21.675299969501793
+hand,R0 dense top-4 (baseline),15,False,,0.0,21.305100002791733
+hand,R0 dense top-4 (baseline),16,True,2.0,0.5,20.274700014851987
+hand,R0 dense top-4 (baseline),17,False,,0.0,22.014399990439415
+hand,R0 dense top-4 (baseline),18,False,,0.0,22.77199999662116
+hand,R0 dense top-4 (baseline),19,False,,0.0,23.52639997843653
+generated,R0 dense top-4 (baseline),20,True,1.0,1.0,23.158599971793592
+generated,R0 dense top-4 (baseline),21,False,,0.0,25.209899991750717
+generated,R0 dense top-4 (baseline),22,False,,0.0,21.406899963039905
+generated,R0 dense top-4 (baseline),23,True,4.0,0.25,23.159399977885187
+generated,R0 dense top-4 (baseline),24,False,,0.0,22.651700011920184
+generated,R0 dense top-4 (baseline),25,True,1.0,1.0,21.881600026972592
+generated,R0 dense top-4 (baseline),26,True,1.0,1.0,24.332000000867993
+generated,R0 dense top-4 (baseline),27,False,,0.0,22.417100029997528
+generated,R0 dense top-4 (baseline),28,True,1.0,1.0,21.409599983599037
+generated,R0 dense top-4 (baseline),29,True,1.0,1.0,21.714900038205087
+generated,R0 dense top-4 (baseline),30,True,1.0,1.0,21.767399972304702
+generated,R0 dense top-4 (baseline),31,True,2.0,0.5,21.977299998980016
+generated,R0 dense top-4 (baseline),32,True,3.0,0.3333333333333333,20.677799999248236
+generated,R0 dense top-4 (baseline),33,True,4.0,0.25,22.044100041966885
+generated,R0 dense top-4 (baseline),34,False,,0.0,20.86990000680089
+generated,R0 dense top-4 (baseline),35,False,,0.0,20.831900008488446
+generated,R0 dense top-4 (baseline),36,True,1.0,1.0,21.37049997691065
+generated,R0 dense top-4 (baseline),37,False,,0.0,21.29649999551475
+generated,R0 dense top-4 (baseline),38,False,,0.0,21.744700032286346
+generated,R0 dense top-4 (baseline),39,True,1.0,1.0,20.196700002998114
+generated,R0 dense top-4 (baseline),40,True,1.0,1.0,22.4640000378713
+generated,R0 dense top-4 (baseline),41,True,2.0,0.5,23.092100047506392
+generated,R0 dense top-4 (baseline),42,False,,0.0,21.340099978260696
+generated,R0 dense top-4 (baseline),43,True,1.0,1.0,20.5143999774009
+generated,R0 dense top-4 (baseline),44,True,4.0,0.25,23.299099993892014
+generated,R0 dense top-4 (baseline),45,True,2.0,0.5,21.007400006055832
+generated,R0 dense top-4 (baseline),46,False,,0.0,24.897700001019984
+generated,R0 dense top-4 (baseline),47,False,,0.0,22.518499987199903
+generated,R0 dense top-4 (baseline),48,True,4.0,0.25,21.331600029952824
+generated,R0 dense top-4 (baseline),49,True,1.0,1.0,21.787700010463595
+generated,R0 dense top-4 (baseline),50,False,,0.0,20.549100008793175
+generated,R0 dense top-4 (baseline),51,True,2.0,0.5,22.399200010113418
+generated,R0 dense top-4 (baseline),52,False,,0.0,23.676600016187876
+generated,R0 dense top-4 (baseline),53,False,,0.0,20.968600001651794
+generated,R0 dense top-4 (baseline),54,True,1.0,1.0,21.445700025651604
+generated,R0 dense top-4 (baseline),55,False,,0.0,21.937499986961484
+generated,R0 dense top-4 (baseline),56,True,1.0,1.0,21.808599994983524
+generated,R0 dense top-4 (baseline),57,False,,0.0,22.02570001827553
+generated,R0 dense top-4 (baseline),58,False,,0.0,21.230199956335127
+generated,R0 dense top-4 (baseline),59,False,,0.0,21.196299989242107
+generated,R0 dense top-4 (baseline),60,False,,0.0,20.371800055727363
+generated,R0 dense top-4 (baseline),61,False,,0.0,21.136299998033792
+generated,R0 dense top-4 (baseline),62,True,1.0,1.0,22.22580002853647
+generated,R0 dense top-4 (baseline),63,False,,0.0,24.128600023686886
+generated,R0 dense top-4 (baseline),64,True,1.0,1.0,23.269600002095103
+generated,R0 dense top-4 (baseline),65,False,,0.0,24.411299964413047
+generated,R0 dense top-4 (baseline),66,False,,0.0,20.9869000245817
+generated,R0 dense top-4 (baseline),67,False,,0.0,25.457799958530813
+generated,R0 dense top-4 (baseline),68,True,1.0,1.0,23.223299998790026
+generated,R0 dense top-4 (baseline),69,False,,0.0,21.414300019387156
+generated,R0 dense top-4 (baseline),70,True,1.0,1.0,22.20910001778975
+generated,R0 dense top-4 (baseline),71,False,,0.0,21.504400006961077
+generated,R0 dense top-4 (baseline),72,False,,0.0,20.33960004337132
+generated,R0 dense top-4 (baseline),73,False,,0.0,20.089600002393126
+generated,R0 dense top-4 (baseline),74,False,,0.0,20.533999952021986
+generated,R0 dense top-4 (baseline),75,False,,0.0,20.85520001128316
+generated,R0 dense top-4 (baseline),76,False,,0.0,19.908900023438036
+generated,R0 dense top-4 (baseline),77,False,,0.0,21.251099999062717
+generated,R0 dense top-4 (baseline),78,True,2.0,0.5,21.300499967765063
+generated,R0 dense top-4 (baseline),79,True,1.0,1.0,21.838199987541884
+generated,R0 dense top-4 (baseline),80,True,2.0,0.5,22.396899992600083
+generated,R0 dense top-4 (baseline),81,False,,0.0,21.76609996240586
+generated,R0 dense top-4 (baseline),82,True,2.0,0.5,20.862000004854053
+generated,R0 dense top-4 (baseline),83,True,3.0,0.3333333333333333,20.170999981928617
+generated,R0 dense top-4 (baseline),84,False,,0.0,20.82850004080683
+generated,R0 dense top-4 (baseline),85,False,,0.0,21.487199992407113
+generated,R0 dense top-4 (baseline),86,False,,0.0,20.684299990534782
+generated,R0 dense top-4 (baseline),87,False,,0.0,20.431899989489466
+generated,R0 dense top-4 (baseline),88,True,1.0,1.0,21.100400015711784
+generated,R0 dense top-4 (baseline),89,False,,0.0,20.126699993852526
+generated,R0 dense top-4 (baseline),90,False,,0.0,22.293100017122924
+generated,R0 dense top-4 (baseline),91,True,2.0,0.5,20.33629996003583
+generated,R0 dense top-4 (baseline),92,False,,0.0,21.313200006261468
+generated,R0 dense top-4 (baseline),93,True,1.0,1.0,19.84920003451407
+generated,R0 dense top-4 (baseline),94,False,,0.0,20.609900006093085
+generated,R0 dense top-4 (baseline),95,True,1.0,1.0,22.471200034487993
+generated,R0 dense top-4 (baseline),96,False,,0.0,21.064599975943565
+generated,R0 dense top-4 (baseline),97,True,1.0,1.0,21.35890000499785
+generated,R0 dense top-4 (baseline),98,False,,0.0,22.462400025688112
+generated,R0 dense top-4 (baseline),99,True,3.0,0.3333333333333333,23.02389999385923
+generated,R0 dense top-4 (baseline),100,True,1.0,1.0,22.405499999877065
+generated,R0 dense top-4 (baseline),101,True,3.0,0.3333333333333333,20.52169997477904
+generated,R0 dense top-4 (baseline),102,False,,0.0,20.410099998116493
+generated,R0 dense top-4 (baseline),103,True,4.0,0.25,20.78090002760291
+generated,R0 dense top-4 (baseline),104,True,1.0,1.0,20.491399976890534
+generated,R0 dense top-4 (baseline),105,True,1.0,1.0,19.937000004574656
+generated,R0 dense top-4 (baseline),106,True,1.0,1.0,22.171699965838343
+generated,R0 dense top-4 (baseline),107,True,1.0,1.0,21.773199958261102
+generated,R0 dense top-4 (baseline),108,True,1.0,1.0,21.285099966917187
+generated,R0 dense top-4 (baseline),109,False,,0.0,20.453199977055192
+generated,R0 dense top-4 (baseline),110,True,1.0,1.0,22.386100026778877
+generated,R0 dense top-4 (baseline),111,True,2.0,0.5,21.144400001503527
+generated,R0 dense top-4 (baseline),112,False,,0.0,22.32769998954609
+generated,R0 dense top-4 (baseline),113,False,,0.0,20.85219998843968
+generated,R0 dense top-4 (baseline),114,False,,0.0,21.168600011151284
+generated,R0 dense top-4 (baseline),115,False,,0.0,20.962900016456842
+generated,R0 dense top-4 (baseline),116,True,1.0,1.0,20.6017000018619
+generated,R0 dense top-4 (baseline),117,True,3.0,0.3333333333333333,20.76179999858141
+generated,R0 dense top-4 (baseline),118,False,,0.0,19.73230001749471
+generated,R0 dense top-4 (baseline),119,False,,0.0,20.96459997119382
+hand,R1 BM25 only,0,True,1.0,1.0,408.06659997906536
+hand,R1 BM25 only,1,True,3.0,0.3333333333333333,306.6427000449039
+hand,R1 BM25 only,2,False,,0.0,365.3154999483377
+hand,R1 BM25 only,3,True,2.0,0.5,263.676599948667
+hand,R1 BM25 only,4,False,,0.0,203.69160000700504
+hand,R1 BM25 only,5,False,,0.0,221.06800001347438
+hand,R1 BM25 only,6,True,2.0,0.5,455.32280002953485
+hand,R1 BM25 only,7,True,1.0,1.0,296.9681000104174
+hand,R1 BM25 only,8,True,1.0,1.0,375.61660003848374
+hand,R1 BM25 only,9,True,1.0,1.0,450.2502999966964
+hand,R1 BM25 only,10,True,2.0,0.5,305.92740001156926
+hand,R1 BM25 only,11,False,,0.0,454.74020001711324
+hand,R1 BM25 only,12,True,1.0,1.0,423.5437999595888
+hand,R1 BM25 only,13,True,1.0,1.0,441.3295999984257
+hand,R1 BM25 only,14,False,,0.0,220.66669998457655
+hand,R1 BM25 only,15,True,3.0,0.3333333333333333,409.0379000408575
+hand,R1 BM25 only,16,True,1.0,1.0,315.8166999928653
+hand,R1 BM25 only,17,True,3.0,0.3333333333333333,222.2621000255458
+hand,R1 BM25 only,18,False,,0.0,401.28539997385815
+hand,R1 BM25 only,19,False,,0.0,467.47079998021945
+generated,R1 BM25 only,20,True,1.0,1.0,511.41949999146163
+generated,R1 BM25 only,21,True,1.0,1.0,724.9389999778941
+generated,R1 BM25 only,22,False,,0.0,367.0933000394143
+generated,R1 BM25 only,23,True,2.0,0.5,589.4413000205532
+generated,R1 BM25 only,24,True,1.0,1.0,476.24410002026707
+generated,R1 BM25 only,25,True,1.0,1.0,392.8207000135444
+generated,R1 BM25 only,26,True,1.0,1.0,626.9525999668986
+generated,R1 BM25 only,27,True,4.0,0.25,421.7779000173323
+generated,R1 BM25 only,28,True,1.0,1.0,358.31280000275
+generated,R1 BM25 only,29,True,1.0,1.0,473.39040000224486
+generated,R1 BM25 only,30,True,1.0,1.0,488.70039999019355
+generated,R1 BM25 only,31,True,1.0,1.0,431.1347999610007
+generated,R1 BM25 only,32,False,,0.0,339.00729997549206
+generated,R1 BM25 only,33,True,1.0,1.0,384.02810000116006
+generated,R1 BM25 only,34,False,,0.0,290.91340000741184
+generated,R1 BM25 only,35,True,2.0,0.5,460.0200999993831
+generated,R1 BM25 only,36,True,1.0,1.0,375.4548000288196
+generated,R1 BM25 only,37,False,,0.0,430.68639998091385
+generated,R1 BM25 only,38,True,1.0,1.0,508.65029997657984
+generated,R1 BM25 only,39,True,1.0,1.0,233.33289998117834
+generated,R1 BM25 only,40,True,1.0,1.0,526.2423999956809
+generated,R1 BM25 only,41,True,1.0,1.0,545.3489000210539
+generated,R1 BM25 only,42,True,1.0,1.0,550.2222999930382
+generated,R1 BM25 only,43,True,1.0,1.0,351.53129999525845
+generated,R1 BM25 only,44,False,,0.0,738.1883999914862
+generated,R1 BM25 only,45,True,4.0,0.25,431.96989997522905
+generated,R1 BM25 only,46,True,1.0,1.0,713.5478000272997
+generated,R1 BM25 only,47,False,,0.0,479.8730000038631
+generated,R1 BM25 only,48,False,,0.0,458.6316999630071
+generated,R1 BM25 only,49,True,1.0,1.0,578.8784000324085
+generated,R1 BM25 only,50,True,2.0,0.5,315.3292000060901
+generated,R1 BM25 only,51,True,1.0,1.0,469.0600999747403
+generated,R1 BM25 only,52,False,,0.0,470.391099981498
+generated,R1 BM25 only,53,True,1.0,1.0,458.3299999940209
+generated,R1 BM25 only,54,True,1.0,1.0,325.4227999714203
+generated,R1 BM25 only,55,True,1.0,1.0,436.021100031212
+generated,R1 BM25 only,56,True,1.0,1.0,530.8377000037581
+generated,R1 BM25 only,57,True,1.0,1.0,644.2894000210799
+generated,R1 BM25 only,58,True,1.0,1.0,509.3101999955252
+generated,R1 BM25 only,59,True,1.0,1.0,508.3327000029385
+generated,R1 BM25 only,60,True,1.0,1.0,346.97910002432764
+generated,R1 BM25 only,61,True,2.0,0.5,392.879199993331
+generated,R1 BM25 only,62,True,1.0,1.0,524.4556000106968
+generated,R1 BM25 only,63,False,,0.0,425.5815999931656
+generated,R1 BM25 only,64,True,1.0,1.0,361.32319999160245
+generated,R1 BM25 only,65,True,1.0,1.0,498.7286000396125
+generated,R1 BM25 only,66,True,1.0,1.0,310.67440001061186
+generated,R1 BM25 only,67,True,1.0,1.0,619.7989999782294
+generated,R1 BM25 only,68,True,1.0,1.0,657.3920999653637
+generated,R1 BM25 only,69,False,,0.0,319.81190002989024
+generated,R1 BM25 only,70,True,1.0,1.0,432.3879999574274
+generated,R1 BM25 only,71,True,1.0,1.0,541.2815000163391
+generated,R1 BM25 only,72,True,1.0,1.0,295.1582000241615
+generated,R1 BM25 only,73,False,,0.0,364.51439996017143
+generated,R1 BM25 only,74,True,2.0,0.5,254.13720001233742
+generated,R1 BM25 only,75,False,,0.0,438.5416999575682
+generated,R1 BM25 only,76,True,1.0,1.0,320.7248999970034
+generated,R1 BM25 only,77,True,1.0,1.0,521.8953000148758
+generated,R1 BM25 only,78,True,1.0,1.0,548.4290000167675
+generated,R1 BM25 only,79,True,1.0,1.0,515.6172999995761
+generated,R1 BM25 only,80,True,2.0,0.5,417.0945000369102
+generated,R1 BM25 only,81,True,2.0,0.5,529.7110000392422
+generated,R1 BM25 only,82,True,1.0,1.0,419.7876999969594
+generated,R1 BM25 only,83,True,1.0,1.0,260.0756999454461
+generated,R1 BM25 only,84,False,,0.0,358.69679995812476
+generated,R1 BM25 only,85,True,1.0,1.0,485.4872999712825
+generated,R1 BM25 only,86,False,,0.0,513.940199976787
+generated,R1 BM25 only,87,True,2.0,0.5,244.9592999764718
+generated,R1 BM25 only,88,True,1.0,1.0,401.3907000189647
+generated,R1 BM25 only,89,True,2.0,0.5,290.24400003254414
+generated,R1 BM25 only,90,False,,0.0,465.16339998925105
+generated,R1 BM25 only,91,True,4.0,0.25,301.7563999746926
+generated,R1 BM25 only,92,True,1.0,1.0,322.7056000032462
+generated,R1 BM25 only,93,True,1.0,1.0,302.1036999998614
+generated,R1 BM25 only,94,False,,0.0,400.2961000078358
+generated,R1 BM25 only,95,True,1.0,1.0,544.3446999997832
+generated,R1 BM25 only,96,False,,0.0,415.31300003407523
+generated,R1 BM25 only,97,True,1.0,1.0,445.5082999775186
+generated,R1 BM25 only,98,True,1.0,1.0,501.19069998618215
+generated,R1 BM25 only,99,True,1.0,1.0,536.4362000254914
+generated,R1 BM25 only,100,True,1.0,1.0,576.1270999792032
+generated,R1 BM25 only,101,True,1.0,1.0,373.8240000093356
+generated,R1 BM25 only,102,True,1.0,1.0,398.2139000436291
+generated,R1 BM25 only,103,True,1.0,1.0,432.46639997232705
+generated,R1 BM25 only,104,True,1.0,1.0,341.6547999950126
+generated,R1 BM25 only,105,True,1.0,1.0,349.70940003404394
+generated,R1 BM25 only,106,True,1.0,1.0,619.651100016199
+generated,R1 BM25 only,107,True,1.0,1.0,547.8574999724515
+generated,R1 BM25 only,108,True,1.0,1.0,605.7192999869585
+generated,R1 BM25 only,109,True,1.0,1.0,418.891400040593
+generated,R1 BM25 only,110,True,1.0,1.0,545.8533999626525
+generated,R1 BM25 only,111,False,,0.0,385.83240000298247
+generated,R1 BM25 only,112,False,,0.0,487.2478999895975
+generated,R1 BM25 only,113,True,1.0,1.0,315.40789996506646
+generated,R1 BM25 only,114,True,1.0,1.0,469.54050002386793
+generated,R1 BM25 only,115,False,,0.0,528.0279999715276
+generated,R1 BM25 only,116,True,1.0,1.0,404.09520000685006
+generated,R1 BM25 only,117,True,1.0,1.0,456.23360003810376
+generated,R1 BM25 only,118,True,2.0,0.5,293.6638999963179
+generated,R1 BM25 only,119,True,1.0,1.0,285.1278000161983
+hand,R2 hybrid (BM25+dense),0,True,1.0,1.0,439.8658000282012
+hand,R2 hybrid (BM25+dense),1,False,,0.0,329.3630999978632
+hand,R2 hybrid (BM25+dense),2,False,,0.0,380.96819998463616
+hand,R2 hybrid (BM25+dense),3,True,1.0,1.0,285.4537999955937
+hand,R2 hybrid (BM25+dense),4,False,,0.0,237.35389998182654
+hand,R2 hybrid (BM25+dense),5,False,,0.0,252.06709996564314
+hand,R2 hybrid (BM25+dense),6,True,1.0,1.0,492.93670000042766
+hand,R2 hybrid (BM25+dense),7,True,4.0,0.25,332.15450000716373
+hand,R2 hybrid (BM25+dense),8,True,1.0,1.0,396.56869997270405
+hand,R2 hybrid (BM25+dense),9,True,1.0,1.0,495.80669996794313
+hand,R2 hybrid (BM25+dense),10,True,2.0,0.5,352.0208999980241
+hand,R2 hybrid (BM25+dense),11,False,,0.0,533.5766000207514
+hand,R2 hybrid (BM25+dense),12,True,1.0,1.0,487.1314000338316
+hand,R2 hybrid (BM25+dense),13,True,1.0,1.0,483.84589998750016
+hand,R2 hybrid (BM25+dense),14,True,3.0,0.3333333333333333,271.05939999455586
+hand,R2 hybrid (BM25+dense),15,True,3.0,0.3333333333333333,474.20630004489794
+hand,R2 hybrid (BM25+dense),16,True,1.0,1.0,360.5795000330545
+hand,R2 hybrid (BM25+dense),17,False,,0.0,270.5923999892548
+hand,R2 hybrid (BM25+dense),18,False,,0.0,509.2002999735996
+hand,R2 hybrid (BM25+dense),19,False,,0.0,569.7228999924846
+generated,R2 hybrid (BM25+dense),20,True,1.0,1.0,535.4377999901772
+generated,R2 hybrid (BM25+dense),21,True,2.0,0.5,749.787800014019
+generated,R2 hybrid (BM25+dense),22,False,,0.0,404.8538999632001
+generated,R2 hybrid (BM25+dense),23,True,2.0,0.5,620.5617999657989
+generated,R2 hybrid (BM25+dense),24,True,1.0,1.0,520.2711999882013
+generated,R2 hybrid (BM25+dense),25,True,1.0,1.0,440.5493999947794
+generated,R2 hybrid (BM25+dense),26,True,1.0,1.0,640.6450999784283
+generated,R2 hybrid (BM25+dense),27,False,,0.0,447.15450005605817
+generated,R2 hybrid (BM25+dense),28,True,1.0,1.0,393.9797999919392
+generated,R2 hybrid (BM25+dense),29,True,1.0,1.0,521.5257999952883
+generated,R2 hybrid (BM25+dense),30,True,1.0,1.0,527.8966000187211
+generated,R2 hybrid (BM25+dense),31,True,1.0,1.0,473.14560000086203
+generated,R2 hybrid (BM25+dense),32,False,,0.0,380.9684999869205
+generated,R2 hybrid (BM25+dense),33,True,3.0,0.3333333333333333,413.98740001022816
+generated,R2 hybrid (BM25+dense),34,False,,0.0,346.95719997398555
+generated,R2 hybrid (BM25+dense),35,False,,0.0,495.2319000149146
+generated,R2 hybrid (BM25+dense),36,True,1.0,1.0,409.7878999891691
+generated,R2 hybrid (BM25+dense),37,False,,0.0,476.71770001761615
+generated,R2 hybrid (BM25+dense),38,True,1.0,1.0,567.0435000211
+generated,R2 hybrid (BM25+dense),39,True,1.0,1.0,289.36009999597445
+generated,R2 hybrid (BM25+dense),40,True,1.0,1.0,575.5760999745689
+generated,R2 hybrid (BM25+dense),41,True,1.0,1.0,596.2547999806702
+generated,R2 hybrid (BM25+dense),42,True,1.0,1.0,590.3044999577105
+generated,R2 hybrid (BM25+dense),43,True,1.0,1.0,400.55219997884706
+generated,R2 hybrid (BM25+dense),44,True,3.0,0.3333333333333333,814.8552000056952
+generated,R2 hybrid (BM25+dense),45,True,2.0,0.5,459.81660002144054
+generated,R2 hybrid (BM25+dense),46,False,,0.0,718.7946999911219
+generated,R2 hybrid (BM25+dense),47,False,,0.0,496.4662999846041
+generated,R2 hybrid (BM25+dense),48,True,3.0,0.3333333333333333,496.0025000036694
+generated,R2 hybrid (BM25+dense),49,True,1.0,1.0,641.6587999556214
+generated,R2 hybrid (BM25+dense),50,True,4.0,0.25,385.5957000050694
+generated,R2 hybrid (BM25+dense),51,True,1.0,1.0,499.25630004145205
+generated,R2 hybrid (BM25+dense),52,False,,0.0,490.70809996919706
+generated,R2 hybrid (BM25+dense),53,True,1.0,1.0,467.15570002561435
+generated,R2 hybrid (BM25+dense),54,True,1.0,1.0,369.8348999605514
+generated,R2 hybrid (BM25+dense),55,True,1.0,1.0,490.53220002679154
+generated,R2 hybrid (BM25+dense),56,True,1.0,1.0,547.0405999803916
+generated,R2 hybrid (BM25+dense),57,False,,0.0,672.4066999740899
+generated,R2 hybrid (BM25+dense),58,True,1.0,1.0,563.4016999974847
+generated,R2 hybrid (BM25+dense),59,False,,0.0,589.4144999911077
+generated,R2 hybrid (BM25+dense),60,True,1.0,1.0,402.64569997088984
+generated,R2 hybrid (BM25+dense),61,True,3.0,0.3333333333333333,445.5266000004485
+generated,R2 hybrid (BM25+dense),62,True,1.0,1.0,571.2526999996044
+generated,R2 hybrid (BM25+dense),63,False,,0.0,445.2975000021979
+generated,R2 hybrid (BM25+dense),64,True,1.0,1.0,384.41769999917597
+generated,R2 hybrid (BM25+dense),65,True,2.0,0.5,531.2634000438266
+generated,R2 hybrid (BM25+dense),66,True,1.0,1.0,364.0278999810107
+generated,R2 hybrid (BM25+dense),67,True,1.0,1.0,724.6770999627188
+generated,R2 hybrid (BM25+dense),68,True,1.0,1.0,715.1688000303693
+generated,R2 hybrid (BM25+dense),69,False,,0.0,371.8992999638431
+generated,R2 hybrid (BM25+dense),70,True,1.0,1.0,481.8785000243224
+generated,R2 hybrid (BM25+dense),71,False,,0.0,630.1365999970585
+generated,R2 hybrid (BM25+dense),72,True,4.0,0.25,351.0241999756545
+generated,R2 hybrid (BM25+dense),73,False,,0.0,455.97349997842684
+generated,R2 hybrid (BM25+dense),74,True,3.0,0.3333333333333333,303.04250004701316
+generated,R2 hybrid (BM25+dense),75,False,,0.0,499.3833000189625
+generated,R2 hybrid (BM25+dense),76,True,2.0,0.5,363.14569995738566
+generated,R2 hybrid (BM25+dense),77,True,2.0,0.5,592.4041999969631
+generated,R2 hybrid (BM25+dense),78,True,1.0,1.0,618.7738999724388
+generated,R2 hybrid (BM25+dense),79,True,1.0,1.0,602.8290000394918
+generated,R2 hybrid (BM25+dense),80,True,1.0,1.0,475.85370001615956
+generated,R2 hybrid (BM25+dense),81,True,2.0,0.5,591.8623000034131
+generated,R2 hybrid (BM25+dense),82,True,1.0,1.0,505.2570999832824
+generated,R2 hybrid (BM25+dense),83,True,1.0,1.0,304.5049000065774
+generated,R2 hybrid (BM25+dense),84,False,,0.0,410.84590001264587
+generated,R2 hybrid (BM25+dense),85,True,1.0,1.0,538.8824999681674
+generated,R2 hybrid (BM25+dense),86,False,,0.0,562.7340000355616
+generated,R2 hybrid (BM25+dense),87,True,1.0,1.0,279.90179997868836
+generated,R2 hybrid (BM25+dense),88,True,1.0,1.0,449.9311000108719
+generated,R2 hybrid (BM25+dense),89,True,4.0,0.25,330.53039998048916
+generated,R2 hybrid (BM25+dense),90,False,,0.0,506.0281999758445
+generated,R2 hybrid (BM25+dense),91,True,1.0,1.0,356.71130003174767
+generated,R2 hybrid (BM25+dense),92,True,3.0,0.3333333333333333,381.3555000233464
+generated,R2 hybrid (BM25+dense),93,True,1.0,1.0,339.6019000210799
+generated,R2 hybrid (BM25+dense),94,False,,0.0,478.1662999885157
+generated,R2 hybrid (BM25+dense),95,True,1.0,1.0,592.3640999826603
+generated,R2 hybrid (BM25+dense),96,True,4.0,0.25,463.3551999577321
+generated,R2 hybrid (BM25+dense),97,True,1.0,1.0,475.2552999998443
+generated,R2 hybrid (BM25+dense),98,True,1.0,1.0,533.6314999731258
+generated,R2 hybrid (BM25+dense),99,True,2.0,0.5,587.431000021752
+generated,R2 hybrid (BM25+dense),100,True,1.0,1.0,607.3318999842741
+generated,R2 hybrid (BM25+dense),101,True,1.0,1.0,422.69140004646033
+generated,R2 hybrid (BM25+dense),102,False,,0.0,449.8483000206761
+generated,R2 hybrid (BM25+dense),103,True,1.0,1.0,475.7893999922089
+generated,R2 hybrid (BM25+dense),104,True,1.0,1.0,382.4958999757655
+generated,R2 hybrid (BM25+dense),105,True,1.0,1.0,409.756799985189
+generated,R2 hybrid (BM25+dense),106,True,1.0,1.0,692.470800015144
+generated,R2 hybrid (BM25+dense),107,True,1.0,1.0,627.7560999733396
+generated,R2 hybrid (BM25+dense),108,True,1.0,1.0,688.4381999843754
+generated,R2 hybrid (BM25+dense),109,True,1.0,1.0,462.0281999814324
+generated,R2 hybrid (BM25+dense),110,True,1.0,1.0,608.2900000037625
+generated,R2 hybrid (BM25+dense),111,False,,0.0,442.84889998380095
+generated,R2 hybrid (BM25+dense),112,False,,0.0,520.1679000165313
+generated,R2 hybrid (BM25+dense),113,True,1.0,1.0,346.2693999754265
+generated,R2 hybrid (BM25+dense),114,True,1.0,1.0,507.4756999965757
+generated,R2 hybrid (BM25+dense),115,True,1.0,1.0,552.8836000012234
+generated,R2 hybrid (BM25+dense),116,True,1.0,1.0,459.54260003054515
+generated,R2 hybrid (BM25+dense),117,True,1.0,1.0,494.62459998903796
+generated,R2 hybrid (BM25+dense),118,True,1.0,1.0,345.25979997124523
+generated,R2 hybrid (BM25+dense),119,True,1.0,1.0,340.12170002097264
+hand,R3 hybrid + cross-encoder (final),0,True,2.0,0.5,1252.5694000069052
+hand,R3 hybrid + cross-encoder (final),1,True,1.0,1.0,1090.1698999805376
+hand,R3 hybrid + cross-encoder (final),2,True,1.0,1.0,1111.6693000076339
+hand,R3 hybrid + cross-encoder (final),3,True,1.0,1.0,1200.959799985867
+hand,R3 hybrid + cross-encoder (final),4,False,,0.0,1092.258499993477
+hand,R3 hybrid + cross-encoder (final),5,False,,0.0,1052.099700027611
+hand,R3 hybrid + cross-encoder (final),6,True,1.0,1.0,1241.2007999955676
+hand,R3 hybrid + cross-encoder (final),7,True,1.0,1.0,1199.2351000080816
+hand,R3 hybrid + cross-encoder (final),8,True,2.0,0.5,1446.9883000128902
+hand,R3 hybrid + cross-encoder (final),9,True,1.0,1.0,1239.3998999614269
+hand,R3 hybrid + cross-encoder (final),10,True,4.0,0.25,1116.5726999752223
+hand,R3 hybrid + cross-encoder (final),11,False,,0.0,1202.7655999991111
+hand,R3 hybrid + cross-encoder (final),12,True,1.0,1.0,1204.228000016883
+hand,R3 hybrid + cross-encoder (final),13,True,2.0,0.5,1343.7387999729253
+hand,R3 hybrid + cross-encoder (final),14,True,1.0,1.0,1533.2913000020199
+hand,R3 hybrid + cross-encoder (final),15,True,2.0,0.5,1174.2244000197388
+hand,R3 hybrid + cross-encoder (final),16,True,1.0,1.0,1567.552099993918
+hand,R3 hybrid + cross-encoder (final),17,True,2.0,0.5,1720.5841999966651
+hand,R3 hybrid + cross-encoder (final),18,True,4.0,0.25,3839.503900031559
+hand,R3 hybrid + cross-encoder (final),19,False,,0.0,1440.9566999529488
+generated,R3 hybrid + cross-encoder (final),20,True,1.0,1.0,1882.2573999641463
+generated,R3 hybrid + cross-encoder (final),21,True,1.0,1.0,1872.3944000084884
+generated,R3 hybrid + cross-encoder (final),22,False,,0.0,2029.0179000003263
+generated,R3 hybrid + cross-encoder (final),23,True,1.0,1.0,1601.2155000353232
+generated,R3 hybrid + cross-encoder (final),24,False,,0.0,1815.7772999838926
+generated,R3 hybrid + cross-encoder (final),25,True,1.0,1.0,1566.7187999933958
+generated,R3 hybrid + cross-encoder (final),26,True,1.0,1.0,1992.988299985882
+generated,R3 hybrid + cross-encoder (final),27,True,1.0,1.0,1427.5071999873035
+generated,R3 hybrid + cross-encoder (final),28,True,1.0,1.0,1520.3540999791585
+generated,R3 hybrid + cross-encoder (final),29,True,1.0,1.0,1568.124399986118
+generated,R3 hybrid + cross-encoder (final),30,True,1.0,1.0,1576.3418999849819
+generated,R3 hybrid + cross-encoder (final),31,True,1.0,1.0,1875.818500004243
+generated,R3 hybrid + cross-encoder (final),32,True,1.0,1.0,1693.0090000387281
+generated,R3 hybrid + cross-encoder (final),33,True,1.0,1.0,1270.3656000085175
+generated,R3 hybrid + cross-encoder (final),34,True,4.0,0.25,1860.4444999946281
+generated,R3 hybrid + cross-encoder (final),35,True,3.0,0.3333333333333333,1388.8919000164606
+generated,R3 hybrid + cross-encoder (final),36,True,1.0,1.0,2159.8711000406183
+generated,R3 hybrid + cross-encoder (final),37,False,,0.0,2222.525699995458
+generated,R3 hybrid + cross-encoder (final),38,True,1.0,1.0,2858.8870000094175
+generated,R3 hybrid + cross-encoder (final),39,True,1.0,1.0,1870.8509000134654
+generated,R3 hybrid + cross-encoder (final),40,True,1.0,1.0,2157.2280999971554
+generated,R3 hybrid + cross-encoder (final),41,True,1.0,1.0,1581.781500019133
+generated,R3 hybrid + cross-encoder (final),42,True,1.0,1.0,1624.6604999760166
+generated,R3 hybrid + cross-encoder (final),43,True,1.0,1.0,1323.0805000057444
+generated,R3 hybrid + cross-encoder (final),44,False,,0.0,1969.4656999781728
+generated,R3 hybrid + cross-encoder (final),45,True,2.0,0.5,1393.329399987124
+generated,R3 hybrid + cross-encoder (final),46,True,1.0,1.0,1868.073199992068
+generated,R3 hybrid + cross-encoder (final),47,False,,0.0,1426.3190000201575
+generated,R3 hybrid + cross-encoder (final),48,True,4.0,0.25,2294.725300045684
+generated,R3 hybrid + cross-encoder (final),49,True,1.0,1.0,1721.6984000406228
+generated,R3 hybrid + cross-encoder (final),50,True,1.0,1.0,1359.5507999998517
+generated,R3 hybrid + cross-encoder (final),51,True,1.0,1.0,1670.4019999597222
+generated,R3 hybrid + cross-encoder (final),52,False,,0.0,1772.986600000877
+generated,R3 hybrid + cross-encoder (final),53,True,1.0,1.0,1394.91370000178
+generated,R3 hybrid + cross-encoder (final),54,True,1.0,1.0,1513.1637000013143
+generated,R3 hybrid + cross-encoder (final),55,True,1.0,1.0,1574.6190999634564
+generated,R3 hybrid + cross-encoder (final),56,True,1.0,1.0,1548.920800036285
+generated,R3 hybrid + cross-encoder (final),57,False,,0.0,1788.4172999765724
+generated,R3 hybrid + cross-encoder (final),58,True,1.0,1.0,1628.0714999884367
+generated,R3 hybrid + cross-encoder (final),59,False,,0.0,1329.0972999529913
+generated,R3 hybrid + cross-encoder (final),60,True,1.0,1.0,1569.8600999894552
+generated,R3 hybrid + cross-encoder (final),61,True,1.0,1.0,1917.0996999600902
+generated,R3 hybrid + cross-encoder (final),62,True,1.0,1.0,1444.0341999870725
+generated,R3 hybrid + cross-encoder (final),63,True,4.0,0.25,1514.0052999486215
+generated,R3 hybrid + cross-encoder (final),64,True,1.0,1.0,1660.499899997376
+generated,R3 hybrid + cross-encoder (final),65,True,1.0,1.0,1505.546000029426
+generated,R3 hybrid + cross-encoder (final),66,True,1.0,1.0,1510.4053000104614
+generated,R3 hybrid + cross-encoder (final),67,True,1.0,1.0,1540.672400034964
+generated,R3 hybrid + cross-encoder (final),68,True,1.0,1.0,1639.2749999649823
+generated,R3 hybrid + cross-encoder (final),69,False,,0.0,1762.0428000227548
+generated,R3 hybrid + cross-encoder (final),70,True,1.0,1.0,1291.3757999776863
+generated,R3 hybrid + cross-encoder (final),71,True,1.0,1.0,1792.1316000283696
+generated,R3 hybrid + cross-encoder (final),72,True,1.0,1.0,1111.6460000048392
+generated,R3 hybrid + cross-encoder (final),73,False,,0.0,1555.652899958659
+generated,R3 hybrid + cross-encoder (final),74,True,4.0,0.25,1512.4695000122301
+generated,R3 hybrid + cross-encoder (final),75,True,1.0,1.0,1170.7176000345498
+generated,R3 hybrid + cross-encoder (final),76,True,1.0,1.0,1121.850399998948
+generated,R3 hybrid + cross-encoder (final),77,True,1.0,1.0,1495.2848000102676
+generated,R3 hybrid + cross-encoder (final),78,True,1.0,1.0,1759.102099982556
+generated,R3 hybrid + cross-encoder (final),79,True,1.0,1.0,1397.5957999937236
+generated,R3 hybrid + cross-encoder (final),80,True,2.0,0.5,3907.3624000302516
+generated,R3 hybrid + cross-encoder (final),81,True,3.0,0.3333333333333333,4286.159900017083
+generated,R3 hybrid + cross-encoder (final),82,True,1.0,1.0,3785.3287999751046
+generated,R3 hybrid + cross-encoder (final),83,True,1.0,1.0,3073.989500000607
+generated,R3 hybrid + cross-encoder (final),84,False,,0.0,3526.659999974072
+generated,R3 hybrid + cross-encoder (final),85,True,1.0,1.0,3332.5728999916464
+generated,R3 hybrid + cross-encoder (final),86,True,3.0,0.3333333333333333,2960.882799990941
+generated,R3 hybrid + cross-encoder (final),87,True,1.0,1.0,3636.027400032617
+generated,R3 hybrid + cross-encoder (final),88,True,1.0,1.0,1747.0470999833196
+generated,R3 hybrid + cross-encoder (final),89,True,4.0,0.25,1747.7677999995649
+generated,R3 hybrid + cross-encoder (final),90,False,,0.0,1897.5916000199504
+generated,R3 hybrid + cross-encoder (final),91,True,1.0,1.0,1365.8349000033922
+generated,R3 hybrid + cross-encoder (final),92,True,1.0,1.0,1322.1907999832183
+generated,R3 hybrid + cross-encoder (final),93,True,1.0,1.0,1182.4287999770604
+generated,R3 hybrid + cross-encoder (final),94,False,,0.0,1331.1430999892764
+generated,R3 hybrid + cross-encoder (final),95,True,1.0,1.0,1445.888499962166
+generated,R3 hybrid + cross-encoder (final),96,True,1.0,1.0,1109.5215000095777
+generated,R3 hybrid + cross-encoder (final),97,True,1.0,1.0,1252.480800030753
+generated,R3 hybrid + cross-encoder (final),98,True,1.0,1.0,1309.4713000464253
+generated,R3 hybrid + cross-encoder (final),99,True,4.0,0.25,1355.9014999773353
+generated,R3 hybrid + cross-encoder (final),100,True,1.0,1.0,1448.6769000068307
+generated,R3 hybrid + cross-encoder (final),101,True,3.0,0.3333333333333333,1355.836000002455
+generated,R3 hybrid + cross-encoder (final),102,True,1.0,1.0,1190.5423999996856
+generated,R3 hybrid + cross-encoder (final),103,True,1.0,1.0,1265.2426999993622
+generated,R3 hybrid + cross-encoder (final),104,True,1.0,1.0,1249.3343999958597
+generated,R3 hybrid + cross-encoder (final),105,True,1.0,1.0,1268.8352999975905
+generated,R3 hybrid + cross-encoder (final),106,True,1.0,1.0,1444.3706999882124
+generated,R3 hybrid + cross-encoder (final),107,True,1.0,1.0,1376.8721999949776
+generated,R3 hybrid + cross-encoder (final),108,True,3.0,0.3333333333333333,1323.7558000255376
+generated,R3 hybrid + cross-encoder (final),109,True,4.0,0.25,1270.785500004422
+generated,R3 hybrid + cross-encoder (final),110,True,4.0,0.25,1552.312300016638
+generated,R3 hybrid + cross-encoder (final),111,True,4.0,0.25,1692.5462000072002
+generated,R3 hybrid + cross-encoder (final),112,False,,0.0,1854.7396999783814
+generated,R3 hybrid + cross-encoder (final),113,True,1.0,1.0,2176.8684999551624
+generated,R3 hybrid + cross-encoder (final),114,True,1.0,1.0,3219.0232999855652
+generated,R3 hybrid + cross-encoder (final),115,False,,0.0,4617.86519997986
+generated,R3 hybrid + cross-encoder (final),116,True,1.0,1.0,1297.1610999666154
+generated,R3 hybrid + cross-encoder (final),117,True,1.0,1.0,1401.3249999843538
+generated,R3 hybrid + cross-encoder (final),118,True,1.0,1.0,1141.4348999969661
+generated,R3 hybrid + cross-encoder (final),119,True,1.0,1.0,1308.6148999864236
+hand,R4 dense-20 + cross-encoder,0,True,1.0,1.0,446.4492000406608
+hand,R4 dense-20 + cross-encoder,1,True,1.0,1.0,506.87020004261285
+hand,R4 dense-20 + cross-encoder,2,True,1.0,1.0,430.8449999662116
+hand,R4 dense-20 + cross-encoder,3,True,1.0,1.0,632.8744000056759
+hand,R4 dense-20 + cross-encoder,4,False,,0.0,596.2289000162855
+hand,R4 dense-20 + cross-encoder,5,False,,0.0,572.0745000289753
+hand,R4 dense-20 + cross-encoder,6,True,1.0,1.0,568.938700016588
+hand,R4 dense-20 + cross-encoder,7,False,,0.0,536.2388999783434
+hand,R4 dense-20 + cross-encoder,8,True,2.0,0.5,654.7688000136986
+hand,R4 dense-20 + cross-encoder,9,True,1.0,1.0,553.9697999483906
+hand,R4 dense-20 + cross-encoder,10,True,2.0,0.5,543.2700000237674
+hand,R4 dense-20 + cross-encoder,11,False,,0.0,517.5430999952368
+hand,R4 dense-20 + cross-encoder,12,True,1.0,1.0,543.435400002636
+hand,R4 dense-20 + cross-encoder,13,True,2.0,0.5,862.3404999962077
+hand,R4 dense-20 + cross-encoder,14,True,1.0,1.0,980.3583000320941
+hand,R4 dense-20 + cross-encoder,15,False,,0.0,520.471700001508
+hand,R4 dense-20 + cross-encoder,16,True,1.0,1.0,387.9008000367321
+hand,R4 dense-20 + cross-encoder,17,False,,0.0,573.5963000333868
+hand,R4 dense-20 + cross-encoder,18,True,4.0,0.25,909.9059000145644
+hand,R4 dense-20 + cross-encoder,19,False,,0.0,475.4006000002846
+generated,R4 dense-20 + cross-encoder,20,True,1.0,1.0,589.5314000081271
+generated,R4 dense-20 + cross-encoder,21,False,,0.0,547.2481999895535
+generated,R4 dense-20 + cross-encoder,22,False,,0.0,915.1155999861658
+generated,R4 dense-20 + cross-encoder,23,True,1.0,1.0,482.9198000370525
+generated,R4 dense-20 + cross-encoder,24,False,,0.0,551.1364999692887
+generated,R4 dense-20 + cross-encoder,25,True,1.0,1.0,580.0950999837369
+generated,R4 dense-20 + cross-encoder,26,True,1.0,1.0,478.22079999605194
+generated,R4 dense-20 + cross-encoder,27,False,,0.0,475.83720000693575
+generated,R4 dense-20 + cross-encoder,28,True,1.0,1.0,614.7835999727249
+generated,R4 dense-20 + cross-encoder,29,True,2.0,0.5,544.38300000038
+generated,R4 dense-20 + cross-encoder,30,True,1.0,1.0,627.6039000367746
+generated,R4 dense-20 + cross-encoder,31,True,3.0,0.3333333333333333,646.276899962686
+generated,R4 dense-20 + cross-encoder,32,True,1.0,1.0,699.5202000252903
+generated,R4 dense-20 + cross-encoder,33,True,1.0,1.0,452.760300016962
+generated,R4 dense-20 + cross-encoder,34,False,,0.0,906.4775999868289
+generated,R4 dense-20 + cross-encoder,35,False,,0.0,471.22479998506606
+generated,R4 dense-20 + cross-encoder,36,True,1.0,1.0,882.9358000075445
+generated,R4 dense-20 + cross-encoder,37,False,,0.0,614.0127000398934
+generated,R4 dense-20 + cross-encoder,38,True,1.0,1.0,916.4606000413187
+generated,R4 dense-20 + cross-encoder,39,True,1.0,1.0,543.7626999919303
+generated,R4 dense-20 + cross-encoder,40,True,1.0,1.0,867.8659000433981
+generated,R4 dense-20 + cross-encoder,41,True,1.0,1.0,610.7587000005879
+generated,R4 dense-20 + cross-encoder,42,True,1.0,1.0,642.2373999957927
+generated,R4 dense-20 + cross-encoder,43,True,1.0,1.0,428.89959999592975
+generated,R4 dense-20 + cross-encoder,44,True,3.0,0.3333333333333333,642.3917000065558
+generated,R4 dense-20 + cross-encoder,45,True,2.0,0.5,407.8633999451995
+generated,R4 dense-20 + cross-encoder,46,False,,0.0,612.6074999920093
+generated,R4 dense-20 + cross-encoder,47,False,,0.0,452.36799999838695
+generated,R4 dense-20 + cross-encoder,48,True,3.0,0.3333333333333333,877.2540999925695
+generated,R4 dense-20 + cross-encoder,49,True,1.0,1.0,564.7214999771677
+generated,R4 dense-20 + cross-encoder,50,True,1.0,1.0,546.4688999927603
+generated,R4 dense-20 + cross-encoder,51,True,1.0,1.0,554.255600029137
+generated,R4 dense-20 + cross-encoder,52,False,,0.0,640.8009000006132
+generated,R4 dense-20 + cross-encoder,53,True,1.0,1.0,449.2772999801673
+generated,R4 dense-20 + cross-encoder,54,True,1.0,1.0,652.1017999621108
+generated,R4 dense-20 + cross-encoder,55,True,1.0,1.0,555.2887000376359
+generated,R4 dense-20 + cross-encoder,56,True,1.0,1.0,623.4908000333235
+generated,R4 dense-20 + cross-encoder,57,False,,0.0,526.4405000489205
+generated,R4 dense-20 + cross-encoder,58,True,1.0,1.0,461.6022999980487
+generated,R4 dense-20 + cross-encoder,59,False,,0.0,461.5073999739252
+generated,R4 dense-20 + cross-encoder,60,False,,0.0,620.8189000026323
+generated,R4 dense-20 + cross-encoder,61,False,,0.0,859.9727000109851
+generated,R4 dense-20 + cross-encoder,62,True,1.0,1.0,470.7110999734141
+generated,R4 dense-20 + cross-encoder,63,False,,0.0,516.5137000149116
+generated,R4 dense-20 + cross-encoder,64,True,1.0,1.0,385.1482999743894
+generated,R4 dense-20 + cross-encoder,65,True,1.0,1.0,510.3442000108771
+generated,R4 dense-20 + cross-encoder,66,False,,0.0,612.8491999697872
+generated,R4 dense-20 + cross-encoder,67,True,1.0,1.0,559.7244999953546
+generated,R4 dense-20 + cross-encoder,68,True,1.0,1.0,594.7290000040084
+generated,R4 dense-20 + cross-encoder,69,False,,0.0,918.2395999669097
+generated,R4 dense-20 + cross-encoder,70,True,1.0,1.0,500.53309998475015
+generated,R4 dense-20 + cross-encoder,71,False,,0.0,788.6154999723658
+generated,R4 dense-20 + cross-encoder,72,False,,0.0,435.9000000404194
+generated,R4 dense-20 + cross-encoder,73,False,,0.0,661.6216999827884
+generated,R4 dense-20 + cross-encoder,74,True,3.0,0.3333333333333333,751.5741999959573
+generated,R4 dense-20 + cross-encoder,75,False,,0.0,427.7437999844551
+generated,R4 dense-20 + cross-encoder,76,True,1.0,1.0,373.4303999808617
+generated,R4 dense-20 + cross-encoder,77,True,1.0,1.0,498.93950001569465
+generated,R4 dense-20 + cross-encoder,78,True,1.0,1.0,561.0142000368796
+generated,R4 dense-20 + cross-encoder,79,True,1.0,1.0,416.7415000265464
+generated,R4 dense-20 + cross-encoder,80,True,1.0,1.0,603.6939000478014
+generated,R4 dense-20 + cross-encoder,81,True,2.0,0.5,484.93299999972805
+generated,R4 dense-20 + cross-encoder,82,True,1.0,1.0,598.2791999704204
+generated,R4 dense-20 + cross-encoder,83,True,1.0,1.0,594.7789999772795
+generated,R4 dense-20 + cross-encoder,84,False,,0.0,569.7283999761567
+generated,R4 dense-20 + cross-encoder,85,False,,0.0,508.3378000417724
+generated,R4 dense-20 + cross-encoder,86,False,,0.0,489.2522000009194
+generated,R4 dense-20 + cross-encoder,87,True,1.0,1.0,889.604700030759
+generated,R4 dense-20 + cross-encoder,88,True,1.0,1.0,912.7789000049233
+generated,R4 dense-20 + cross-encoder,89,False,,0.0,893.2431000284851
+generated,R4 dense-20 + cross-encoder,90,False,,0.0,895.8210000419058
+generated,R4 dense-20 + cross-encoder,91,True,1.0,1.0,582.9007999855094
+generated,R4 dense-20 + cross-encoder,92,False,,0.0,617.0800999971107
+generated,R4 dense-20 + cross-encoder,93,True,1.0,1.0,627.5580999790691
+generated,R4 dense-20 + cross-encoder,94,False,,0.0,638.1116000120528
+generated,R4 dense-20 + cross-encoder,95,True,1.0,1.0,492.107100028079
+generated,R4 dense-20 + cross-encoder,96,True,1.0,1.0,428.835800033994
+generated,R4 dense-20 + cross-encoder,97,True,1.0,1.0,465.44629998970777
+generated,R4 dense-20 + cross-encoder,98,True,1.0,1.0,477.3136000148952
+generated,R4 dense-20 + cross-encoder,99,True,4.0,0.25,646.5477000456303
+generated,R4 dense-20 + cross-encoder,100,True,1.0,1.0,538.0176999606192
+generated,R4 dense-20 + cross-encoder,101,True,3.0,0.3333333333333333,612.4452000367455
+generated,R4 dense-20 + cross-encoder,102,False,,0.0,491.8547000270337
+generated,R4 dense-20 + cross-encoder,103,True,1.0,1.0,530.0930000375956
+generated,R4 dense-20 + cross-encoder,104,True,1.0,1.0,688.8651000335813
+generated,R4 dense-20 + cross-encoder,105,True,1.0,1.0,649.4396000052802
+generated,R4 dense-20 + cross-encoder,106,True,1.0,1.0,525.6488000159152
+generated,R4 dense-20 + cross-encoder,107,True,1.0,1.0,468.6521000112407
+generated,R4 dense-20 + cross-encoder,108,True,2.0,0.5,404.33350001694635
+generated,R4 dense-20 + cross-encoder,109,True,4.0,0.25,546.2675999733619
+generated,R4 dense-20 + cross-encoder,110,True,4.0,0.25,711.1062000039965
+generated,R4 dense-20 + cross-encoder,111,True,4.0,0.25,753.5700000007637
+generated,R4 dense-20 + cross-encoder,112,False,,0.0,1069.583899981808
+generated,R4 dense-20 + cross-encoder,113,True,1.0,1.0,408.1590000423603
+generated,R4 dense-20 + cross-encoder,114,False,,0.0,503.21809999877587
+generated,R4 dense-20 + cross-encoder,115,True,1.0,1.0,632.2108000167646
+generated,R4 dense-20 + cross-encoder,116,True,1.0,1.0,523.7842000206001
+generated,R4 dense-20 + cross-encoder,117,True,1.0,1.0,608.1325000268407
+generated,R4 dense-20 + cross-encoder,118,True,1.0,1.0,485.85860000457615
+generated,R4 dense-20 + cross-encoder,119,False,,0.0,511.6227999678813
+hand,"R5 BM25-weighted 0.7, re-rank top 8",0,True,1.0,1.0,650.817499961704
+hand,"R5 BM25-weighted 0.7, re-rank top 8",1,True,1.0,1.0,511.3998000160791
+hand,"R5 BM25-weighted 0.7, re-rank top 8",2,True,1.0,1.0,587.0675999904051
+hand,"R5 BM25-weighted 0.7, re-rank top 8",3,True,1.0,1.0,448.8332999753766
+hand,"R5 BM25-weighted 0.7, re-rank top 8",4,False,,0.0,381.3330000266433
+hand,"R5 BM25-weighted 0.7, re-rank top 8",5,False,,0.0,416.0857999813743
+hand,"R5 BM25-weighted 0.7, re-rank top 8",6,True,1.0,1.0,709.2677000327967
+hand,"R5 BM25-weighted 0.7, re-rank top 8",7,True,1.0,1.0,503.29590000910684
+hand,"R5 BM25-weighted 0.7, re-rank top 8",8,True,2.0,0.5,611.776200006716
+hand,"R5 BM25-weighted 0.7, re-rank top 8",9,True,1.0,1.0,653.2246000133455
+hand,"R5 BM25-weighted 0.7, re-rank top 8",10,True,1.0,1.0,485.0202000234276
+hand,"R5 BM25-weighted 0.7, re-rank top 8",11,False,,0.0,693.3575000148267
+hand,"R5 BM25-weighted 0.7, re-rank top 8",12,True,1.0,1.0,644.5042999694124
+hand,"R5 BM25-weighted 0.7, re-rank top 8",13,True,2.0,0.5,609.2518999939784
+hand,"R5 BM25-weighted 0.7, re-rank top 8",14,True,3.0,0.3333333333333333,521.2426999933086
+hand,"R5 BM25-weighted 0.7, re-rank top 8",15,True,1.0,1.0,673.8813000265509
+hand,"R5 BM25-weighted 0.7, re-rank top 8",16,True,1.0,1.0,534.9249999853782
+hand,"R5 BM25-weighted 0.7, re-rank top 8",17,True,3.0,0.3333333333333333,439.7171000018716
+hand,"R5 BM25-weighted 0.7, re-rank top 8",18,True,4.0,0.25,606.5149000496604
+hand,"R5 BM25-weighted 0.7, re-rank top 8",19,False,,0.0,651.806799985934
+generated,"R5 BM25-weighted 0.7, re-rank top 8",20,True,1.0,1.0,837.2004999546334
+generated,"R5 BM25-weighted 0.7, re-rank top 8",21,True,1.0,1.0,953.3400000073016
+generated,"R5 BM25-weighted 0.7, re-rank top 8",22,False,,0.0,552.3570000077598
+generated,"R5 BM25-weighted 0.7, re-rank top 8",23,True,1.0,1.0,759.0663000009954
+generated,"R5 BM25-weighted 0.7, re-rank top 8",24,True,4.0,0.25,780.548800015822
+generated,"R5 BM25-weighted 0.7, re-rank top 8",25,True,1.0,1.0,651.5192000078969
+generated,"R5 BM25-weighted 0.7, re-rank top 8",26,True,1.0,1.0,807.0433999528177
+generated,"R5 BM25-weighted 0.7, re-rank top 8",27,False,,0.0,634.6848999965005
+generated,"R5 BM25-weighted 0.7, re-rank top 8",28,True,1.0,1.0,603.6539999768138
+generated,"R5 BM25-weighted 0.7, re-rank top 8",29,True,1.0,1.0,639.6241000038572
+generated,"R5 BM25-weighted 0.7, re-rank top 8",30,True,1.0,1.0,729.7707999823615
+generated,"R5 BM25-weighted 0.7, re-rank top 8",31,True,1.0,1.0,726.6244000056759
+generated,"R5 BM25-weighted 0.7, re-rank top 8",32,False,,0.0,531.4957000082359
+generated,"R5 BM25-weighted 0.7, re-rank top 8",33,True,1.0,1.0,623.8728000316769
+generated,"R5 BM25-weighted 0.7, re-rank top 8",34,False,,0.0,485.08879996370524
+generated,"R5 BM25-weighted 0.7, re-rank top 8",35,True,2.0,0.5,652.4985000141896
+generated,"R5 BM25-weighted 0.7, re-rank top 8",36,True,1.0,1.0,571.1827999912202
+generated,"R5 BM25-weighted 0.7, re-rank top 8",37,False,,0.0,589.0308999805711
+generated,"R5 BM25-weighted 0.7, re-rank top 8",38,True,1.0,1.0,706.6728000063449
+generated,"R5 BM25-weighted 0.7, re-rank top 8",39,True,1.0,1.0,452.16400001663715
+generated,"R5 BM25-weighted 0.7, re-rank top 8",40,True,1.0,1.0,729.9027999979444
+generated,"R5 BM25-weighted 0.7, re-rank top 8",41,True,1.0,1.0,729.5211000018753
+generated,"R5 BM25-weighted 0.7, re-rank top 8",42,True,1.0,1.0,782.5662000104785
+generated,"R5 BM25-weighted 0.7, re-rank top 8",43,True,1.0,1.0,539.1051000333391
+generated,"R5 BM25-weighted 0.7, re-rank top 8",44,True,4.0,0.25,944.7367999819107
+generated,"R5 BM25-weighted 0.7, re-rank top 8",45,True,2.0,0.5,694.027499994263
+generated,"R5 BM25-weighted 0.7, re-rank top 8",46,True,1.0,1.0,938.4727000142448
+generated,"R5 BM25-weighted 0.7, re-rank top 8",47,False,,0.0,708.0210000276566
+generated,"R5 BM25-weighted 0.7, re-rank top 8",48,True,3.0,0.3333333333333333,667.174200003501
+generated,"R5 BM25-weighted 0.7, re-rank top 8",49,True,1.0,1.0,852.1320999716409
+generated,"R5 BM25-weighted 0.7, re-rank top 8",50,True,1.0,1.0,510.3526000166312
+generated,"R5 BM25-weighted 0.7, re-rank top 8",51,True,1.0,1.0,700.8135999785736
+generated,"R5 BM25-weighted 0.7, re-rank top 8",52,False,,0.0,776.3235999736935
+generated,"R5 BM25-weighted 0.7, re-rank top 8",53,True,1.0,1.0,699.8284999863245
+generated,"R5 BM25-weighted 0.7, re-rank top 8",54,True,1.0,1.0,533.9013999910094
+generated,"R5 BM25-weighted 0.7, re-rank top 8",55,True,1.0,1.0,714.7395000210963
+generated,"R5 BM25-weighted 0.7, re-rank top 8",56,True,1.0,1.0,722.0886000432074
+generated,"R5 BM25-weighted 0.7, re-rank top 8",57,False,,0.0,901.7616999917664
+generated,"R5 BM25-weighted 0.7, re-rank top 8",58,True,1.0,1.0,768.8268000492826
+generated,"R5 BM25-weighted 0.7, re-rank top 8",59,True,2.0,0.5,775.857700034976
+generated,"R5 BM25-weighted 0.7, re-rank top 8",60,True,1.0,1.0,952.7766000246629
+generated,"R5 BM25-weighted 0.7, re-rank top 8",61,True,1.0,1.0,1272.1793000237085
+generated,"R5 BM25-weighted 0.7, re-rank top 8",62,True,1.0,1.0,1405.6001999997534
+generated,"R5 BM25-weighted 0.7, re-rank top 8",63,False,,0.0,2245.263700024225
+generated,"R5 BM25-weighted 0.7, re-rank top 8",64,True,1.0,1.0,1366.5387000073679
+generated,"R5 BM25-weighted 0.7, re-rank top 8",65,True,1.0,1.0,2102.376499969978
+generated,"R5 BM25-weighted 0.7, re-rank top 8",66,True,1.0,1.0,1201.1411999701522
+generated,"R5 BM25-weighted 0.7, re-rank top 8",67,True,1.0,1.0,1477.4970000144094
+generated,"R5 BM25-weighted 0.7, re-rank top 8",68,True,1.0,1.0,1511.7140999645926
+generated,"R5 BM25-weighted 0.7, re-rank top 8",69,False,,0.0,1019.7713000234216
+generated,"R5 BM25-weighted 0.7, re-rank top 8",70,True,1.0,1.0,1129.9362999852747
+generated,"R5 BM25-weighted 0.7, re-rank top 8",71,True,1.0,1.0,1309.6632999950089
+generated,"R5 BM25-weighted 0.7, re-rank top 8",72,True,1.0,1.0,888.7611000100151
+generated,"R5 BM25-weighted 0.7, re-rank top 8",73,False,,0.0,1157.3569999891333
+generated,"R5 BM25-weighted 0.7, re-rank top 8",74,True,1.0,1.0,916.3482000003569
+generated,"R5 BM25-weighted 0.7, re-rank top 8",75,True,1.0,1.0,1403.4250000258908
+generated,"R5 BM25-weighted 0.7, re-rank top 8",76,True,1.0,1.0,902.4173999787308
+generated,"R5 BM25-weighted 0.7, re-rank top 8",77,True,1.0,1.0,1290.3624000027776
+generated,"R5 BM25-weighted 0.7, re-rank top 8",78,True,1.0,1.0,1447.096900024917
+generated,"R5 BM25-weighted 0.7, re-rank top 8",79,True,1.0,1.0,1354.8976999591105
+generated,"R5 BM25-weighted 0.7, re-rank top 8",80,True,2.0,0.5,1244.7272000135854
+generated,"R5 BM25-weighted 0.7, re-rank top 8",81,True,3.0,0.3333333333333333,1352.5605000322685
+generated,"R5 BM25-weighted 0.7, re-rank top 8",82,True,1.0,1.0,1649.7201000456698
+generated,"R5 BM25-weighted 0.7, re-rank top 8",83,True,1.0,1.0,959.777700016275
+generated,"R5 BM25-weighted 0.7, re-rank top 8",84,False,,0.0,1658.238000003621
+generated,"R5 BM25-weighted 0.7, re-rank top 8",85,True,1.0,1.0,1305.1881000283174
+generated,"R5 BM25-weighted 0.7, re-rank top 8",86,False,,0.0,1342.0381000032648
+generated,"R5 BM25-weighted 0.7, re-rank top 8",87,True,1.0,1.0,880.9076999896206
+generated,"R5 BM25-weighted 0.7, re-rank top 8",88,True,1.0,1.0,1204.8915000050329
+generated,"R5 BM25-weighted 0.7, re-rank top 8",89,True,3.0,0.3333333333333333,994.861299986951
+generated,"R5 BM25-weighted 0.7, re-rank top 8",90,False,,0.0,762.8932999796234
+generated,"R5 BM25-weighted 0.7, re-rank top 8",91,True,1.0,1.0,504.4901999644935
+generated,"R5 BM25-weighted 0.7, re-rank top 8",92,True,1.0,1.0,506.2140999943949
+generated,"R5 BM25-weighted 0.7, re-rank top 8",93,True,1.0,1.0,547.5323999999091
+generated,"R5 BM25-weighted 0.7, re-rank top 8",94,False,,0.0,591.64909995161
+generated,"R5 BM25-weighted 0.7, re-rank top 8",95,True,1.0,1.0,773.1755999848247
+generated,"R5 BM25-weighted 0.7, re-rank top 8",96,True,1.0,1.0,629.4962000101805
+generated,"R5 BM25-weighted 0.7, re-rank top 8",97,True,1.0,1.0,662.9965999745764
+generated,"R5 BM25-weighted 0.7, re-rank top 8",98,True,1.0,1.0,687.7713999710977
+generated,"R5 BM25-weighted 0.7, re-rank top 8",99,True,2.0,0.5,744.3848000257276
+generated,"R5 BM25-weighted 0.7, re-rank top 8",100,True,1.0,1.0,776.9298999919556
+generated,"R5 BM25-weighted 0.7, re-rank top 8",101,True,1.0,1.0,568.3852999936789
+generated,"R5 BM25-weighted 0.7, re-rank top 8",102,True,1.0,1.0,609.2070000013337
+generated,"R5 BM25-weighted 0.7, re-rank top 8",103,True,1.0,1.0,691.8219999643043
+generated,"R5 BM25-weighted 0.7, re-rank top 8",104,True,1.0,1.0,578.1123000197113
+generated,"R5 BM25-weighted 0.7, re-rank top 8",105,True,1.0,1.0,565.8888999605551
+generated,"R5 BM25-weighted 0.7, re-rank top 8",106,True,1.0,1.0,834.9139000056311
+generated,"R5 BM25-weighted 0.7, re-rank top 8",107,True,1.0,1.0,744.6786000509746
+generated,"R5 BM25-weighted 0.7, re-rank top 8",108,True,2.0,0.5,803.5902999690734
+generated,"R5 BM25-weighted 0.7, re-rank top 8",109,True,3.0,0.3333333333333333,696.0183000192046
+generated,"R5 BM25-weighted 0.7, re-rank top 8",110,True,4.0,0.25,804.527300002519
+generated,"R5 BM25-weighted 0.7, re-rank top 8",111,False,,0.0,618.6932999989949
+generated,"R5 BM25-weighted 0.7, re-rank top 8",112,False,,0.0,872.6958999759518
+generated,"R5 BM25-weighted 0.7, re-rank top 8",113,True,1.0,1.0,524.2482000030577
+generated,"R5 BM25-weighted 0.7, re-rank top 8",114,True,1.0,1.0,674.1017999593168
+generated,"R5 BM25-weighted 0.7, re-rank top 8",115,False,,0.0,836.7385999881662
+generated,"R5 BM25-weighted 0.7, re-rank top 8",116,True,1.0,1.0,589.7539000143297
+generated,"R5 BM25-weighted 0.7, re-rank top 8",117,True,1.0,1.0,659.1204999713227
+generated,"R5 BM25-weighted 0.7, re-rank top 8",118,True,1.0,1.0,525.2941999933682
+generated,"R5 BM25-weighted 0.7, re-rank top 8",119,True,1.0,1.0,520.0557000353001
