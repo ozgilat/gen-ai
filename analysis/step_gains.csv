@@ -1,0 +1,6 @@
+step,retriever,prompt,retrieval_hit,answer_rate,d_answer,d_answer_lo,d_answer_hi,d_retrieval
+Baseline,R0 dense top-4 (baseline),G0 free text,0.45,0.4,,,,
++ hybrid search (BM25),R2 hybrid (BM25+dense),G0 free text,0.6,0.5,0.1,0.0,0.25,0.15
++ cross-encoder re-rank,R3 hybrid + cross-encoder (final),G0 free text,0.8,0.533,0.033,-0.133,0.2,0.2
++ structured answer,R3 hybrid + cross-encoder (final),"G1 structured, short prompt",0.8,0.717,0.183,-0.0,0.383,0.0
++ PROMPT_V2 (instead of short prompt),R3 hybrid + cross-encoder (final),"G2 structured, PROMPT_V2",0.8,0.733,0.017,-0.133,0.167,0.0

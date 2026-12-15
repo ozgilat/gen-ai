@@ -1,0 +1,8 @@
+,strict,strict,strict,loose,loose,loose
+,G0 free text,"G1 structured, short prompt","G2 structured, PROMPT_V2",G0 free text,"G1 structured, short prompt","G2 structured, PROMPT_V2"
+retriever,,,,,,
+R0 dense top-4 (baseline),40,42,35,53,50,40
+R1 BM25 only,55,70,55,70,75,65
+R2 hybrid (BM25+dense),50,50,45,65,55,55
+R3 hybrid + cross-encoder (final),53,72,73,73,75,80
+R4 dense-20 + cross-encoder,53,65,52,75,75,68

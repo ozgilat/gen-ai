@@ -1,0 +1,16 @@
+retriever,prompt,answer_rate,answer_rate_std,answer_rate_when_retrieved,gen_ms,tokens_in,tokens_out,cost_per_100,hit_rate,mrr,retrieval_ms
+R0 dense top-4 (baseline),G0 free text,0.4,0.0,0.8889,1396.5851,1168.65,52.0333,0.0207,0.45,0.338,24.33
+R0 dense top-4 (baseline),"G1 structured, short prompt",0.4167,0.0289,0.9259,1604.7729,1360.65,87.3,0.0256,0.45,0.338,24.33
+R0 dense top-4 (baseline),"G2 structured, PROMPT_V2",0.35,0.0,0.7778,1878.4646,1439.65,118.3167,0.0287,0.45,0.338,24.33
+R1 BM25 only,G0 free text,0.55,0.0,0.8462,1104.4964,1143.75,46.15,0.0199,0.65,0.475,366.641
+R1 BM25 only,"G1 structured, short prompt",0.7,0.0,1.0,1762.6348,1335.75,96.7667,0.0258,0.65,0.475,366.641
+R1 BM25 only,"G2 structured, PROMPT_V2",0.55,0.0,0.8462,2287.2801,1414.75,144.1,0.0299,0.65,0.475,366.641
+R2 hybrid (BM25+dense),G0 free text,0.5,0.0,0.8333,1214.0372,1169.65,48.95,0.0205,0.6,0.471,384.866
+R2 hybrid (BM25+dense),"G1 structured, short prompt",0.5,0.0,0.8333,1628.4779,1361.65,88.7167,0.0257,0.6,0.471,384.866
+R2 hybrid (BM25+dense),"G2 structured, PROMPT_V2",0.45,0.0,0.75,2042.9588,1440.65,134.5667,0.0297,0.6,0.471,384.866
+R3 hybrid + cross-encoder (final),G0 free text,0.5333,0.0289,0.6667,1179.9349,1158.0,46.1667,0.0201,0.8,0.6,1265.66
+R3 hybrid + cross-encoder (final),"G1 structured, short prompt",0.7167,0.0289,0.8958,1689.0337,1350.0,96.2667,0.026,0.8,0.6,1265.66
+R3 hybrid + cross-encoder (final),"G2 structured, PROMPT_V2",0.7333,0.0289,0.9167,2145.3053,1429.0,145.3667,0.0302,0.8,0.6,1265.66
+R4 dense-20 + cross-encoder,G0 free text,0.5333,0.0577,0.7692,1161.1987,1172.45,50.1667,0.0206,0.65,0.538,550.038
+R4 dense-20 + cross-encoder,"G1 structured, short prompt",0.65,0.0,1.0,1753.7955,1364.45,96.3667,0.0262,0.65,0.538,550.038
+R4 dense-20 + cross-encoder,"G2 structured, PROMPT_V2",0.5167,0.0289,0.7949,2114.9242,1443.45,140.9167,0.0301,0.65,0.538,550.038
